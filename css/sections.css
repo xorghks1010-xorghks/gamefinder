@@ -2,6 +2,8 @@
 .gf-section { padding: 112px 0; position: relative; }
 .gf-section--dark { background: var(--bg-alt); color: #fff; }
 .gf-section--soft { background: var(--bg-soft); }
+/* 첫 화면: JS 가 채우기 전의 빈 섹션이 화면 안에 겹겹이 보였다가 밀려나지 않도록 한 화면 높이를 확보 (CLS) */
+#main > section:not(.gf-hero):empty { min-height: 100vh; }
 
 /* 섹션 헤더: 키커(번호 + 영문 라벨) + 큰 제목 */
 .gf-sechead {

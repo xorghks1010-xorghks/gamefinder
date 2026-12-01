@@ -48,8 +48,9 @@
 
     // ---------- 렌더 ----------
     var slidesHtml = slides.map(function (s, i) {
+      // 첫 슬라이드만 바로 받고, 나머지는 data-src 로 두었다가 나중에 받음 (첫 화면 이미지와 대역폭을 나누지 않게 — LCP)
       var img = s.image
-        ? '<img class="gf-slide__img" src="' + escapeHtml(s.image) + '" alt="' + escapeHtml(s.imageAlt || '') + '" draggable="false" decoding="async" fetchpriority="' + (i === 0 ? 'high' : 'low') + '">'
+        ? '<img class="gf-slide__img" ' + (i === 0 ? 'src' : 'data-src') + '="' + escapeHtml(s.image) + '" alt="' + escapeHtml(s.imageAlt || '') + '" draggable="false" decoding="async" fetchpriority="' + (i === 0 ? 'high' : 'low') + '">'
         : '';
       var deco = s.deco === 'orbit' ? ICONS.orbit
         : s.decoText ? '<span class="gf-slide__word">' + escapeHtml(s.decoText) + '</span>' : '';
@@ -102,6 +103,21 @@
     Array.prototype.forEach.call(root.querySelectorAll('.gf-slide__img'), function (img) {
       img.addEventListener('error', function () { img.remove(); });
     });
+
+    // 미뤄 둔 슬라이드 이미지 받기: 첫 이미지가 끝난(성공·실패) 뒤, 또는 그 전에 사용자가 넘기거나 끌기 시작할 때
+    function loadDeferredImages() {
+      Array.prototype.forEach.call(root.querySelectorAll('.gf-slide__img[data-src]'), function (img) {
+        img.src = img.getAttribute('data-src');
+        img.removeAttribute('data-src');
+      });
+    }
+    var firstImg = root.querySelector('.gf-slide__img[src]');
+    if (firstImg) {
+      firstImg.addEventListener('load', loadDeferredImages);
+      firstImg.addEventListener('error', loadDeferredImages);
+    } else {
+      loadDeferredImages();
+    }
 
     // ---------- 상태 ----------
     var index = 0;
@@ -179,6 +195,7 @@
     }
 
     function goTo(i) {
+      loadDeferredImages();
       index = mod(i);
       dragX = 0;
       render();
@@ -237,6 +254,7 @@
       if (!dragging) {
         if (Math.abs(dx) < DRAG_START_PX || Math.abs(dx) < Math.abs(dy)) return;
         dragging = true;
+        loadDeferredImages();
         section.classList.add('is-dragging');
         try { viewport.setPointerCapture(e.pointerId); } catch (err) { /* noop */ }
       }

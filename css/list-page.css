@@ -1,5 +1,6 @@
 /* 목록 페이지(할인 게임 #/sale) — 상단 제목 + 필터 줄 + 카드 그리드. 다크 톤 변수(base.css) 사용 */
 .gf-page[hidden] { display: none; }
+.gf-page { min-height: 100vh; }   /* 불러오는 동안 푸터가 화면 안에 보였다가 밀려나지 않게 함 (CLS) */
 
 /* ============ 상단: 제목 + 필터 ============ */
 .gf-page__head {
@@ -65,6 +66,9 @@
 .gf-page__body { padding-top: 28px; padding-bottom: 96px; }
 .gf-page__count { margin: 0 0 16px; color: var(--muted); font-size: 15px; font-weight: 600; }
 .gf-page__count:empty { display: none; }
+/* 불러오는 동안(CLS 방지): 개수 줄 자리를 미리 비워 두고, 목록 아래 안내문은 숨겨서 밀려나는 것이 보이지 않게 함 */
+.gf-page__body:has(> .gf-page__list[aria-busy="true"]) > .gf-page__count:empty { display: block; height: 1.6em; }
+.gf-page__list[aria-busy="true"] ~ .gf-section__note { visibility: hidden; }
 /* 목록 위 안내 (예: 검색어가 분류 이름일 때) */
 .gf-page__notice { margin: 0 0 16px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-soft); color: var(--text); font-size: 15px; }
 .gf-page__notice[hidden] { display: none; }

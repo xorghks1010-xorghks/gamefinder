@@ -6,6 +6,9 @@
   color: #fff;
 }
 
+/* JS 가 내용을 채우기 전에도 같은 높이를 확보해 아래 섹션이 밀리지 않게 함 (CLS) — 높이는 아래 viewport 와 같아야 함 */
+.gf-hero:empty { height: clamp(600px, 88vh, 780px); }
+
 .gf-hero__viewport {
   position: relative;
   height: clamp(600px, 88vh, 780px);
@@ -63,6 +66,7 @@
   user-select: none;
   transform-origin: 70% 40%;
 }
+.gf-slide__img:not([src]) { visibility: hidden; }   /* 아직 받기 전: 대체 텍스트가 보이지 않게 하고 그라데이션 폴백만 */
 /* 오버레이: 좌측 텍스트 영역·하단을 어둡게 + 슬라이드 포인트 컬러 글로우 */
 .gf-slide__visual::before {
   content: "";
@@ -295,7 +299,7 @@
 
 /* Tablet */
 @media (max-width: 960px) {
-  .gf-hero__viewport { height: clamp(560px, 80vh, 680px); }
+  .gf-hero:empty, .gf-hero__viewport { height: clamp(560px, 80vh, 680px); }
   .gf-slide__inner { padding-bottom: 112px; }
   .gf-slide__desc { font-size: 16px; }
   .gf-slide__fallback { right: 8%; }
@@ -309,7 +313,7 @@
 
 /* Mobile */
 @media (max-width: 600px) {
-  .gf-hero__viewport { height: 600px; }
+  .gf-hero:empty, .gf-hero__viewport { height: 600px; }
   .gf-slide__inner { padding-bottom: 96px; }
   .gf-slide__title { font-size: 34px; }
   .gf-slide__desc { margin-bottom: 26px; font-size: 15px; }
