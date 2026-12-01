@@ -1,0 +1,71 @@
+{
+ "id": "4535780",
+ "name": "Love is Undead",
+ "description": "In this adventure game, play as a scientist immune to a deadly virus. Scavenge for resources, develop a vaccine, and test it on Amber, a recently infected girl. Manage supplies, explore dangerous areas, and build a bond that could save humanity. Enjoy post-apocalyptic life with a zombie girl!",
+ "descLang": "en",
+ "genres": [
+  "RPG",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "Liquid Moon"
+ ],
+ "publishers": [
+  "Saikey Studios"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535780/61cdb9ca16913252b2d81f82f2c122227d302abc/ss_61cdb9ca16913252b2d81f82f2c122227d302abc.600x338.jpg?t=1795831914",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535780/61cdb9ca16913252b2d81f82f2c122227d302abc/ss_61cdb9ca16913252b2d81f82f2c122227d302abc.1920x1080.jpg?t=1795831914"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535780/26df42adf23538bb5f8a531f705ab1afb245d839/ss_26df42adf23538bb5f8a531f705ab1afb245d839.600x338.jpg?t=1795831914",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535780/26df42adf23538bb5f8a531f705ab1afb245d839/ss_26df42adf23538bb5f8a531f705ab1afb245d839.1920x1080.jpg?t=1795831914"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535780/1b386795d480b897c6089dad5ce0c5319d47e521/ss_1b386795d480b897c6089dad5ce0c5319d47e521.600x338.jpg?t=1795831914",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535780/1b386795d480b897c6089dad5ce0c5319d47e521/ss_1b386795d480b897c6089dad5ce0c5319d47e521.1920x1080.jpg?t=1795831914"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535780/a6efd5f0aa2a6e42662eea94bcf481e0bf5de46c/ss_a6efd5f0aa2a6e42662eea94bcf481e0bf5de46c.600x338.jpg?t=1795831914",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535780/a6efd5f0aa2a6e42662eea94bcf481e0bf5de46c/ss_a6efd5f0aa2a6e42662eea94bcf481e0bf5de46c.1920x1080.jpg?t=1795831914"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535780/c654b33cd8b46dc8a68cb898fc8722bd7c08f4a4/ss_c654b33cd8b46dc8a68cb898fc8722bd7c08f4a4.600x338.jpg?t=1795831914",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535780/c654b33cd8b46dc8a68cb898fc8722bd7c08f4a4/ss_c654b33cd8b46dc8a68cb898fc8722bd7c08f4a4.1920x1080.jpg?t=1795831914"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535780/36e685814659bbf37fbbe05622abea446f4d9d02/ss_36e685814659bbf37fbbe05622abea446f4d9d02.600x338.jpg?t=1795831914",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535780/36e685814659bbf37fbbe05622abea446f4d9d02/ss_36e685814659bbf37fbbe05622abea446f4d9d02.1920x1080.jpg?t=1795831914"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535780/62b9bce6b0f43c14f6daa5c4f7a1aa4d2329c455/ss_62b9bce6b0f43c14f6daa5c4f7a1aa4d2329c455.600x338.jpg?t=1795831914",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535780/62b9bce6b0f43c14f6daa5c4f7a1aa4d2329c455/ss_62b9bce6b0f43c14f6daa5c4f7a1aa4d2329c455.1920x1080.jpg?t=1795831914"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows® 7/8/8.1/10/11"
+  ],
+  [
+   "프로세서",
+   "Intel Core2 Duo or better"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "DirectX 9/OpenGL 4.1 capable GPU"
+  ],
+  [
+   "저장 공간",
+   "2 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-01T09:04:56.663Z"
+}

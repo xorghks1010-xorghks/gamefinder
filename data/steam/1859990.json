@@ -1,0 +1,81 @@
+{
+ "id": "1859990",
+ "name": "Out of Orbit",
+ "description": "Design, build, or pirate spaceships. Build bases on planets. Explore endless randomly generated universes, travel through black holes, command your crew, survive cosmic events, collect and trade materials, battle epic bosses, and much more. The sky is the limit, literally!",
+ "descLang": "en",
+ "genres": [
+  "액션",
+  "RPG",
+  "시뮬레이션",
+  "앞서 해보기"
+ ],
+ "developers": [
+  "Case Yellow Labs"
+ ],
+ "publishers": [
+  "Case Yellow Labs"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/e368b33bb3e7ea9e835867060329820898be6e46/ss_e368b33bb3e7ea9e835867060329820898be6e46.600x338.jpg?t=1790176573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/e368b33bb3e7ea9e835867060329820898be6e46/ss_e368b33bb3e7ea9e835867060329820898be6e46.1920x1080.jpg?t=1790176573"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/56a0ac18978a0daf33c18181558d4f3aad8a75d1/ss_56a0ac18978a0daf33c18181558d4f3aad8a75d1.600x338.jpg?t=1790176573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/56a0ac18978a0daf33c18181558d4f3aad8a75d1/ss_56a0ac18978a0daf33c18181558d4f3aad8a75d1.1920x1080.jpg?t=1790176573"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/2164d127044451db9bf733a77ec36a9911b70348/ss_2164d127044451db9bf733a77ec36a9911b70348.600x338.jpg?t=1790176573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/2164d127044451db9bf733a77ec36a9911b70348/ss_2164d127044451db9bf733a77ec36a9911b70348.1920x1080.jpg?t=1790176573"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/e03bfe8709c72161fec2bf18869fb15da5e9d273/ss_e03bfe8709c72161fec2bf18869fb15da5e9d273.600x338.jpg?t=1790176573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/e03bfe8709c72161fec2bf18869fb15da5e9d273/ss_e03bfe8709c72161fec2bf18869fb15da5e9d273.1920x1080.jpg?t=1790176573"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/ss_114b42a451929ca9dd7181f10ec62aecf463bc76.600x338.jpg?t=1790176573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/ss_114b42a451929ca9dd7181f10ec62aecf463bc76.1920x1080.jpg?t=1790176573"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/ss_715e0f676557884c2fde4c706ccc949ffac1942f.600x338.jpg?t=1790176573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/ss_715e0f676557884c2fde4c706ccc949ffac1942f.1920x1080.jpg?t=1790176573"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/ss_277e25472c640c59faf5b5e12df72ef46b599338.600x338.jpg?t=1790176573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/ss_277e25472c640c59faf5b5e12df72ef46b599338.1920x1080.jpg?t=1790176573"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/ss_9fb7b9dbdd745777c14f3497725a92fff541e15e.600x338.jpg?t=1790176573",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1859990/ss_9fb7b9dbdd745777c14f3497725a92fff541e15e.1920x1080.jpg?t=1790176573"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7 SP1/8.1/10"
+  ],
+  [
+   "프로세서",
+   "AMD Ryzen 7 5800H with Radeon Graphics 3.20 GHz"
+  ],
+  [
+   "메모리",
+   "2 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Nvidia GeForce GTX 1650"
+  ],
+  [
+   "DirectX",
+   "버전 9.0c"
+  ],
+  [
+   "저장 공간",
+   "666 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-01T09:04:51.134Z"
+}

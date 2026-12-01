@@ -1,0 +1,79 @@
+{
+ "id": "4264000",
+ "name": "오리온 블루",
+ "description": "『오리온 블루』는 아름다운 바다 행성에서 물고기를 낚고, 낚은 물고기로 가구와 도구를 만들고, 주민들과 친해지는 낚시 생활 게임입니다. 직접 낚시를 즐길 수도, 방치 모드를 켜두고 편하게 즐길 수도 있습니다. 여유로운 이 행성에서 당신만의 삶을 만들어보세요.",
+ "descLang": "ko",
+ "genres": [
+  "어드벤처",
+  "캐주얼",
+  "인디",
+  "RPG",
+  "시뮬레이션",
+  "스포츠"
+ ],
+ "developers": [
+  "EXLIX"
+ ],
+ "publishers": [
+  "EXLIX"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/cb0056a621f5156ef5983df2279c6db5500b0110/ss_cb0056a621f5156ef5983df2279c6db5500b0110.600x338.jpg?t=1795993723",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/cb0056a621f5156ef5983df2279c6db5500b0110/ss_cb0056a621f5156ef5983df2279c6db5500b0110.1920x1080.jpg?t=1795993723"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/83d259a4fd738a7885d74da37f1aa965602aae13/ss_83d259a4fd738a7885d74da37f1aa965602aae13.600x338.jpg?t=1795993723",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/83d259a4fd738a7885d74da37f1aa965602aae13/ss_83d259a4fd738a7885d74da37f1aa965602aae13.1920x1080.jpg?t=1795993723"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/481d1e0a6649eb22d3c90996fdcb61459ab52b67/ss_481d1e0a6649eb22d3c90996fdcb61459ab52b67.600x338.jpg?t=1795993723",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/481d1e0a6649eb22d3c90996fdcb61459ab52b67/ss_481d1e0a6649eb22d3c90996fdcb61459ab52b67.1920x1080.jpg?t=1795993723"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/5ed1d82f2d02bf10bdcb08f1dac1fdb33baeabdf/ss_5ed1d82f2d02bf10bdcb08f1dac1fdb33baeabdf.600x338.jpg?t=1795993723",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/5ed1d82f2d02bf10bdcb08f1dac1fdb33baeabdf/ss_5ed1d82f2d02bf10bdcb08f1dac1fdb33baeabdf.1920x1080.jpg?t=1795993723"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/59817f89fd44064f985d23be17d456f8e7089edf/ss_59817f89fd44064f985d23be17d456f8e7089edf.600x338.jpg?t=1795993723",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/59817f89fd44064f985d23be17d456f8e7089edf/ss_59817f89fd44064f985d23be17d456f8e7089edf.1920x1080.jpg?t=1795993723"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/4ca911e4742f82965dc5010ef9a019d006146341/ss_4ca911e4742f82965dc5010ef9a019d006146341.600x338.jpg?t=1795993723",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/4ca911e4742f82965dc5010ef9a019d006146341/ss_4ca911e4742f82965dc5010ef9a019d006146341.1920x1080.jpg?t=1795993723"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/8f41f7143c17950c20a7e2586805b1252b525418/ss_8f41f7143c17950c20a7e2586805b1252b525418.600x338.jpg?t=1795993723",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/8f41f7143c17950c20a7e2586805b1252b525418/ss_8f41f7143c17950c20a7e2586805b1252b525418.1920x1080.jpg?t=1795993723"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/ebb443b76fe7e3626f9e80e1c4bd7a6f434a7452/ss_ebb443b76fe7e3626f9e80e1c4bd7a6f434a7452.600x338.jpg?t=1795993723",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4264000/ebb443b76fe7e3626f9e80e1c4bd7a6f434a7452/ss_ebb443b76fe7e3626f9e80e1c4bd7a6f434a7452.1920x1080.jpg?t=1795993723"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3"
+  ],
+  [
+   "메모리",
+   "2 GB RAM"
+  ],
+  [
+   "그래픽",
+   "OpenGL 3.2+ Compatible"
+  ],
+  [
+   "저장 공간",
+   "2 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-01T09:04:53.248Z"
+}

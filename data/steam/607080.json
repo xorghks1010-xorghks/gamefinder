@@ -1,0 +1,83 @@
+{
+ "id": "607080",
+ "name": "Psychonauts 2",
+ "description": "기발한 임무와 미스테리한 신비한 음모가 가득한 Psychonauts 2는 영화같으면서 다양한 심령술이 조합가능한 플랫폼 기반 어드벤처 게임입니다.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "어드벤처"
+ ],
+ "developers": [
+  "Double Fine Productions"
+ ],
+ "publishers": [
+  "Double Fine Productions"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_76c8bac20ceb6f143c6647d289e9e4183366087b.600x338.jpg?t=1793210474",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_76c8bac20ceb6f143c6647d289e9e4183366087b.1920x1080.jpg?t=1793210474"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_842ea7e52cdff28d9c7ee04ed65897a4b23fb33d.600x338.jpg?t=1793210474",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_842ea7e52cdff28d9c7ee04ed65897a4b23fb33d.1920x1080.jpg?t=1793210474"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_ac156309813136d5a3154bee324335695af3e428.600x338.jpg?t=1793210474",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_ac156309813136d5a3154bee324335695af3e428.1920x1080.jpg?t=1793210474"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_ee2375942ad59bb2027fc5a845bad9936b788b6e.600x338.jpg?t=1793210474",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_ee2375942ad59bb2027fc5a845bad9936b788b6e.1920x1080.jpg?t=1793210474"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_1bc213c36d41e88819efff1b59854296d9d0a743.600x338.jpg?t=1793210474",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_1bc213c36d41e88819efff1b59854296d9d0a743.1920x1080.jpg?t=1793210474"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_d78da4dbc35620193f7c14e0e5e68f7020adfd43.600x338.jpg?t=1793210474",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_d78da4dbc35620193f7c14e0e5e68f7020adfd43.1920x1080.jpg?t=1793210474"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_1b76e40ca9d92bfe8a51ec0603460641229676d4.600x338.jpg?t=1793210474",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_1b76e40ca9d92bfe8a51ec0603460641229676d4.1920x1080.jpg?t=1793210474"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_6e7d5bb387e607873da9e763b3b4df240a0a14a9.600x338.jpg?t=1793210474",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607080/ss_6e7d5bb387e607873da9e763b3b4df240a0a14a9.1920x1080.jpg?t=1793210474"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7 (64 bit)"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-3225, AMD Phenom II X6 1100T"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Nvidia GeForce GTX 1050, AMD Radeon RX 560"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "30 GB 사용 가능 공간"
+  ],
+  [
+   "추가 사항",
+   "2 GB video memory"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-01T09:05:15.992Z"
+}

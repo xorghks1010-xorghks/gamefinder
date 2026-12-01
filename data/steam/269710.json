@@ -1,0 +1,84 @@
+{
+ "id": "269710",
+ "name": "Tumblestone",
+ "description": "Tumblestone은 매치 3 장르를 완전히 새롭게 창조해심오하고 머리를 써야 하는 당신이 절대 잊을 수 없는 퍼즐 해결 경험을 제공합니다!",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "캐주얼",
+  "인디",
+  "전략"
+ ],
+ "developers": [
+  "Ty Taylor",
+  "Spotted Zebra",
+  "Justin Nafziger",
+  "Vega Castañeda"
+ ],
+ "publishers": [
+  "The Quantum Astrophysicists Guild"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_4f85cebb346be19dd66a6d6adb5cd438437fc15b.600x338.jpg?t=1768587840",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_4f85cebb346be19dd66a6d6adb5cd438437fc15b.1920x1080.jpg?t=1768587840"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_585b66453e235410175148aa9cced09fd98315ea.600x338.jpg?t=1768587840",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_585b66453e235410175148aa9cced09fd98315ea.1920x1080.jpg?t=1768587840"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_abdee5947ec8ccbca15ecde8554f0eca05ad8935.600x338.jpg?t=1768587840",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_abdee5947ec8ccbca15ecde8554f0eca05ad8935.1920x1080.jpg?t=1768587840"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_880d2ae4e7441692cf92d2b3e4cc489cc594825c.600x338.jpg?t=1768587840",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_880d2ae4e7441692cf92d2b3e4cc489cc594825c.1920x1080.jpg?t=1768587840"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_e6c30aac23aff832164fde27a42a5aa35022bc70.600x338.jpg?t=1768587840",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_e6c30aac23aff832164fde27a42a5aa35022bc70.1920x1080.jpg?t=1768587840"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_aba9243d040f49865142c1d66ceea23be388579d.600x338.jpg?t=1768587840",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_aba9243d040f49865142c1d66ceea23be388579d.1920x1080.jpg?t=1768587840"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_a98f92ea853dfed381944b251137f4ea055512cd.600x338.jpg?t=1768587840",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_a98f92ea853dfed381944b251137f4ea055512cd.1920x1080.jpg?t=1768587840"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_dcaf23203f93e5622736ebae17a5656ad0360849.600x338.jpg?t=1768587840",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/269710/ss_dcaf23203f93e5622736ebae17a5656ad0360849.1920x1080.jpg?t=1768587840"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows XP SP2+"
+  ],
+  [
+   "프로세서",
+   "SSE2 instruction set support"
+  ],
+  [
+   "메모리",
+   "1 GB RAM"
+  ],
+  [
+   "그래픽",
+   "전용 그래픽 카드 필요 없음"
+  ],
+  [
+   "DirectX",
+   "버전 9.0"
+  ],
+  [
+   "저장 공간",
+   "1 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-01T09:05:08.885Z"
+}

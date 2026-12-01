@@ -1,0 +1,76 @@
+{
+ "id": "5569910",
+ "name": "Paint the Town",
+ "description": "어느 날 아침, 도시의 모든 색이 사라졌어요. 붓을 들고 색을 되찾아 주세요. 집과 자동차, 나무와 타워를 칠해 회색 도시를 다시 빛나게 만드는 거예요. 붓 한 자루에서 페인트 대포까지, 차분하고 손맛 좋은 1인칭 성장형 게임. 50만 제곱미터에 가까운 회색이 기다리고 있어요.",
+ "descLang": "ko",
+ "genres": [
+  "캐주얼",
+  "인디",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "ThePainter"
+ ],
+ "publishers": [
+  "ThePainter"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/7b676a58dddb9a1ba3b7c99bf963be0540becfec/ss_7b676a58dddb9a1ba3b7c99bf963be0540becfec.600x338.jpg?t=1795793787",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/7b676a58dddb9a1ba3b7c99bf963be0540becfec/ss_7b676a58dddb9a1ba3b7c99bf963be0540becfec.1920x1080.jpg?t=1795793787"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/d471370dc811d706bddd2337af02234ac32acb39/ss_d471370dc811d706bddd2337af02234ac32acb39.600x338.jpg?t=1795793787",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/d471370dc811d706bddd2337af02234ac32acb39/ss_d471370dc811d706bddd2337af02234ac32acb39.1920x1080.jpg?t=1795793787"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/a200ca4844a7af8fbd6cebb1979ec691974d18ea/ss_a200ca4844a7af8fbd6cebb1979ec691974d18ea.600x338.jpg?t=1795793787",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/a200ca4844a7af8fbd6cebb1979ec691974d18ea/ss_a200ca4844a7af8fbd6cebb1979ec691974d18ea.1920x1080.jpg?t=1795793787"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/46f0a060ac7665113d6abde448d4eb22b38b96ab/ss_46f0a060ac7665113d6abde448d4eb22b38b96ab.600x338.jpg?t=1795793787",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/46f0a060ac7665113d6abde448d4eb22b38b96ab/ss_46f0a060ac7665113d6abde448d4eb22b38b96ab.1920x1080.jpg?t=1795793787"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/6e431145960335189ac7f1c897e95df1c5a6deed/ss_6e431145960335189ac7f1c897e95df1c5a6deed.600x338.jpg?t=1795793787",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/6e431145960335189ac7f1c897e95df1c5a6deed/ss_6e431145960335189ac7f1c897e95df1c5a6deed.1920x1080.jpg?t=1795793787"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/da307792382ff814212903346e67805ade8de4eb/ss_da307792382ff814212903346e67805ade8de4eb.600x338.jpg?t=1795793787",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/da307792382ff814212903346e67805ade8de4eb/ss_da307792382ff814212903346e67805ade8de4eb.1920x1080.jpg?t=1795793787"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/34b4725e36081500947f494c1fe6237e237c8bf3/ss_34b4725e36081500947f494c1fe6237e237c8bf3.600x338.jpg?t=1795793787",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569910/34b4725e36081500947f494c1fe6237e237c8bf3/ss_34b4725e36081500947f494c1fe6237e237c8bf3.1920x1080.jpg?t=1795793787"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "Quad-core 2.5 GHz"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "GeForce GTX 960 / Radeon RX 470 (Vulkan 1.2)"
+  ],
+  [
+   "저장 공간",
+   "1 GB 사용 가능 공간"
+  ],
+  [
+   "추가 사항",
+   "Runs on Vulkan (Forward+)."
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-01T09:04:54.969Z"
+}

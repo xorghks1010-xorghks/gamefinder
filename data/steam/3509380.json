@@ -1,0 +1,80 @@
+{
+ "id": "3509380",
+ "name": "GrimKeep",
+ "description": "GrimKeep은 악몽 같은 동화를 배경으로 한 로그라이트 다이스 빌더예요. 아이템을 찾고, 주사위를 굴리고, 빌드를 최적화해 엄청난 피해를 터뜨려요. 저주받은 도시의 공포를 헤치고 공주에게 다가가세요. 그리고 그녀를 끝내세요.",
+ "descLang": "ko",
+ "genres": [
+  "어드벤처",
+  "인디",
+  "RPG"
+ ],
+ "developers": [
+  "Resolution Games"
+ ],
+ "publishers": [
+  "Resolution Games"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/393251a8bb65a1b05aa3cd90da80dde3a1877f35/ss_393251a8bb65a1b05aa3cd90da80dde3a1877f35.600x338.jpg?t=1796051909",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/393251a8bb65a1b05aa3cd90da80dde3a1877f35/ss_393251a8bb65a1b05aa3cd90da80dde3a1877f35.1920x1080.jpg?t=1796051909"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/eb5b87ff09e09e1a9265081b2e9d558ef495c17b/ss_eb5b87ff09e09e1a9265081b2e9d558ef495c17b.600x338.jpg?t=1796051909",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/eb5b87ff09e09e1a9265081b2e9d558ef495c17b/ss_eb5b87ff09e09e1a9265081b2e9d558ef495c17b.1920x1080.jpg?t=1796051909"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/3fe96220fdf263076ca3599e46389e6ea057b06f/ss_3fe96220fdf263076ca3599e46389e6ea057b06f.600x338.jpg?t=1796051909",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/3fe96220fdf263076ca3599e46389e6ea057b06f/ss_3fe96220fdf263076ca3599e46389e6ea057b06f.1920x1080.jpg?t=1796051909"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/07a18e4bf8cd75f00f760a90c79d1399ceb86b19/ss_07a18e4bf8cd75f00f760a90c79d1399ceb86b19.600x338.jpg?t=1796051909",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/07a18e4bf8cd75f00f760a90c79d1399ceb86b19/ss_07a18e4bf8cd75f00f760a90c79d1399ceb86b19.1920x1080.jpg?t=1796051909"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/141c8b57f829b0d285635fda2512b7f0d7362b40/ss_141c8b57f829b0d285635fda2512b7f0d7362b40.600x338.jpg?t=1796051909",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/141c8b57f829b0d285635fda2512b7f0d7362b40/ss_141c8b57f829b0d285635fda2512b7f0d7362b40.1920x1080.jpg?t=1796051909"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/5288590e83d104fc847c4c377ac2a69101acb9d6/ss_5288590e83d104fc847c4c377ac2a69101acb9d6.600x338.jpg?t=1796051909",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/5288590e83d104fc847c4c377ac2a69101acb9d6/ss_5288590e83d104fc847c4c377ac2a69101acb9d6.1920x1080.jpg?t=1796051909"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/c22dd77484a0c6cc34c7acfe466c84574c16e3a9/ss_c22dd77484a0c6cc34c7acfe466c84574c16e3a9.600x338.jpg?t=1796051909",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/c22dd77484a0c6cc34c7acfe466c84574c16e3a9/ss_c22dd77484a0c6cc34c7acfe466c84574c16e3a9.1920x1080.jpg?t=1796051909"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/53623b8c9eef19370df0372e9ab18e277ff8f8db/ss_53623b8c9eef19370df0372e9ab18e277ff8f8db.600x338.jpg?t=1796051909",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3509380/53623b8c9eef19370df0372e9ab18e277ff8f8db/ss_53623b8c9eef19370df0372e9ab18e277ff8f8db.1920x1080.jpg?t=1796051909"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-4130 / AMD FX-4300 or equivalent (dual-core, 2.5 GHz, SSE2)"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "DirectX 11 compatible, 1 GB VRAM: Intel HD Graphics 4400 / NVIDIA GeForce GT 730 / AMD Radeon R7 240 or equivalent"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "1 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-01T09:04:42.330Z"
+}

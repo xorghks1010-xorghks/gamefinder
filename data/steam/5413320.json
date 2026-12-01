@@ -1,0 +1,79 @@
+{
+ "id": "5413320",
+ "name": "실버 서비스: 그랜드 뷔페 정리하기",
+ "description": "Silver Service는 크루즈선에서 11,132개의 음식을 제자리에 돌려놓는 힐링 정리 게임이에요. 혼자서도, 최대 3명의 친구와 함께도 즐길 수 있어요. 쟁반을 채우고 알맞은 진열대를 찾고 업그레이드를 해금하세요. 쉬고 싶을 땐 낚싯대를 들고 물속에 뭐가 숨어 있는지 확인해 보세요. 멀미 방지 설정 지원 (기본 켜짐).",
+ "descLang": "ko",
+ "genres": [
+  "캐주얼",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "Eyzulabs"
+ ],
+ "publishers": [
+  "Swiplay"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/fe265bdd62add18bf8dab981bd852fd2a5cda6ee/ss_fe265bdd62add18bf8dab981bd852fd2a5cda6ee.600x338.jpg?t=1795972884",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/fe265bdd62add18bf8dab981bd852fd2a5cda6ee/ss_fe265bdd62add18bf8dab981bd852fd2a5cda6ee.1920x1080.jpg?t=1795972884"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/c1d506e58662c85152ee3d00d92ce037bbf421fc/ss_c1d506e58662c85152ee3d00d92ce037bbf421fc.600x338.jpg?t=1795972884",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/c1d506e58662c85152ee3d00d92ce037bbf421fc/ss_c1d506e58662c85152ee3d00d92ce037bbf421fc.1920x1080.jpg?t=1795972884"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/a4efbda77d032a77c53c3369381ff6603b05b661/ss_a4efbda77d032a77c53c3369381ff6603b05b661.600x338.jpg?t=1795972884",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/a4efbda77d032a77c53c3369381ff6603b05b661/ss_a4efbda77d032a77c53c3369381ff6603b05b661.1920x1080.jpg?t=1795972884"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/8ce7f744adf4d4daf39d1adcc8681e7078351ea1/ss_8ce7f744adf4d4daf39d1adcc8681e7078351ea1.600x338.jpg?t=1795972884",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/8ce7f744adf4d4daf39d1adcc8681e7078351ea1/ss_8ce7f744adf4d4daf39d1adcc8681e7078351ea1.1920x1080.jpg?t=1795972884"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/28d9d7139331228b53412c1c6bec9dd77d29ca96/ss_28d9d7139331228b53412c1c6bec9dd77d29ca96.600x338.jpg?t=1795972884",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/28d9d7139331228b53412c1c6bec9dd77d29ca96/ss_28d9d7139331228b53412c1c6bec9dd77d29ca96.1920x1080.jpg?t=1795972884"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/aabf2d009b7e0ac4dbda6760da2e6d21e912aecc/ss_aabf2d009b7e0ac4dbda6760da2e6d21e912aecc.600x338.jpg?t=1795972884",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/aabf2d009b7e0ac4dbda6760da2e6d21e912aecc/ss_aabf2d009b7e0ac4dbda6760da2e6d21e912aecc.1920x1080.jpg?t=1795972884"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/a343d28eb5e2dead3727362b83471aafd95a9aff/ss_a343d28eb5e2dead3727362b83471aafd95a9aff.600x338.jpg?t=1795972884",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/a343d28eb5e2dead3727362b83471aafd95a9aff/ss_a343d28eb5e2dead3727362b83471aafd95a9aff.1920x1080.jpg?t=1795972884"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/f6bec906e735f58654c5c5dac2ab53a8e454b670/ss_f6bec906e735f58654c5c5dac2ab53a8e454b670.600x338.jpg?t=1795972884",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5413320/f6bec906e735f58654c5c5dac2ab53a8e454b670/ss_f6bec906e735f58654c5c5dac2ab53a8e454b670.1920x1080.jpg?t=1795972884"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5-6500 / AMD Ryzen 5 1400"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 1050 Ti / AMD Radeon RX 570 (4 GB)"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "4 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-01T09:04:45.877Z"
+}

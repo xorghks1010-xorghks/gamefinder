@@ -8,6 +8,8 @@
  * 왜 미리 받나: 브라우저는 Steam API 를 직접 못 읽고(CORS), CheapShark 는 장르를 주지 않음.
  * 어떤 게임을 받나(후보): ① Steam 인기 차트(data/charts) ② CheapShark Metacritic 상위 8페이지(약 480개, 사이트의 인기 후보 풀과 같음)
  *   ③ 편집 선정 국내 인기작 ④ 이미 받아 둔 data/steam 의 게임. 대량 수집은 하지 않음(약 600개).
+ * 유지: 한 번 카탈로그에 들어온 게임(known.json)은 후보 목록에서 빠져도 계속 남김 (차트·할인 목록이 바뀔 때 유명 게임이 사라지지 않게).
+ *       그래서 개수는 조금씩 늘어남. 빼고 싶은 게임은 known.json 에서 "skip": true 로 표시.
  * 예의: 이미 받은 게임은 다시 받지 않고(30일 지나면 갱신), 요청 사이 1.7초 쉬고, 속도 제한(429)이 오면 1분 기다립니다.
  *       중간에 끊겨도 25개마다 저장하므로 다시 실행하면 이어서 받습니다.
  * 자동 갱신: .github/workflows/update-steam-data.yml 에서 다른 스크립트 다음에 실행합니다.
@@ -106,15 +108,22 @@ async function main() {
   await mkdir(OUT_DIR, { recursive: true });
   const known = await readJson(KNOWN_FILE, null) ?? (await readJson(OLD_JSON, { known: [] })).known ?? [];   // 예전 형식(games.json 안의 known)도 읽음
   const map = Object.fromEntries(known.map((r) => [r.id, r]));
-  const candidates = await collectCandidates();
+  // 지금의 후보 + 예전에 받은 게임 (후보를 앞에 두어 기존 순서를 유지)
+  const current = await collectCandidates();
+  const candidates = [...new Set([...current, ...known.filter((r) => !r.skip).map((r) => r.id)])];
   const fresh = (r) => r && Date.now() - new Date(r.fetchedAt).getTime() < REFRESH_DAYS * 86400000;
   const todo = candidates.filter((id) => !fresh(map[id]));
-  console.log(`후보 ${candidates.length}개, 새로 받을 게임 ${todo.length}개 (예상 ${Math.ceil(todo.length * DELAY_MS / 60000)}분)`);
+  console.log(`후보 ${current.length}개 + 이전에 받은 게임 ${candidates.length - current.length}개, 새로 받을 게임 ${todo.length}개 (예상 ${Math.ceil(todo.length * DELAY_MS / 60000)}분)`);
 
   let n = 0;
   for (const id of todo) {
     for (let attempt = 0; attempt < 3; attempt++) {
-      try { map[id] = await fetchOne(id); break; }
+      try {
+        const rec = await fetchOne(id);
+        // 갱신 때 Steam 이 일시적으로 정보를 안 주면 예전 정보를 지우지 않음 (다음 실행에서 다시 시도)
+        if (!(rec.skip && map[id] && !map[id].skip)) map[id] = rec;
+        break;
+      }
       catch (e) {
         if (e.rate) { console.log('  속도 제한 — 60초 대기'); await sleep(60000); continue; }
         console.log(`- ${id}: 실패 (${e.message})`); break;

@@ -1,0 +1,79 @@
+{
+ "id": "5066090",
+ "name": "Piece and Quiet: A Stained Glass Restoration",
+ "description": "스테인드글라스를 복원하는 포근한 일인칭 게임을 만나보세요. 폐허가 된 산속 예배당의 아름다운 스테인드글라스 창 여섯 개를 복원하세요. 유리 조각의 먼지를 털어내고 모양과 색상에 맞춰 조립하며 편안하고 즐거운 시간을 보내세요. 마법 업그레이드를 해금하고 원하는 만큼 있어도 괜찮아요. 시간제한도 없고 패배할 일도 없습니다.",
+ "descLang": "ko",
+ "genres": [
+  "캐주얼",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "Vahov games"
+ ],
+ "publishers": [
+  "Spaghetti Cat"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/7b224f69c1bd1867336e3fbfb8b0647d935cc920/ss_7b224f69c1bd1867336e3fbfb8b0647d935cc920.600x338.jpg?t=1796027585",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/7b224f69c1bd1867336e3fbfb8b0647d935cc920/ss_7b224f69c1bd1867336e3fbfb8b0647d935cc920.1920x1080.jpg?t=1796027585"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/18ba94cafb5db19dd17e3630b5cb081634d964ec/ss_18ba94cafb5db19dd17e3630b5cb081634d964ec.600x338.jpg?t=1796027585",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/18ba94cafb5db19dd17e3630b5cb081634d964ec/ss_18ba94cafb5db19dd17e3630b5cb081634d964ec.1920x1080.jpg?t=1796027585"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/f050835e46a147ebe9f3938bcb822154c67cd43b/ss_f050835e46a147ebe9f3938bcb822154c67cd43b.600x338.jpg?t=1796027585",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/f050835e46a147ebe9f3938bcb822154c67cd43b/ss_f050835e46a147ebe9f3938bcb822154c67cd43b.1920x1080.jpg?t=1796027585"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/c2a9c20c76344b417272ae6edd622c1b4569e5e2/ss_c2a9c20c76344b417272ae6edd622c1b4569e5e2.600x338.jpg?t=1796027585",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/c2a9c20c76344b417272ae6edd622c1b4569e5e2/ss_c2a9c20c76344b417272ae6edd622c1b4569e5e2.1920x1080.jpg?t=1796027585"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/5b43e8ac8827ba881761b968e7c5e8c8bf0f129c/ss_5b43e8ac8827ba881761b968e7c5e8c8bf0f129c.600x338.jpg?t=1796027585",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/5b43e8ac8827ba881761b968e7c5e8c8bf0f129c/ss_5b43e8ac8827ba881761b968e7c5e8c8bf0f129c.1920x1080.jpg?t=1796027585"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/48da336e3d6deb9ae05fb46b21d25dbb4c5e3593/ss_48da336e3d6deb9ae05fb46b21d25dbb4c5e3593.600x338.jpg?t=1796027585",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/48da336e3d6deb9ae05fb46b21d25dbb4c5e3593/ss_48da336e3d6deb9ae05fb46b21d25dbb4c5e3593.1920x1080.jpg?t=1796027585"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/8d9e334d96386756113e854bce1537541790f74b/ss_8d9e334d96386756113e854bce1537541790f74b.600x338.jpg?t=1796027585",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066090/8d9e334d96386756113e854bce1537541790f74b/ss_8d9e334d96386756113e854bce1537541790f74b.1920x1080.jpg?t=1796027585"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5-6600 / AMD Ryzen 5 1600"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 1060 6 GB / AMD Radeon RX 580 8 GB (DirectX 12)"
+  ],
+  [
+   "DirectX",
+   "버전 12"
+  ],
+  [
+   "저장 공간",
+   "3 GB 사용 가능 공간"
+  ],
+  [
+   "추가 사항",
+   "Requires a DirectX 12 compatible GPU. Targets 1080p / 30 FPS on Low settings."
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-01T09:05:00.197Z"
+}
