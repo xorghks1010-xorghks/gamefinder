@@ -64,7 +64,7 @@
   var DOMESTIC_MAX = 3;                  // 최신 목록에 섞는 국내 게임 최대 개수
   var DOMESTIC_WINDOW_DAYS = 365;        // 이 기간 안에 출시된 국내 게임만 "최신"으로 취급
 
-  function normTitle(t) { return String(t || '').toLowerCase().replace(/[^a-z0-9가-힣]/g, ''); }
+  function normTitle(t) { return String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC').toLowerCase().replace(/[^a-z0-9가-힣]/g, ''); }
 
   function getFtg() {
     return fetchCached(FTG_URL, 'FreeToGame', function (g) {
@@ -558,19 +558,78 @@
     return 3;
   }
 
+  // ---------- 한글 이름 검색 ----------
+  // 게임 데이터의 이름은 영어라서, 한글 검색어는 ① data/korean-aliases.js(시리즈명·줄임말) ② data/names/ko.js(Wikidata 한국어 이름)로 영어 이름에 연결함
+  function getKoNames() {
+    return loadDataScript('data/names/ko.js', 'koNames').catch(function () { return null; });
+  }
+
+  /** nameQuery(q) → Promise<{ test(영어 이름), rank(영어 이름), koName(영어 이름), requests: CheapShark 에 보낼 검색어들 }> */
+  function nameQuery(q) {
+    var nq = normTitle(q);
+    var korean = /[가-힣]/.test(q) && !tagOf(q);
+    return (korean ? getKoNames() : Promise.resolve(null)).then(function (ko) {
+      var terms = [], titles = {}, matched = [];
+      // 사전: 검색어에 들어 있는 가장 긴 표기를 고름(마리오카트 > 마리오). 입력 중인 앞부분(스타듀 → 스타듀밸리)도 인정
+      var best = null, bestLen = 0;
+      (GF.koAliases || []).forEach(function (row) {
+        row[0].forEach(function (word) {
+          var w = normTitle(word);
+          var hit = nq === w || (korean && w.length >= 2 && nq.indexOf(w) !== -1) || (korean && nq.length >= 2 && w.indexOf(nq) === 0);
+          if (hit && w.length > bestLen) { best = row; bestLen = w.length; }
+        });
+      });
+      if (best) terms = best[1];
+      if (ko && nq.length >= 2) ko.items.forEach(function (row) {
+        for (var i = 1; i < row.length; i++) {
+          var k = normTitle(row[i]);
+          if (k.indexOf(nq) === -1) continue;
+          var en = normTitle(row[0]);
+          if (en && !titles[en]) { titles[en] = { name: row[1], rank: k === nq ? 0 : (k.indexOf(nq) === 0 ? 1 : 2) }; matched.push(row[0]); }
+          break;
+        }
+      });
+      var normTerms = terms.map(normTitle);
+      var requests = !korean && !best ? [q]
+        : terms.length ? terms.slice(0, 2)
+        : matched.sort(function (a, b) { return a.length - b.length; }).slice(0, 3);
+      return {
+        requests: requests,
+        test: function (name) {
+          var n = normTitle(name);
+          return n.indexOf(nq) !== -1 || !!titles[n] || normTerms.some(function (t) { return n.indexOf(t) !== -1; });
+        },
+        rank: function (name) {
+          var n = normTitle(name);
+          if (titles[n]) return titles[n].rank;
+          for (var i = 0; i < normTerms.length; i++) if (n.indexOf(normTerms[i]) !== -1) return searchRelevance(name, normTerms[i]);
+          return searchRelevance(name, nq);
+        },
+        koName: function (name) { var t = titles[normTitle(name)]; return t ? t.name : ''; }
+      };
+    });
+  }
+
   function searchAll(q) {
     var nq = normTitle(q);
     if (!nq) return Promise.resolve([]);
     if (searchCache[nq]) return searchCache[nq];
 
     var dealsFailed = false;
+    var matcher = nameQuery(q);
+    var korean = /[가-힣]/.test(q) && !tagOf(q);
     var p = Promise.all([
-      getJson('/deals?title=' + encodeURIComponent(q) + '&storeID=1,25&pageSize=60').catch(function () { dealsFailed = true; return []; }),
+      matcher.then(function (m) {
+        return Promise.all(m.requests.map(function (term) {
+          return getJson('/deals?title=' + encodeURIComponent(term) + '&storeID=1,25&pageSize=60').catch(function () { dealsFailed = true; return []; });
+        })).then(function (lists) { return [].concat.apply([], lists); });
+      }),
       getChart(),
       getFtg(),
-      tagOf(q) ? getCatalog().catch(function () { return null; }) : null    // 분류 이름(rpg·액션·협동·무료)을 입력한 경우에만 카탈로그 조회
+      (tagOf(q) || korean) ? getCatalog().catch(function () { return null; }) : null,   // 분류 이름(rpg·액션·협동·무료)이나 한글 이름을 찾을 때만 카탈로그 조회
+      matcher
     ]).then(function (res) {
-      var deals = res[0], chart = res[1], ftg = res[2], cat = res[3], lower = q.toLowerCase(), tag = tagOf(q);
+      var deals = res[0], chart = res[1], ftg = res[2], cat = res[3], m = res[4], lower = q.toLowerCase(), tag = tagOf(q);
       var out = [], seenApp = {}, seenTitle = {};
       function add(g, pop) {
         var t = normTitle(g.title);
@@ -578,14 +637,14 @@
         if (g.steamApp) seenApp[g.steamApp] = true;
         seenTitle[t] = true;
         g._pop = pop || 0;
-        g._rel = searchRelevance(g.title, nq);
+        g._rel = m.rank(g.title);
         out.push(g);
       }
 
       // ① CheapShark: 같은 게임(gameID)은 가장 싼 스토어 한 줄만, 제목에 검색어가 있는 것만
       var byGame = {};
       deals.forEach(function (d) {
-        if (!d.steamAppID || normTitle(d.title).indexOf(nq) === -1) return;
+        if (!d.steamAppID || !m.test(d.title)) return;
         var cur = byGame[d.gameID];
         if (!cur || parseFloat(d.salePrice) < parseFloat(cur.salePrice)) byGame[d.gameID] = d;
       });
@@ -598,7 +657,7 @@
 
       // ② 인기 차트(무료 게임 포함) — 이미 ① 에 있으면 건너뜀
       if (chart) chart.items.forEach(function (c) {
-        if (normTitle(c.name).indexOf(nq) === -1) return;
+        if (!m.test(c.name)) return;
         var g = chartGame(c);
         g.free = !!c.isFree;
         g.steamApp = String(c.appid);
@@ -608,7 +667,7 @@
 
       // ③ FreeToGame(무료 온라인 게임)
       ftg.forEach(function (x) {
-        if (normTitle(x.title).indexOf(nq) === -1) return;
+        if (!m.test(x.title)) return;
         add({
           id: 'ftg-' + x.id, title: x.title, coverImage: '', headerImage: x.thumbnail, thumbImage: '',
           genres: x.genre ? [x.genre] : [], platforms: ['pc'], free: true,
@@ -640,6 +699,13 @@
         add(g, 1e9);
       });
 
+      // 한글 검색은 가격 검색에 안 잡히는 게임이 있어 인기 게임 카탈로그에서도 이름으로 찾음
+      if (korean && cat) cat.items.filter(function (c) { return m.test(c.name); }).forEach(function (c) {
+        var g = catalogGame(c);
+        g.steamApp = c.id;
+        add(g, c.reviews);
+      });
+
       out.sort(function (a, b) {
         if (a._aliasHit !== b._aliasHit) return a._aliasHit ? -1 : 1;
         if (!!a._tag !== !!b._tag) return a._tag ? -1 : 1;
@@ -647,6 +713,7 @@
         return a._rel - b._rel || b._pop - a._pop || (a.title < b.title ? -1 : 1);
       });
       if (dealsFailed && !out.length) throw new Error('search failed');   // 가격 검색이 실패했고 다른 출처에도 없으면 오류로 알림
+      out.forEach(function (g) { g.koName = m.koName(g.title); });
       var list = fillGenres(out, ftg);
       // 분류 이름으로 인식했으면 화면에 이유와 '게임 찾기' 링크를 알려줌 (목록 위 안내)
       if (tag && cat) list.notice = { text: '분류로 검색했어요: ' + tag.label + ' 게임을 인기순으로 먼저 보여드려요.', href: '#/find?' + tag.find, label: '게임 찾기에서 조합해서 보기' };
@@ -746,8 +813,8 @@
     var hasChips = !!((f.genre && f.genre.length) || (f.mode && f.mode.length) || (f.sub && f.sub.length) || (f.price && f.price !== 'all'));
     // 키워드만 있고(분류 이름이 아님) 칩 필터가 없으면, 카탈로그(약 600개)에 없는 게임도 전체 검색(CheapShark 등)으로 보충함
     var broadP = (f.q && !tagOf(f.q) && !hasChips) ? searchAll(f.q).catch(function () { return []; }) : Promise.resolve([]);
-    return Promise.all([getCatalog(), broadP]).then(function (res) {
-      var cat = res[0], broad = res[1];
+    return Promise.all([getCatalog(), broadP, nameQuery(f.q || '')]).then(function (res) {
+      var cat = res[0], broad = res[1], m = res[2];
       var genres = (f.genre || []).map(function (id) { return GENRE_ID[id]; }).filter(Boolean);
       var tags = f.mode || [];
       var subs = f.sub || [];
@@ -759,7 +826,7 @@
         if (subs.length && !(c.sub || []).some(function (t) { return subs.indexOf(t) !== -1; })) return false;
         if (f.price === 'free' && !c.free) return false;
         if (f.price === 'paid' && c.free) return false;
-        if (nq && normTitle(c.name).indexOf(nq) === -1 && !(kwTag && catalogHasTag(c, kwTag))) return false;
+        if (nq && !m.test(c.name) && !(kwTag && catalogHasTag(c, kwTag))) return false;
         return true;
       });
       var by = {
@@ -769,7 +836,11 @@
         name:    function (a, b) { return a.name.toLowerCase() < b.name.toLowerCase() ? -1 : 1; }
       };
       list.sort(by[f.sort] || by.popular);
-      var shown = list.map(catalogGame);
+      var shown = list.map(function (c) {
+        var g = catalogGame(c);
+        if (nq) g.koName = m.koName(c.name);
+        return g;
+      });
 
       // 카탈로그에 없는 게임(보충분): 장르·평점·출시일 정보가 없어 정렬하지 않고 맨 뒤에 붙임
       var inCatalog = {}, titleSeen = {};

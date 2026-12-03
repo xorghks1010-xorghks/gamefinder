@@ -42,7 +42,7 @@
       description: '장르와 플레이 방식을 골라 내 취향에 맞는 게임을 찾아보세요.',
       noun: '게임',
       loadingText: '게임을 찾는 중…',
-      query: { param: 'q', label: '게임명으로 좁히기', placeholder: '게임명·분류로 좁히기 (영어)', max: 100 },
+      query: { param: 'q', label: '게임명으로 좁히기', placeholder: '게임명·분류로 좁히기 (한글·영어)', max: 100 },
       groups: [
         { label: '장르 선택 (여러 개 선택 가능)', title: '장르', param: 'genre', multi: true, options: [
           { id: 'action', label: '액션' }, { id: 'adventure', label: '어드벤처' }, { id: 'rpg', label: 'RPG' },
@@ -102,14 +102,14 @@
       description: '게임 이름으로 찾아보세요.',
       noun: '검색 결과',
       loadingText: '검색 중…',
-      query: { param: 'q', label: '게임명 검색', required: true, placeholder: '게임명·장르를 입력하세요 (예: elden, rpg, 협동)', prompt: '검색어를 입력해 주세요. 게임 이름(영어)이나 장르·플레이 방식(예: RPG, 액션, 협동, 무료)으로 찾을 수 있습니다.', max: 100 },
+      query: { param: 'q', label: '게임명 검색', required: true, placeholder: '게임명·장르를 입력하세요 (예: 몬헌, elden, 협동)', prompt: '검색어를 입력해 주세요. 게임 이름(한글·영어)이나 장르·플레이 방식(예: RPG, 액션, 협동, 무료)으로 찾을 수 있습니다.', max: 100 },
       descFor: function (f) { return f.q ? '‘' + f.q + '’ 검색 결과입니다.' : '게임 이름으로 찾아보세요.'; },
       docTitleFor: function (f) { return f.q ? '‘' + f.q + '’ 검색' : '검색'; },
       card: 'result',
-      empty: function (f) { return '‘' + f.q + '’에 대한 검색 결과가 없습니다. 철자를 확인하거나 영어 이름으로 다시 검색해 보세요.'; },
+      empty: function (f) { return '‘' + f.q + '’에 대한 검색 결과가 없습니다. 철자를 확인하거나 영어 이름으로 다시 검색해 보세요. 한글 이름은 일부 게임만 찾을 수 있습니다.'; },
       mockNote: '개발 단계의 예시 데이터에서 찾은 결과입니다.',
       note: '데이터: CheapShark · Steam · FreeToGame. Steam·Epic Games에서 가격이 확인되는 게임, Steam 인기 차트의 게임, 무료 온라인 게임을 함께 찾습니다. ' +
-            '게임 이름은 영어로 검색하며, 일부 국내 인기 게임(배틀그라운드·로스트아크·검은사막·메이플스토리·던전앤파이터)은 한글로도 찾을 수 있습니다. ' +
+            '한글 게임 이름·시리즈명·줄임말(몬헌, 위쳐, 배그 등)로도 검색할 수 있습니다. 한국어 이름은 Wikidata(CC0)와 직접 만든 사전을 사용해 일부 게임은 영어 이름으로만 찾을 수 있습니다. ' +
             '장르·플레이 방식·무료 같은 분류 이름(RPG, 액션, 협동, 무료 등)을 입력하면 인기 게임 약 600개 중 해당 분류의 게임을 먼저 보여드립니다. ' +
             '결과는 이름이 검색어와 가까운 순서이며, 가격은 USD 기준입니다.',
       load: function (f, cursor) { return svc.getSearchList(f.q, cursor); }

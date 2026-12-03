@@ -207,7 +207,7 @@
   function result(g, i) {
     var d = g.deal;
     var chip = d ? d.store : (g.origin === 'KR' ? '국내 온라인' : 'Steam');
-    var meta = esc([(g.genres && g.genres.length) ? g.genres.join(', ') : '', g.note].filter(Boolean).join(' · '));
+    var meta = esc([g.koName, (g.genres && g.genres.length) ? g.genres.join(', ') : '', g.note].filter(Boolean).join(' · '));
     var right = '';
     if (d) {
       right = '<div class="gf-card__pricebox"><span class="gf-card__price-now">' + GF.utils.formatPrice(d.salePrice, d.currency) + '</span>' +
