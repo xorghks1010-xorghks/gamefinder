@@ -30,6 +30,20 @@
   function modesOf(c) { return c.tags || []; }
   function subsOf(c) { return c.sub || []; }
 
+  // 화면에 보여줄 분류: 세부 분류(FPS 등)를 앞에 두고, 슈터 게임은 넓은 장르 '액션'으로 묶어 부르지 않음 (점수 계산에는 장르·세부 분류를 모두 씀)
+  var SHOOTER = ['fps', 'tps', 'shooter'];
+  function isShooter(c) { return subsOf(c).some(function (x) { return SHOOTER.indexOf(x) !== -1; }); }
+  function shownSubs(c, subs) {
+    var specific = subs.indexOf('fps') !== -1 || subs.indexOf('tps') !== -1;   // FPS·TPS 가 있으면 '슈터'는 중복
+    function order(x) { var i = SHOOTER.indexOf(x); return i === -1 ? SHOOTER.length : i; }
+    return subs.filter(function (x) { return !(specific && x === 'shooter'); }).sort(function (a, b) { return order(a) - order(b); }).slice(0, 3);
+  }
+  function shownGenres(c, genres) { return isShooter(c) ? genres.filter(function (x) { return x !== 'Action'; }) : genres; }
+  function labelsOf(c) {
+    return shownSubs(c, subsOf(c)).map(function (x) { return SUB_KO[x] || x; })
+      .concat(shownGenres(c, genresOf(c)).map(function (x) { return GENRE_KO[x] || x; }));
+  }
+
   // 선택한 게임들의 특징 빈도 (0~1): 4개 중 3개가 RPG 면 RPG = 0.75
   function profileOf(selected) {
     var g = {}, m = {}, s = {}, n = selected.length || 1;
@@ -73,15 +87,15 @@
     var out = [];
     var sShared = subsOf(c).filter(function (x) { return (profile.subs[x] || 0) >= 0.3; })
       .sort(function (a, b) { return profile.subs[b] - profile.subs[a]; });
-    var gShared = genresOf(c).filter(function (x) { return (profile.genres[x] || 0) >= 0.3; })
+    var gShared = shownGenres(c, genresOf(c)).filter(function (x) { return (profile.genres[x] || 0) >= 0.3; })
       .sort(function (a, b) { return profile.genres[b] - profile.genres[a]; });
+    if (sShared.length) {   // 더 구체적인 근거(세부 분류)를 먼저
+      out.push(list(shownSubs(c, sShared).map(function (x) { return SUB_KO[x] || x; })) + ' 분류가 선택하신 게임들과 같아요.');
+    }
     if (gShared.length) {
       var top = gShared[0], cnt = Math.round(profile.genres[top] * selectedCount);
       out.push('선택하신 ' + selectedCount + '개 중 ' + cnt + '개가 ' + (GENRE_KO[top] || top) + ' 게임이에요. 이 게임도 ' +
                list(gShared.slice(0, 3).map(function (x) { return GENRE_KO[x] || x; })) + ' 장르예요.');
-    }
-    if (sShared.length) {
-      out.push(list(sShared.slice(0, 3).map(function (x) { return SUB_KO[x] || x; })) + ' 분류도 선택하신 게임들과 같아요.');
     }
     var mShared = modesOf(c).filter(function (x) { return (profile.modes[x] || 0) >= 0.5; })
       .sort(function (a, b) { return profile.modes[b] - profile.modes[a]; });
@@ -139,6 +153,7 @@
   }
 
   GF.recommend = recommend;
+  GF.recommend.labels = labelsOf;
   GF.recommend.GENRE_KO = GENRE_KO;
   GF.recommend.MODE_KO = MODE_KO;
   GF.recommend.SUB_KO = SUB_KO;

@@ -15,7 +15,6 @@
   var STEPS = ['플랫폼', '좋아하는 게임', '분석', '추천 결과'];
 
   function norm(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9가-힣]/g, ''); }
-  function ko(g) { return (GF.recommend.GENRE_KO[g] || g); }
 
   // 표지 → 가로 이미지 → 작은 캡슐 순으로 시도 (게임 서비스가 최근 출시작의 해시 주소를 알고 있음)
   function img(id, cls) {
@@ -119,7 +118,7 @@
         var on = state.picks.indexOf(c.id) !== -1;
         return '<li><button type="button" class="gf-aip__item' + (on ? ' is-on' : '') + '" data-id="' + esc(c.id) + '" aria-pressed="' + on + '"' + (!on && full ? ' disabled' : '') + '>' +
           img(c.id, 'gf-aip__thumb') +
-          '<span class="gf-aip__itext"><b>' + esc(c.name) + '</b><small>' + esc(c.genres.map(ko).join(' · ')) + '</small></span>' +
+          '<span class="gf-aip__itext"><b>' + esc(c.name) + '</b><small>' + esc(GF.recommend.labels(c).join(' · ')) + '</small></span>' +
           '<span class="gf-aip__tog" aria-hidden="true">' + (on ? '✓ 선택됨' : '+ 추가') + '</span>' +
         '</button></li>';
       }).join('') + '</ul>';
@@ -209,6 +208,7 @@
       setTitle('AI 추천 · 추천 결과');
       var games = result.items.map(function (x, i) {
         var g = svc.catalogGame(x.game);
+        g.genres = GF.recommend.labels(x.game);
         g.fit = x.fit; g.reasons = x.reasons; g.rankNo = i + 1;
         return g;
       });
