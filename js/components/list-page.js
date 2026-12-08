@@ -11,11 +11,12 @@
  *   route, kicker, title, description, noun,            // noun: 개수 표시용 이름 ("할인 게임" → "할인 게임 24개")
  *   groups: [{ label, title?, param, def, multi?, options: [{id,label}] }],   // 칩 필터 그룹들 (주소 쿼리 이름 = param)
  *        //   multi: true 면 여러 개 선택(같은 그룹 안은 OR) → 값은 id 배열, 주소엔 param=a,b. title 이 있으면 그룹 앞에 보이는 이름을 붙임
+ *        //   showIf: { param, value } — 다른 그룹이 그 값일 때만 이 그룹을 보여줌(안 보일 때는 값이 기본값으로 돌아감). 예: 인기 순위의 PS5 지역 선택
  *   chips: {...}                                        // groups 에 그룹 하나만 쓸 때의 줄임 표기 (단일 선택)
  *   sort:  { label, param, def, options: [{id,label}] },   // 선택 사항: 정렬 select
  *   query: { param, label, placeholder, prompt, required, max },   // 선택 사항: 검색어(주소 쿼리 param). required 면 비었을 때 prompt 안내만 보여줌
  *   unsupported(params) → 안내 문구 | '',                // 선택 사항: 주소에 이 페이지가 못 다루는 필터(예: 콘솔 플랫폼)가 있으면 목록 대신 이유를 보여줌
- *   descFor(filters), docTitleFor(filters),              // 선택 사항: 필터에 따라 바뀌는 설명·문서 제목
+ *   descFor(filters), docTitleFor(filters), noteFor(filters),   // 선택 사항: 필터에 따라 바뀌는 설명·문서 제목·하단 안내문(없으면 note)
  *   card: 'row' | 'release' | 'rankrow' | 'result',      // game-card.js 의 카드 종류
  *   firstCursor,                                        // 선택 사항: 첫 요청의 cursor (기본 0)
  *   load(filters, cursor) → Promise<{ items, hasMore, next, asOf?, total?, notice?: { text, href?, label? } }>,   // notice: 목록 위에 보이는 안내(링크 선택)
@@ -71,6 +72,9 @@
           out[c.param] = has(c.options, v) ? v : c.def;
         }
       });
+      groups.forEach(function (g) {   // 조건(showIf)이 안 맞아 숨겨진 그룹은 기본값으로
+        if (g.showIf && out[g.showIf.param] !== g.showIf.value) out[g.param] = defOf(g);
+      });
       if (query) out[query.param] = String((params && params[query.param]) || '').trim().slice(0, query.max || 100);
       return out;
     }
@@ -95,7 +99,7 @@
     // ---------- 뼈대 ----------
     var tools = '';
     groups.forEach(function (g) {
-      tools += '<div class="gf-toolgroup">' +
+      tools += '<div class="gf-toolgroup" data-param="' + esc(g.param) + '">' +
         (g.title ? '<span class="gf-toolgroup__title">' + esc(g.title) + '</span>' : '') +
         '<div class="gf-chips" role="group" aria-label="' + esc(g.label) + '">' +
           g.options.map(function (o) {
@@ -131,11 +135,13 @@
         '<p class="gf-page__notice" hidden></p>' +
         '<div class="gf-page__list"></div>' +
         '<div class="gf-page__more"></div>' +
-        '<p class="gf-section__note">' + (MOCK && cfg.mockNote ? esc(cfg.mockNote) + ' ' : '') + esc(cfg.note || '') + '</p>' +
+        '<p class="gf-section__note"></p>' +
       '</div>';
 
     var titleEl = root.querySelector('.gf-page__title');
     var descEl = root.querySelector('.gf-section__desc');
+    var noteEl = root.querySelector('.gf-section__note');
+    var groupEls = root.querySelectorAll('.gf-toolgroup');
     var formEl = root.querySelector('.gf-page__search');
     var inputEl = formEl && formEl.querySelector('input');
     var chipEls = root.querySelectorAll('.gf-chip');
@@ -157,6 +163,11 @@
       if (sortEl) sortEl.value = filters[cfg.sort.param];
       if (inputEl) inputEl.value = filters[query.param];
       descEl.textContent = cfg.descFor ? cfg.descFor(filters) : cfg.description;
+      noteEl.textContent = (MOCK && cfg.mockNote ? cfg.mockNote + ' ' : '') + (cfg.noteFor ? cfg.noteFor(filters) : (cfg.note || ''));
+      groupEls.forEach(function (el) {   // showIf 조건이 맞을 때만 그룹을 보여줌
+        var g = groups.filter(function (x) { return x.param === el.dataset.param; })[0];
+        el.hidden = !!(g && g.showIf && filters[g.showIf.param] !== g.showIf.value);
+      });
     }
 
     function setCount(text) { countEl.textContent = text; }

@@ -121,15 +121,33 @@
       title: '인기 순위',
       description: 'Steam에서 지금 가장 많은 사람이 플레이하는 게임 TOP 100을 확인해 보세요.',
       noun: '인기 게임',
+      groups: [
+        { label: '플랫폼 선택', title: '플랫폼', param: 'platform', def: 'pc', options: [{ id: 'pc', label: 'PC (Steam)' }, { id: 'ps5', label: 'PS5' }] },
+        { label: 'PS5 순위 지역 선택', title: '지역', param: 'region', def: 'us', showIf: { param: 'platform', value: 'ps5' },
+          options: [{ id: 'us', label: '미국·캐나다' }, { id: 'eu', label: '유럽' }] }
+      ],
+      descFor: function (f) {
+        return f.platform === 'ps5'
+          ? 'PlayStation Store에서 지난달 가장 많이 다운로드된 PS5 게임 TOP 20을 지역별로 확인해 보세요.'
+          : 'Steam에서 지금 가장 많은 사람이 플레이하는 게임 TOP 100을 확인해 보세요.';
+      },
+      docTitleFor: function (f) { return f.platform === 'ps5' ? 'PS5 인기 순위' : '인기 순위'; },
       card: 'rankrow',
       firstCursor: 0,   // game-service 의 getRankList offset
       empty: '표시할 인기 게임이 없습니다.',
       mockNote: '개발 단계의 예시 데이터입니다. 순위와 평점은 실제 인기 순위가 아닌 임시 값입니다.',
-      note: '데이터: Steam 공식 인기 차트(하루 단위 집계를 미리 받아 둔 것이라 실시간이 아니며 기준일 시점의 순위입니다). ' +
-            '숫자는 그날 게임을 플레이한 최대 동시접속자 수이고, 순위는 Steam의 공식 집계라 숫자 크기와 항상 일치하지는 않습니다. ' +
-            '순위 변동은 지난주 순위와 비교한 값이며, 게임이 아닌 항목(모드 등)은 제외해 순위 번호가 건너뛸 수 있습니다. ' +
-            '플랫폼·장르 필터는 데이터가 없어 아직 제공하지 않습니다.',
-      load: function (f, cursor) { return svc.getRankList(cursor); }
+      noteFor: function (f) {
+        if (f.platform === 'ps5') {
+          return '데이터: PlayStation 공식 블로그의 월간 다운로드 순위(PlayStation Store: 월별 top downloads). 한 달에 한 번 발표되어 실시간이 아니며, ' +
+                 '순위에는 게임 이름만 공개되고 다운로드 수는 공개되지 않습니다. 업그레이드 구매는 포함되지 않고, 지역마다 같은 게임의 이름이 다를 수 있습니다. ' +
+                 '게임 이미지·장르는 RAWG에서 이름이 같은 게임을 찾아 연결한 것이라, 찾지 못한 게임은 이름만 표시합니다. 한국이 포함된 아시아 순위는 이번 발표에 없어 제공하지 않습니다.';
+        }
+        return '데이터: Steam 공식 인기 차트(하루 단위 집계를 미리 받아 둔 것이라 실시간이 아니며 기준일 시점의 순위입니다). ' +
+               '숫자는 그날 게임을 플레이한 최대 동시접속자 수이고, 순위는 Steam의 공식 집계라 숫자 크기와 항상 일치하지는 않습니다. ' +
+               '순위 변동은 지난주 순위와 비교한 값이며, 게임이 아닌 항목(모드 등)은 제외해 순위 번호가 건너뛸 수 있습니다. ' +
+               '장르 필터는 데이터가 없어 아직 제공하지 않습니다. 다른 콘솔은 순위 데이터를 구하지 못해 PS5만 제공합니다.';
+      },
+      load: function (f, cursor) { return f.platform === 'ps5' ? svc.getPsRankList(f.region) : svc.getRankList(cursor); }
     },
 
     'new': {

@@ -22,6 +22,7 @@
 
 /* 칩 그룹 여러 개 (게임 찾기): 그룹마다 이름 + 칩들을 한 줄씩 쌓음 */
 .gf-toolgroup { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; min-width: 0; }
+.gf-toolgroup[hidden] { display: none; }
 .gf-toolgroup__title { min-width: 5.6em; color: var(--muted); font-size: 15px; font-weight: 700; }
 .gf-page__tools.is-stacked { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 14px; }
 .gf-page__tools.is-stacked .gf-select { align-self: flex-start; margin-top: 6px; }

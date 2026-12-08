@@ -431,6 +431,41 @@
     });
   }
 
+  // ---------- PS5 인기 순위 (#/rank?platform=ps5) ----------
+  // scripts/fetch-psn-chart.mjs 가 만든 data/charts/psn-ps5.js (PlayStation 공식 블로그의 월간 다운로드 순위, 지역별 20개, 이름만 있음).
+  // 이름 → 게임 연결: ① RAWG 콘솔 목록에 같은 이름이 있으면 그 게임(이미지·장르·상세) ② 없으면 PC 카탈로그의 같은 이름 ③ 둘 다 없으면 링크·이미지 없이 이름만 표시
+  function psChartGame(name, n, con, cat) {
+    var k = normTitle(name), c = con && con.byTitle[k], g;
+    if (c) {
+      g = consoleGame(c);
+    } else {
+      if (cat && !cat._byTitle) {
+        cat._byTitle = {};
+        cat.items.forEach(function (x) { var t = normTitle(x.name); if (!cat._byTitle[t]) cat._byTitle[t] = x; });
+      }
+      var p = cat && cat._byTitle[k];
+      g = p ? catalogGame(p) : { id: 'ps5-rank-' + n, noLink: true, title: name, coverImage: '', headerImage: '', thumbImage: '', genres: [], platforms: ['ps5'] };
+    }
+    g.title = name;       // 순위표에 적힌 이름 그대로
+    g.ranking = n;
+    g.note = '';
+    return g;
+  }
+
+  /** getPsRankList(region) → Promise<{ items, hasMore: false, asOf }> — region: 'us' | 'eu' … (순위표의 지역 열). 지역 열이 없으면 빈 목록 */
+  function getPsRankList(region) {
+    var mode = mockMode();
+    if (mode) return mockRespond([], mode).then(function (r) { return { items: Array.isArray(r) ? r : [], hasMore: false }; });
+    return loadDataScript('data/charts/psn-ps5.js', 'psnChart').then(function (chart) {
+      return Promise.all([getConsole(), getCatalog().catch(function () { return null; })]).then(function (res) {
+        var col = (chart.regions || []).filter(function (r) { return r.id === region; })[0];
+        var items = col ? col.items.map(function (name, i) { return psChartGame(name, i + 1, res[0], res[1]); }) : [];
+        var m = /^(\d{4})-(\d{2})$/.exec(chart.month || '');
+        return { items: items, hasMore: false, asOf: m ? m[1] + '년 ' + parseInt(m[2], 10) + '월' : asOfText(chart.publishedAt) };
+      });
+    });
+  }
+
   // ---------- 신작 전체 목록 (#/new) ----------
   // CheapShark 는 출시일 정렬(sortBy=Release)의 앞쪽에 "미래 날짜"(잘못된 값 포함)가 많고(첫 페이지 60개 중 출시된 것 16개, 그중 리뷰 50개 이상 5개),
   // 한 페이지가 며칠치뿐이라 → 한 번 요청에 여러 API 페이지를 이어서 받아 최소 REL_MIN_ITEMS 개를 채움.
@@ -1167,6 +1202,7 @@
     getSaleList:     getSaleList,
     getReleaseList:  getReleaseList,
     getRankList:     getRankList,
+    getPsRankList:   getPsRankList,
     getSearchList:   getSearchList,
     getFindList:     getFindList,
     imageUrls: function (appId) { return { cover: steamCover(appId), header: steamArt(appId, 'header.jpg'), thumb: steamThumb(appId) }; },   // 이미지 주소 (AI 추천 화면 등에서 사용)

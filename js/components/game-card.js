@@ -258,7 +258,10 @@
           '<span class="gf-card__no" aria-hidden="true">' + n + '</span>' +
           media(g, 'row', i) +
           '<div class="gf-card__body">' +
-            '<h3 class="gf-card__title"><a class="gf-card__stretch" href="' + href(g) + '"><span class="sr-only">' + n + '위 </span>' + esc(g.title) + '</a></h3>' +
+            // 연결된 게임 정보가 없는 순위(예: PS5 순위표에만 있는 게임)는 링크 없이 이름만 보여줌
+            (g.noLink
+              ? '<h3 class="gf-card__title"><span class="sr-only">' + n + '위 </span>' + esc(g.title) + '</h3>'
+              : '<h3 class="gf-card__title"><a class="gf-card__stretch" href="' + href(g) + '"><span class="sr-only">' + n + '위 </span>' + esc(g.title) + '</a></h3>') +
             '<p class="gf-card__meta">' + meta + '</p>' +
           '</div>' +
           right +
