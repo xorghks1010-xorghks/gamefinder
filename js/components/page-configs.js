@@ -39,11 +39,14 @@
       route: 'find',
       kicker: 'FIND',
       title: '게임 찾기',
-      description: '장르와 플레이 방식을 골라 내 취향에 맞는 게임을 찾아보세요.',
+      description: '플랫폼·장르·플레이 방식을 골라 내 취향에 맞는 게임을 찾아보세요.',
       noun: '게임',
       loadingText: '게임을 찾는 중…',
       query: { param: 'q', label: '게임명으로 좁히기', placeholder: '게임명·분류로 좁히기 (한글·영어)', max: 100 },
       groups: [
+        { label: '플랫폼 선택 (여러 개 선택 가능)', title: '플랫폼', param: 'platform', multi: true, options: [
+          { id: 'pc', label: 'PC' }, { id: 'ps5', label: 'PS5' }, { id: 'xbox', label: 'Xbox Series X|S' }, { id: 'switch2', label: 'Switch / Switch 2' }
+        ] },
         { label: '장르 선택 (여러 개 선택 가능)', title: '장르', param: 'genre', multi: true, options: [
           { id: 'action', label: '액션' }, { id: 'adventure', label: '어드벤처' }, { id: 'rpg', label: 'RPG' },
           { id: 'strategy', label: '전략' }, { id: 'simulation', label: '시뮬레이션' }, { id: 'sports', label: '스포츠' },
@@ -70,10 +73,6 @@
       // 메인의 플랫폼·장르 타일(#/find?platform=ps5, ?genre=horror)이 가리키는 것 중 데이터가 없는 것은 이유를 알려줌
       unsupported: function (p) {
         var known = { action: 1, adventure: 1, rpg: 1, strategy: 1, simulation: 1, sports: 1, racing: 1, indie: 1, casual: 1, mmo: 1 };
-        if (p.platform && p.platform !== 'pc') {
-          var plat = svc.getPlatforms().filter(function (x) { return x.id === p.platform; })[0];
-          return '현재는 PC(Steam) 게임 데이터만 제공해서 ' + (plat ? plat.name : p.platform) + ' 게임은 찾을 수 없어요.';
-        }
         var bad = String(p.genre || '').split(',').filter(function (g) { return g && !known[g]; });
         if (bad.length) {
           var names = bad.map(function (id) {
@@ -91,7 +90,7 @@
             '게임명 키워드만 입력하면 이 목록에 없는 게임도 함께 찾아 보여드립니다. ' +
             '같은 그룹에서 여러 개를 고르면 하나라도 해당되는 게임을, 다른 그룹과는 모두 만족하는 게임을 보여줍니다. ' +
             '세부 분류(FPS·공포·오픈 월드 등)는 Steam 사용자들이 투표로 붙인 태그(SteamSpy)에서 가져왔으며, 투표가 많은 태그만 반영해 정확한 분류가 아닐 수 있습니다. ' +
-            '콘솔 플랫폼은 데이터가 없어 아직 제공하지 않습니다.',
+            '플랫폼을 고르지 않으면 PC 목록을 보여줍니다. 콘솔(PS5·Xbox Series X|S·Switch) 목록은 RAWG에서 미리 받아 둔 인기·최근 게임이며 가격 정보는 없습니다. RAWG는 Switch와 Switch 2를 구분하지 않습니다.',
       load: function (f, cursor) { return svc.getFindList(f, cursor); }
     },
 
@@ -102,15 +101,16 @@
       description: '게임 이름으로 찾아보세요.',
       noun: '검색 결과',
       loadingText: '검색 중…',
-      query: { param: 'q', label: '게임명 검색', required: true, placeholder: '게임명·장르를 입력하세요 (예: 몬헌, elden, 협동)', prompt: '검색어를 입력해 주세요. 게임 이름(한글·영어)이나 장르·플레이 방식(예: RPG, 액션, 협동, 무료)으로 찾을 수 있습니다.', max: 100 },
+      query: { param: 'q', label: '게임명 검색', required: true, placeholder: '게임명·장르를 입력하세요 (예: 젤다, elden, 협동)', prompt: '검색어를 입력해 주세요. 게임 이름(한글·영어)이나 장르·플레이 방식(예: RPG, 액션, 협동, 무료)으로 찾을 수 있습니다.', max: 100 },
       descFor: function (f) { return f.q ? '‘' + f.q + '’ 검색 결과입니다.' : '게임 이름으로 찾아보세요.'; },
       docTitleFor: function (f) { return f.q ? '‘' + f.q + '’ 검색' : '검색'; },
       card: 'result',
       empty: function (f) { return '‘' + f.q + '’에 대한 검색 결과가 없습니다. 철자를 확인하거나 영어 이름으로 다시 검색해 보세요. 한글 이름은 일부 게임만 찾을 수 있습니다.'; },
       mockNote: '개발 단계의 예시 데이터에서 찾은 결과입니다.',
       note: '데이터: CheapShark · Steam · FreeToGame. Steam·Epic Games에서 가격이 확인되는 게임, Steam 인기 차트의 게임, 무료 온라인 게임을 함께 찾습니다. ' +
-            '한글 게임 이름·시리즈명·줄임말(몬헌, 위쳐, 배그 등)로도 검색할 수 있습니다. 한국어 이름은 Wikidata(CC0)와 직접 만든 사전을 사용해 일부 게임은 영어 이름으로만 찾을 수 있습니다. ' +
+            '한글 게임 이름·시리즈명·줄임말(젤다, 몬헌, 배그 등)로도 검색할 수 있습니다. 한국어 이름은 Wikidata(CC0)와 직접 만든 사전을 사용해 일부 게임은 영어 이름으로만 찾을 수 있습니다. ' +
             '장르·플레이 방식·무료 같은 분류 이름(RPG, 액션, 협동, 무료 등)을 입력하면 인기 게임 약 600개 중 해당 분류의 게임을 먼저 보여드립니다. ' +
+            '콘솔(PS5·Xbox·Switch) 게임은 RAWG에서 미리 받아 둔 목록에서 함께 찾으며 가격 정보는 없습니다. ' +
             '결과는 이름이 검색어와 가까운 순서이며, 가격은 USD 기준입니다.',
       load: function (f, cursor) { return svc.getSearchList(f.q, cursor); }
     },

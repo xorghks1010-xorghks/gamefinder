@@ -627,9 +627,10 @@
       getChart(),
       getFtg(),
       (tagOf(q) || korean) ? getCatalog().catch(function () { return null; }) : null,   // 분류 이름(rpg·액션·협동·무료)이나 한글 이름을 찾을 때만 카탈로그 조회
+      getConsole(),
       matcher
     ]).then(function (res) {
-      var deals = res[0], chart = res[1], ftg = res[2], cat = res[3], m = res[4], lower = q.toLowerCase(), tag = tagOf(q);
+      var deals = res[0], chart = res[1], ftg = res[2], cat = res[3], con = res[4], m = res[5], lower = q.toLowerCase(), tag = tagOf(q);
       var out = [], seenApp = {}, seenTitle = {};
       function add(g, pop) {
         var t = normTitle(g.title);
@@ -705,6 +706,13 @@
         g.steamApp = c.id;
         add(g, c.reviews);
       });
+
+      // ⑤ 콘솔 게임(RAWG): 이미 있는 제목이면 플랫폼만 더하고, 없으면 새 결과로 추가
+      if (con) {
+        out.forEach(function (g) { withConsolePlatforms(g, con); });
+        con.items.filter(function (c) { return m.test(c.name); }).slice(0, 60)
+          .forEach(function (c) { add(consoleGame(c), c.added); });
+      }
 
       out.sort(function (a, b) {
         if (a._aliasHit !== b._aliasHit) return a._aliasHit ? -1 : 1;
@@ -810,11 +818,16 @@
         return Array.isArray(r) ? { items: r, hasMore: false } : r;   // ?mock=empty 는 [] 로 응답함
       });
     }
+    var platform = f.platform || [];
+    var picked = platform.filter(function (p) { return CONSOLES.indexOf(p) !== -1; });
+    if (picked.length) return findWithConsole(f, offset, picked);
     var hasChips = !!((f.genre && f.genre.length) || (f.mode && f.mode.length) || (f.sub && f.sub.length) || (f.price && f.price !== 'all'));
     // 키워드만 있고(분류 이름이 아님) 칩 필터가 없으면, 카탈로그(약 600개)에 없는 게임도 전체 검색(CheapShark 등)으로 보충함
     var broadP = (f.q && !tagOf(f.q) && !hasChips) ? searchAll(f.q).catch(function () { return []; }) : Promise.resolve([]);
-    return Promise.all([getCatalog(), broadP, nameQuery(f.q || '')]).then(function (res) {
-      var cat = res[0], broad = res[1], m = res[2];
+    return Promise.all([getCatalog(), broadP, getConsole(), nameQuery(f.q || '')]).then(function (res) {
+      var cat = res[0], con = res[2], m = res[3];
+      // 플랫폼에서 PC 만 골랐으면 콘솔 전용 게임은 보충하지 않음
+      var broad = platform.length ? res[1].filter(function (g) { return (g.platforms || ['pc']).indexOf('pc') !== -1; }) : res[1];
       var genres = (f.genre || []).map(function (id) { return GENRE_ID[id]; }).filter(Boolean);
       var tags = f.mode || [];
       var subs = f.sub || [];
@@ -837,7 +850,7 @@
       };
       list.sort(by[f.sort] || by.popular);
       var shown = list.map(function (c) {
-        var g = catalogGame(c);
+        var g = withConsolePlatforms(catalogGame(c), con);
         if (nq) g.koName = m.koName(c.name);
         return g;
       });
@@ -861,6 +874,98 @@
         asOf: asOfText((cat.updatedAt || '').slice(0, 10)),
         total: shown.length,
         notice: notice
+      };
+    });
+  }
+
+  // ---------- 콘솔 게임 (RAWG) ----------
+  // scripts/fetch-console.mjs 가 만든 data/console/games.js. 파일이 없으면 null → PC 데이터만으로 그대로 동작
+  var CONSOLES = ['ps5', 'xbox', 'switch2'];
+
+  function getConsole() {
+    return loadDataScript('data/console/games.js', 'consoleData').then(function (j) {
+      if (!j.byTitle) {
+        j.byTitle = {};
+        j.items.forEach(function (c) { var t = normTitle(c.name); if (!j.byTitle[t]) j.byTitle[t] = c; });
+      }
+      return j;
+    }).catch(function () { return null; });
+  }
+
+  function rawgImage(url, width) { return String(url || '').replace('/media/games/', '/media/resize/' + width + '/-/games/').replace('/media/screenshots/', '/media/resize/' + width + '/-/screenshots/'); }
+  function rawgUrl(c) { return 'https://rawg.io/games/' + encodeURIComponent(c.slug); }
+  function mergePlatforms(a, b) {
+    return ['pc'].concat(CONSOLES).filter(function (p) { return a.indexOf(p) !== -1 || b.indexOf(p) !== -1; });
+  }
+
+  function consoleGame(c) {
+    return {
+      id: 'rawg-' + c.id, title: c.name, coverImage: '', headerImage: rawgImage(c.image, 640), thumbImage: '',
+      genres: c.genres.map(function (g) { return GENRE_KO[g] || g; }).concat(c.sub.slice(0, 2).map(function (t) { return SUB_KO[t] || t; })),
+      platforms: c.platforms, source: 'RAWG', metacritic: c.metacritic || null,
+      note: c.released ? c.released.slice(0, 4) + '년 출시' : ''
+    };
+  }
+
+  // PC 쪽 결과에 같은 이름의 콘솔판이 있으면 플랫폼을 함께 표시
+  function withConsolePlatforms(g, con) {
+    var c = con && con.byTitle[normTitle(g.title)];
+    if (c) g.platforms = mergePlatforms(g.platforms || ['pc'], c.platforms);
+    return g;
+  }
+
+  function findWithConsole(f, offset, picked) {
+    var withPc = f.platform.indexOf('pc') !== -1, priced = !!(f.price && f.price !== 'all');
+    return Promise.all([getConsole(), withPc ? getCatalog() : null, nameQuery(f.q || '')]).then(function (res) {
+      var con = res[0], cat = res[1], m = res[2];
+      if (!con) throw new Error('no console data');
+      var nq = f.q ? normTitle(f.q) : '', kwTag = f.q ? tagOf(f.q) : null;
+      var genres = (f.genre || []).map(function (id) { return GENRE_ID[id]; }).filter(Boolean);
+      function any(want, have) { return !want || !want.length || want.some(function (x) { return have.indexOf(x) !== -1; }); }
+      function match(c) {
+        return any(genres, c.genres) && any(f.mode, c.tags) && any(f.sub, c.sub || []) &&
+          (!nq || m.test(c.name) || !!(kwTag && kwTag.kind !== 'free' && catalogHasTag(c, kwTag)));
+      }
+      var rows = [], byTitle = {};
+      if (cat) cat.items.filter(function (c) { return match(c) && (!priced || (f.price === 'free') === !!c.free); })
+        .sort(function (a, b) { return b.reviews - a.reviews; })
+        .forEach(function (c, i, all) {
+          var row = { c: c, g: withConsolePlatforms(catalogGame(c), con), pop: i / all.length };
+          byTitle[normTitle(c.name)] = row; rows.push(row);
+        });
+      // 콘솔 게임은 가격·무료 정보가 없어 가격 필터가 걸리면 제외
+      if (!priced) con.items.filter(function (c) { return any(picked, c.platforms) && match(c); })
+        .forEach(function (c, i, all) {
+          if (!byTitle[normTitle(c.name)]) rows.push({ c: c, g: consoleGame(c), pop: i / all.length });
+        });
+      // 인기순은 출처마다 기준(리뷰 수 / RAWG 등록 수)이 달라, 각 목록 안의 순위 비율로 섞음
+      var by = {
+        popular: function (a, b) { return a.pop - b.pop; },
+        score:   function (a, b) { return (b.c.metacritic || -1) - (a.c.metacritic || -1) || a.pop - b.pop; },
+        'new':   function (a, b) { return (b.c.released || '').localeCompare(a.c.released || ''); },
+        name:    function (a, b) { return a.c.name.toLowerCase().localeCompare(b.c.name.toLowerCase()); }
+      };
+      rows.sort(by[f.sort] || by.popular);
+      if (nq) rows.forEach(function (r) { r.g.koName = m.koName(r.c.name); });
+      return {
+        items: rows.slice(offset, offset + FIND_STEP).map(function (r) { return r.g; }),
+        hasMore: offset + FIND_STEP < rows.length, next: offset + FIND_STEP, total: rows.length,
+        asOf: asOfText((con.updatedAt || '').slice(0, 10)),
+        notice: priced ? { text: '콘솔 게임은 가격 정보가 없어 가격 필터를 고르면 결과에서 빠져요.' } : null
+      };
+    });
+  }
+
+  function consoleDetail(numId) {
+    return getConsole().then(function (con) {
+      var c = con && con.items.filter(function (x) { return String(x.id) === numId; })[0];
+      if (!c) throw notFound();
+      var g = consoleGame(c);
+      return {
+        id: g.id, title: c.name, source: 'RAWG', free: false, origin: '', heroImage: rawgImage(c.image, 1280), headerImage: g.headerImage,
+        coverImage: '', steamAppId: '', genres: g.genres, platforms: c.platforms, releaseDate: c.released || null,
+        rating: c.metacritic ? { metacritic: c.metacritic } : null, deals: [], cheapestEver: null, description: '', screenshots: [],
+        developer: '', publisher: '', officialUrl: '', requirements: [], rawgUrl: rawgUrl(c)
       };
     });
   }
@@ -1044,8 +1149,14 @@
   function getGameDetail(id) {
     id = String(id || '');
     var isSteam = /^[0-9]+$/.test(id), isFtg = id.indexOf('ftg-') === 0;
+    if (!mockMode() && /^rawg-[0-9]+$/.test(id)) return consoleDetail(id.slice(5));
     if (mockMode() || (!isSteam && !isFtg)) return mockDetail(id);
-    return isFtg ? ftgDetail(id.slice(4)) : steamDetail(id);
+    if (isFtg) return ftgDetail(id.slice(4));
+    return Promise.all([steamDetail(id), getConsole()]).then(function (res) {
+      var g = res[0], c = res[1] && res[1].byTitle[normTitle(g.title)];
+      if (c) { g.platforms = mergePlatforms(g.platforms, c.platforms); g.rawgUrl = rawgUrl(c); }
+      return g;
+    });
   }
 
   GF.gameService = {

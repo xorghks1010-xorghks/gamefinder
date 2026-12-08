@@ -75,7 +75,7 @@
     { id: 'pc',      name: 'PC',                 shortName: 'PC' },
     { id: 'ps5',     name: 'PlayStation 5',      shortName: 'PS5' },
     { id: 'xbox',    name: 'Xbox Series X|S',    shortName: 'Xbox' },
-    { id: 'switch2', name: 'Nintendo Switch 2',  shortName: 'Switch 2' }
+    { id: 'switch2', name: 'Nintendo Switch / Switch 2', shortName: 'Switch' }
   ];
 
   // Open World 는 장르가 아니라 태그이므로 포함하지 않음 (plan.md 06)

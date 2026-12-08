@@ -160,10 +160,12 @@
       var bg = g.heroImage || g.headerImage;
       var bgImg = bg ? '<img class="gf-dhero__img' + (g.heroImage ? '' : ' is-blur') + '" src="' + esc(bg) + '" alt="" decoding="async" referrerpolicy="no-referrer">' : '';
       var kicker = [g.source === '예시 데이터' ? '예시 데이터' : g.source, g.origin === 'KR' ? '국내 게임' : ''].filter(Boolean).join(' · ');
-      var chips = (g.genres || []).map(chip).join('') + chip('PC') + (g.releaseDate ? chip(fmt.formatDate(g.releaseDate)) : '');
+      var chips = (g.genres || []).map(chip).join('') + (g.platforms || ['pc']).map(GF.gameService.platformShortName).map(chip).join('') + (g.releaseDate ? chip(fmt.formatDate(g.releaseDate)) : '');
       var ctas = '';
       if (g.steamAppId) ctas += '<a class="gf-dcta gf-dcta--main" href="https://store.steampowered.com/app/' + esc(g.steamAppId) + '" target="_blank" rel="noopener noreferrer">Steam에서 보기' + EXTERNAL + '</a>';
       if (g.officialUrl) ctas += '<a class="gf-dcta' + (g.steamAppId ? '' : ' gf-dcta--main') + '" href="' + esc(g.officialUrl) + '" target="_blank" rel="noopener noreferrer">' + (g.free ? '무료로 플레이하기' : '공식 사이트') + EXTERNAL + '</a>';
+
+      if (g.rawgUrl) ctas += '<a class="gf-dcta' + (ctas ? '' : ' gf-dcta--main') + '" href="' + esc(g.rawgUrl) + '" target="_blank" rel="noopener noreferrer">RAWG에서 보기' + EXTERNAL + '</a>';
 
       root.innerHTML =
         '<article>' +
@@ -182,7 +184,7 @@
             '<div class="gf-dmain">' + mainHtml(g) + '</div>' +
             '<aside class="gf-dside" aria-label="게임 정보와 가격">' + infoHtml(g) + priceHtml(g) + '</aside>' +
           '</div>' +
-          '<div class="container"><p class="gf-dsource">' + (g.mock ? '개발 단계의 예시 데이터입니다.' : '데이터: CheapShark · Steam · FreeToGame (저작권은 각 게임 권리자에게 있습니다)') + '</p></div>' +
+          '<div class="container"><p class="gf-dsource">' + (g.mock ? '개발 단계의 예시 데이터입니다.' : '데이터: CheapShark · Steam · FreeToGame' + (g.rawgUrl ? ' · <a href="https://rawg.io" target="_blank" rel="noopener noreferrer">RAWG</a>' : '') + ' (저작권은 각 게임 권리자에게 있습니다)') + '</p></div>' +
         '</article>';
       focusTitle();
       setupTranslate(++renderToken);

@@ -206,8 +206,9 @@
   // 가격이 있으면 현재가(+정가·할인율), 무료 게임은 '무료', 가격 정보가 없으면 오른쪽 칸을 비움
   function result(g, i) {
     var d = g.deal;
-    var chip = d ? d.store : (g.origin === 'KR' ? '국내 온라인' : 'Steam');
-    var meta = esc([g.koName, (g.genres && g.genres.length) ? g.genres.join(', ') : '', g.note].filter(Boolean).join(' · '));
+    var chip = d ? d.store : (g.source === 'RAWG' ? '콘솔' : (g.origin === 'KR' ? '국내 온라인' : 'Steam'));
+    var platforms = (g.platforms || []).some(function (p) { return p !== 'pc'; }) ? g.platforms.map(GF.gameService.platformShortName).join('/') : '';
+    var meta = esc([g.koName, platforms, (g.genres && g.genres.length) ? g.genres.join(', ') : '', g.note].filter(Boolean).join(' · '));
     var right = '';
     if (d) {
       right = '<div class="gf-card__pricebox"><span class="gf-card__price-now">' + GF.utils.formatPrice(d.salePrice, d.currency) + '</span>' +
