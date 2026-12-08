@@ -1,0 +1,78 @@
+{
+ "id": "1446780",
+ "name": "MONSTER HUNTER RISE",
+ "description": "역동하는 사냥 본능! 사냥에 새로운 바람을 불러일으킬, 종횡무진으로 도약하는 액션. 마음 가는 대로 달릴 수 있는 필드. 미지의 흥분과 놀라움을 선사할 새로운 몬스터들. 이제껏 없었던 사냥 체험이 「MONSTER HUNTER RISE」에서 헌터들을 기다린다!",
+ "descLang": "ko",
+ "genres": [
+  "액션"
+ ],
+ "developers": [
+  "CAPCOM Co., Ltd."
+ ],
+ "publishers": [
+  "CAPCOM Co., Ltd."
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_f8249da14987e3c2d10fd4024736f28774c713da.600x338.jpg?t=1792548454",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_f8249da14987e3c2d10fd4024736f28774c713da.1920x1080.jpg?t=1792548454"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_25686086b61ca88a859bc20d588682be92ab4d63.600x338.jpg?t=1792548454",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_25686086b61ca88a859bc20d588682be92ab4d63.1920x1080.jpg?t=1792548454"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_d8d96313f1049c800d37a3fc521f06f926fca3ac.600x338.jpg?t=1792548454",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_d8d96313f1049c800d37a3fc521f06f926fca3ac.1920x1080.jpg?t=1792548454"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_961c552a99c5c64689bebf0e272b13c80947f644.600x338.jpg?t=1792548454",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_961c552a99c5c64689bebf0e272b13c80947f644.1920x1080.jpg?t=1792548454"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_3f1a758231a78ab3cdd76c2f8f04d5bbec45faeb.600x338.jpg?t=1792548454",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_3f1a758231a78ab3cdd76c2f8f04d5bbec45faeb.1920x1080.jpg?t=1792548454"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_5a601d6ecee22fcd0cb6142aec5ff7de1e1de091.600x338.jpg?t=1792548454",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_5a601d6ecee22fcd0cb6142aec5ff7de1e1de091.1920x1080.jpg?t=1792548454"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 (64-bit)"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-4130 / Intel Core i5-3470 / AMD FX-6100"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GT 1030 (DDR4) / AMD Radeon RX 550"
+  ],
+  [
+   "DirectX",
+   "버전 12"
+  ],
+  [
+   "네트워크",
+   "초고속 인터넷 연결"
+  ],
+  [
+   "저장 공간",
+   "36 GB 사용 가능 공간"
+  ],
+  [
+   "추가 사항",
+   "1080p/30fps when graphics settings are set to \"Low\"."
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-08T11:32:23.387Z"
+}

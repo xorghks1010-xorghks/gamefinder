@@ -1,0 +1,80 @@
+{
+ "id": "5588570",
+ "name": "My Cat Cafe Simulator",
+ "description": "꿈꾸던 고양이 카페를 만들어 보세요! 사랑스러운 고양이들을 입양하고 돌보며 카페를 사랑으로 가득 채우세요. 나만의 공간을 꾸미고, 개성 넘치는 고양이들을 모으고, 함께 놀며 손님들을 맞이하세요. 카페를 성장시켜 고양이들을 위한 최고의 아늑한 낙원을 만들어 보세요!!!",
+ "descLang": "ko",
+ "genres": [
+  "캐주얼",
+  "인디",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "Little Paw Games"
+ ],
+ "publishers": [
+  "Little Paw Games"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/95b8254e460b4e0b0ad1848411c6b155466a2a1c/ss_95b8254e460b4e0b0ad1848411c6b155466a2a1c.600x338.jpg?t=1796394246",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/95b8254e460b4e0b0ad1848411c6b155466a2a1c/ss_95b8254e460b4e0b0ad1848411c6b155466a2a1c.1920x1080.jpg?t=1796394246"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/c6f48ad5172ec45ebb4c788dcebea8de5ef99004/ss_c6f48ad5172ec45ebb4c788dcebea8de5ef99004.600x338.jpg?t=1796394246",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/c6f48ad5172ec45ebb4c788dcebea8de5ef99004/ss_c6f48ad5172ec45ebb4c788dcebea8de5ef99004.1920x1080.jpg?t=1796394246"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/a6aedb65177383c10d4fae7640e82a5ec326ab6c/ss_a6aedb65177383c10d4fae7640e82a5ec326ab6c.600x338.jpg?t=1796394246",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/a6aedb65177383c10d4fae7640e82a5ec326ab6c/ss_a6aedb65177383c10d4fae7640e82a5ec326ab6c.1920x1080.jpg?t=1796394246"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/c0b720cf1eb9c4cdc764cb446f9ebc1fb60fd483/ss_c0b720cf1eb9c4cdc764cb446f9ebc1fb60fd483.600x338.jpg?t=1796394246",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/c0b720cf1eb9c4cdc764cb446f9ebc1fb60fd483/ss_c0b720cf1eb9c4cdc764cb446f9ebc1fb60fd483.1920x1080.jpg?t=1796394246"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/036049864d30b8b00ee8f658edbbe81f252a21cf/ss_036049864d30b8b00ee8f658edbbe81f252a21cf.600x338.jpg?t=1796394246",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/036049864d30b8b00ee8f658edbbe81f252a21cf/ss_036049864d30b8b00ee8f658edbbe81f252a21cf.1920x1080.jpg?t=1796394246"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/0b42aa91a5750c7745837ae354e9f520781d2849/ss_0b42aa91a5750c7745837ae354e9f520781d2849.600x338.jpg?t=1796394246",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/0b42aa91a5750c7745837ae354e9f520781d2849/ss_0b42aa91a5750c7745837ae354e9f520781d2849.1920x1080.jpg?t=1796394246"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/120d76d114f08f5bc8b9b424e47bd6e86eff61b9/ss_120d76d114f08f5bc8b9b424e47bd6e86eff61b9.600x338.jpg?t=1796394246",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/120d76d114f08f5bc8b9b424e47bd6e86eff61b9/ss_120d76d114f08f5bc8b9b424e47bd6e86eff61b9.1920x1080.jpg?t=1796394246"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/7a0af05af4ca2373ca8612b068e02e2497df4ee3/ss_7a0af05af4ca2373ca8612b068e02e2497df4ee3.600x338.jpg?t=1796394246",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588570/7a0af05af4ca2373ca8612b068e02e2497df4ee3/ss_7a0af05af4ca2373ca8612b068e02e2497df4ee3.1920x1080.jpg?t=1796394246"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 / 11 (64-bit)"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5-8400 / AMD Ryzen 3 3300X"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 750 Ti or AMD Radeon RX 460"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "3 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-08T11:31:59.943Z"
+}

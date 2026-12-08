@@ -1,0 +1,63 @@
+{
+ "id": "2416100",
+ "name": "Goodnight Universe",
+ "description": "From the creators of Before Your Eyes — You are Isaac, a 6-month-old baby, developing mysterious psychic powers. What you want most is to be loved and accepted by your family, but a secretive tech corporation wants you for their own.",
+ "descLang": "en",
+ "genres": [
+  "어드벤처",
+  "인디"
+ ],
+ "developers": [
+  "Nice Dream"
+ ],
+ "publishers": [
+  "Skybound Games"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416100/ss_1270824949378653dbc9c7e7fa98c33754d7b110.600x338.jpg?t=1783634621",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416100/ss_1270824949378653dbc9c7e7fa98c33754d7b110.1920x1080.jpg?t=1783634621"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416100/ss_77d2d6bf15c0203536cfd26f55cd231febef6e0e.600x338.jpg?t=1783634621",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416100/ss_77d2d6bf15c0203536cfd26f55cd231febef6e0e.1920x1080.jpg?t=1783634621"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416100/ss_569eab33678df9f6baa03d50abff89ea51002184.600x338.jpg?t=1783634621",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416100/ss_569eab33678df9f6baa03d50abff89ea51002184.1920x1080.jpg?t=1783634621"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416100/ss_f678c1ba888e8debd626055ec38628cfae52ea94.600x338.jpg?t=1783634621",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416100/ss_f678c1ba888e8debd626055ec38628cfae52ea94.1920x1080.jpg?t=1783634621"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416100/ss_23a7e2b25fc2342d45a3857cc080a280ba2d0b38.600x338.jpg?t=1783634621",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416100/ss_23a7e2b25fc2342d45a3857cc080a280ba2d0b38.1920x1080.jpg?t=1783634621"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7 64-bit and above"
+  ],
+  [
+   "프로세서",
+   "AMD Athlon X4 880K 4Ghz or Intel Pentium G4500 3.5Ghz"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Intel HD Graphics 520 or AMD Radeon Vega Integrated Graphics"
+  ],
+  [
+   "저장 공간",
+   "5 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-08T11:32:18.294Z"
+}

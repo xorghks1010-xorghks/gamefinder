@@ -1,0 +1,75 @@
+{
+ "id": "5226410",
+ "name": "Golden Trivia Show",
+ "description": "혼자서도, 친구와 함께도 즐기는 퀴즈 쇼에 참가하세요. 금괴를 여러 보기에 나누어 놓으세요. 정답에 올려둔 금괴만이 피라냐가 가득한 수영장에 빠지지 않습니다. 끝까지 살아남을 수 있을까요?",
+ "descLang": "ko",
+ "genres": [
+  "캐주얼",
+  "인디"
+ ],
+ "developers": [
+  "Majorariatto"
+ ],
+ "publishers": [
+  "Majorariatto"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/34d20933da06cfc2bd559a8c64c770f4d06d884f/ss_34d20933da06cfc2bd559a8c64c770f4d06d884f.600x338.jpg?t=1796403980",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/34d20933da06cfc2bd559a8c64c770f4d06d884f/ss_34d20933da06cfc2bd559a8c64c770f4d06d884f.1920x1080.jpg?t=1796403980"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/1e01d380ad885aa1faa2748d49731397f365479a/ss_1e01d380ad885aa1faa2748d49731397f365479a.600x338.jpg?t=1796403980",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/1e01d380ad885aa1faa2748d49731397f365479a/ss_1e01d380ad885aa1faa2748d49731397f365479a.1920x1080.jpg?t=1796403980"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/d5f51c72b0f44f4909065709d6437e334970f10f/ss_d5f51c72b0f44f4909065709d6437e334970f10f.600x338.jpg?t=1796403980",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/d5f51c72b0f44f4909065709d6437e334970f10f/ss_d5f51c72b0f44f4909065709d6437e334970f10f.1920x1080.jpg?t=1796403980"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/5f94fb394361e83fbcdd8d9ee51689d750fff31d/ss_5f94fb394361e83fbcdd8d9ee51689d750fff31d.600x338.jpg?t=1796403980",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/5f94fb394361e83fbcdd8d9ee51689d750fff31d/ss_5f94fb394361e83fbcdd8d9ee51689d750fff31d.1920x1080.jpg?t=1796403980"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/4852541771027e64bdec3c36aa32248ffab73b83/ss_4852541771027e64bdec3c36aa32248ffab73b83.600x338.jpg?t=1796403980",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/4852541771027e64bdec3c36aa32248ffab73b83/ss_4852541771027e64bdec3c36aa32248ffab73b83.1920x1080.jpg?t=1796403980"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/cd408f2693403991b0e6f18f1bff64e829aaa6cf/ss_cd408f2693403991b0e6f18f1bff64e829aaa6cf.600x338.jpg?t=1796403980",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/cd408f2693403991b0e6f18f1bff64e829aaa6cf/ss_cd408f2693403991b0e6f18f1bff64e829aaa6cf.1920x1080.jpg?t=1796403980"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/dee05115cddee1ccc5ad0f2b6746530f2f11e6bd/ss_dee05115cddee1ccc5ad0f2b6746530f2f11e6bd.600x338.jpg?t=1796403980",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/dee05115cddee1ccc5ad0f2b6746530f2f11e6bd/ss_dee05115cddee1ccc5ad0f2b6746530f2f11e6bd.1920x1080.jpg?t=1796403980"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/46e6e8492feb2586bf129e230e5d9edcaf24b4aa/ss_46e6e8492feb2586bf129e230e5d9edcaf24b4aa.600x338.jpg?t=1796403980",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5226410/46e6e8492feb2586bf129e230e5d9edcaf24b4aa/ss_46e6e8492feb2586bf129e230e5d9edcaf24b4aa.1920x1080.jpg?t=1796403980"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "GTX 970"
+  ],
+  [
+   "저장 공간",
+   "400 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-08T11:32:03.302Z"
+}

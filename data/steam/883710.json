@@ -1,0 +1,82 @@
+{
+ "id": "883710",
+ "name": "BIOHAZARD RE:2",
+ "description": "모든 것이 플레이어의 상상을 뛰어 넘는다. 1998년 9월 라쿤시티를 덮친 생물재해. 좀비가 생자를 찢는 지옥으로부터 돌아온다. 이 궁지, 공포, 퀄리티. 누구도 본적없는 바이오하자드, 『BIOHAZARD RE:2』 시리즈 굴지의 걸작, 그 재탄생을 목격한다. 이 참극에 삼켜지지 마라.",
+ "descLang": "ko",
+ "genres": [
+  "액션"
+ ],
+ "developers": [
+  "CAPCOM Co., Ltd."
+ ],
+ "publishers": [
+  "CAPCOM Co., Ltd."
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_1392581cd29817e44099cf05416b70ffb159c58b.600x338.jpg?t=1779433152",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_1392581cd29817e44099cf05416b70ffb159c58b.1920x1080.jpg?t=1779433152"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_153bd5afa0b45e74b0242a3805dc29aab9f1685e.600x338.jpg?t=1779433152",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_153bd5afa0b45e74b0242a3805dc29aab9f1685e.1920x1080.jpg?t=1779433152"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cb998634747b70bbcf2dba34a2aef34808d039bf.600x338.jpg?t=1779433152",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cb998634747b70bbcf2dba34a2aef34808d039bf.1920x1080.jpg?t=1779433152"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cd289d2e809b3fcb236a4f193a43a16787c6bc87.600x338.jpg?t=1779433152",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_cd289d2e809b3fcb236a4f193a43a16787c6bc87.1920x1080.jpg?t=1779433152"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_bfbd61cde09efcfa36f6bc0b976b1ce5fda77bfe.600x338.jpg?t=1779433152",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_bfbd61cde09efcfa36f6bc0b976b1ce5fda77bfe.1920x1080.jpg?t=1779433152"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_2a5d36713b40b27d1b8ed68ddcbf408af76ec1a1.600x338.jpg?t=1779433152",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_2a5d36713b40b27d1b8ed68ddcbf408af76ec1a1.1920x1080.jpg?t=1779433152"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_3d6d32d7e17c139e81a6fc64954ef35c73e5478d.600x338.jpg?t=1779433152",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_3d6d32d7e17c139e81a6fc64954ef35c73e5478d.1920x1080.jpg?t=1779433152"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_a4adb597c2d4387df495fd997a3636d58ffeeac1.600x338.jpg?t=1779433152",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/ss_a4adb597c2d4387df495fd997a3636d58ffeeac1.1920x1080.jpg?t=1779433152"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "WINDOWS® 10 (64-BIT Required)"
+  ],
+  [
+   "프로세서",
+   "Intel® Core™ i5-4460 or AMD FX™-6300 or better"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA® GeForce® GTX 960 or AMD Radeon™ RX 460"
+  ],
+  [
+   "DirectX",
+   "버전 12"
+  ],
+  [
+   "저장 공간",
+   "26 GB 사용 가능 공간"
+  ],
+  [
+   "추가 사항",
+   "This game is expected to run at 1080p/30 FPS. If you have don't have enough graphics memory to run the game at your selected texture quality, you must go to Options > Graphics and lower the texture quality or shadow quality, or decrease the resolution. An internet connection is required for product activation. (Network connectivity uses Steam® developed by Valve® Corporation.)"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-08T11:32:13.312Z"
+}

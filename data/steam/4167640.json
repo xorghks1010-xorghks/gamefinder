@@ -1,0 +1,75 @@
+{
+ "id": "4167640",
+ "name": "Horde of Distraction",
+ "description": "클래식 RPG에서 영감을 받은 인크리멘탈 게임입니다. 몬스터와 싸우고, 희귀한 장비를 수집하며, 방대한 스킬 트리를 진행하고, 강력한 보스를 처치하세요!",
+ "descLang": "ko",
+ "genres": [
+  "캐주얼",
+  "인디"
+ ],
+ "developers": [
+  "Static Feed"
+ ],
+ "publishers": [
+  "Static Feed"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/c3b1d904d5c09db278f633cf0451c7fd4932c758/ss_c3b1d904d5c09db278f633cf0451c7fd4932c758.600x338.jpg?t=1796586291",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/c3b1d904d5c09db278f633cf0451c7fd4932c758/ss_c3b1d904d5c09db278f633cf0451c7fd4932c758.1920x1080.jpg?t=1796586291"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/430c7e3a78e284e52d9bf51191f8395e9455be0a/ss_430c7e3a78e284e52d9bf51191f8395e9455be0a.600x338.jpg?t=1796586291",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/430c7e3a78e284e52d9bf51191f8395e9455be0a/ss_430c7e3a78e284e52d9bf51191f8395e9455be0a.1920x1080.jpg?t=1796586291"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/02990544d24db3ae2c34c68c456e2f963f776f7c/ss_02990544d24db3ae2c34c68c456e2f963f776f7c.600x338.jpg?t=1796586291",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/02990544d24db3ae2c34c68c456e2f963f776f7c/ss_02990544d24db3ae2c34c68c456e2f963f776f7c.1920x1080.jpg?t=1796586291"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/e266639febcaa155e9dea2a53faca53dbfb2a464/ss_e266639febcaa155e9dea2a53faca53dbfb2a464.600x338.jpg?t=1796586291",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/e266639febcaa155e9dea2a53faca53dbfb2a464/ss_e266639febcaa155e9dea2a53faca53dbfb2a464.1920x1080.jpg?t=1796586291"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/a09de651044a67c0ad428dd77eeb62ba9aeeb4ef/ss_a09de651044a67c0ad428dd77eeb62ba9aeeb4ef.600x338.jpg?t=1796586291",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/a09de651044a67c0ad428dd77eeb62ba9aeeb4ef/ss_a09de651044a67c0ad428dd77eeb62ba9aeeb4ef.1920x1080.jpg?t=1796586291"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/c8050461ebd0051d18217e5772e7bea6e0b11ae6/ss_c8050461ebd0051d18217e5772e7bea6e0b11ae6.600x338.jpg?t=1796586291",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/c8050461ebd0051d18217e5772e7bea6e0b11ae6/ss_c8050461ebd0051d18217e5772e7bea6e0b11ae6.1920x1080.jpg?t=1796586291"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/4db70434799b50ebfde2cf1ac262fce036aa6bf0/ss_4db70434799b50ebfde2cf1ac262fce036aa6bf0.600x338.jpg?t=1796586291",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/4db70434799b50ebfde2cf1ac262fce036aa6bf0/ss_4db70434799b50ebfde2cf1ac262fce036aa6bf0.1920x1080.jpg?t=1796586291"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/1d59e2ef181e96a08fdf91ef25d5e341680b941b/ss_1d59e2ef181e96a08fdf91ef25d5e341680b941b.600x338.jpg?t=1796586291",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4167640/1d59e2ef181e96a08fdf91ef25d5e341680b941b/ss_1d59e2ef181e96a08fdf91ef25d5e341680b941b.1920x1080.jpg?t=1796586291"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 or newer"
+  ],
+  [
+   "프로세서",
+   "4 Cores / 2.5 GHz+"
+  ],
+  [
+   "메모리",
+   "4000 MB RAM"
+  ],
+  [
+   "그래픽",
+   "Intel Iris Xe / Nvidia GTX 970 / AMD"
+  ],
+  [
+   "저장 공간",
+   "4000 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-08T11:32:08.228Z"
+}

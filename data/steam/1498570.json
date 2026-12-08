@@ -1,0 +1,78 @@
+{
+ "id": "1498570",
+ "name": "THE KING OF FIGHTERS XV",
+ "description": "SHATTER ALL EXPECTATIONS 모든 것을 뛰어넘는 \"XV\"의 탄생!",
+ "descLang": "ko",
+ "genres": [
+  "액션"
+ ],
+ "developers": [
+  "SNK CORPORATION"
+ ],
+ "publishers": [
+  "SNK CORPORATION"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_a78f803bb251e541225b0d82b8c7ce30fc823bdd.600x338.jpg?t=1742873915",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_a78f803bb251e541225b0d82b8c7ce30fc823bdd.1920x1080.jpg?t=1742873915"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_67261dc701d58d1cdb581e155fb7185c7e8d6c90.600x338.jpg?t=1742873915",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_67261dc701d58d1cdb581e155fb7185c7e8d6c90.1920x1080.jpg?t=1742873915"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_303a91a683131f7deb6e07c304c48ccaf1c4edf1.600x338.jpg?t=1742873915",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_303a91a683131f7deb6e07c304c48ccaf1c4edf1.1920x1080.jpg?t=1742873915"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_a564ef3489b58dbd2ebeb37846325fffeecff949.600x338.jpg?t=1742873915",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_a564ef3489b58dbd2ebeb37846325fffeecff949.1920x1080.jpg?t=1742873915"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_0e1f166b567e41daabf2a3302e7508d7596ddc8b.600x338.jpg?t=1742873915",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_0e1f166b567e41daabf2a3302e7508d7596ddc8b.1920x1080.jpg?t=1742873915"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_5db4fb0fa25d185dcb1fa3a11282defbc50b3ad2.600x338.jpg?t=1742873915",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_5db4fb0fa25d185dcb1fa3a11282defbc50b3ad2.1920x1080.jpg?t=1742873915"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_a8ecc251ff6fc6e011a4df1bfe15a54fde1a629f.600x338.jpg?t=1742873915",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_a8ecc251ff6fc6e011a4df1bfe15a54fde1a629f.1920x1080.jpg?t=1742873915"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_6763d5c2f84e07b3e04e47c88030b85e4d943863.600x338.jpg?t=1742873915",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/ss_6763d5c2f84e07b3e04e47c88030b85e4d943863.1920x1080.jpg?t=1742873915"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Nvidia GeForce GTX 770 2GB / AMD Radeon R9 280 3GB"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "65 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-08T11:32:21.677Z"
+}

@@ -1,0 +1,77 @@
+{
+ "id": "979110",
+ "name": "Space Haven",
+ "description": "아마추어 시민 승무원들과 새로운 보금자리를 찾아 떠나는 경이로운 우주 항해를 떠나보세요. 타일을 하나하나 연결해 우주선을 제작하고 연료 보급 상태를 최적화하세요. 승무원의 요구와 기분을 관리하고 이 흥미진진한 우주선 식민지 시뮬레이션 게임에서 경이로운 우주를 탐험해보시는 건 어떨까요?",
+ "descLang": "ko",
+ "genres": [
+  "인디",
+  "RPG",
+  "시뮬레이션",
+  "전략"
+ ],
+ "developers": [
+  "Bugbyte Ltd."
+ ],
+ "publishers": [
+  "Bugbyte Ltd."
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/ss_b1f27d81832ec796dbeeae639e6706b746813407.600x338.jpg?t=1793876862",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/ss_b1f27d81832ec796dbeeae639e6706b746813407.1920x1080.jpg?t=1793876862"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/4aa2ed3080854ea5d26cc02f10c2f68b6921785b/ss_4aa2ed3080854ea5d26cc02f10c2f68b6921785b.600x338.jpg?t=1793876862",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/4aa2ed3080854ea5d26cc02f10c2f68b6921785b/ss_4aa2ed3080854ea5d26cc02f10c2f68b6921785b.1920x1080.jpg?t=1793876862"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/ss_7720a13a5b083a3837d3653ae1a6d662ad56cc8f.600x338.jpg?t=1793876862",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/ss_7720a13a5b083a3837d3653ae1a6d662ad56cc8f.1920x1080.jpg?t=1793876862"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/169275ca339f84a42bbaeab652575aa0d68bf5c4/ss_169275ca339f84a42bbaeab652575aa0d68bf5c4.600x338.jpg?t=1793876862",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/169275ca339f84a42bbaeab652575aa0d68bf5c4/ss_169275ca339f84a42bbaeab652575aa0d68bf5c4.1920x1080.jpg?t=1793876862"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/c190af26ae7da8cdf7b86edbdca79c8bb620bf22/ss_c190af26ae7da8cdf7b86edbdca79c8bb620bf22.600x338.jpg?t=1793876862",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/c190af26ae7da8cdf7b86edbdca79c8bb620bf22/ss_c190af26ae7da8cdf7b86edbdca79c8bb620bf22.1920x1080.jpg?t=1793876862"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/69dbb1ca02a8f9a8de98e207c4d9cb7e53c3f26d/ss_69dbb1ca02a8f9a8de98e207c4d9cb7e53c3f26d.600x338.jpg?t=1793876862",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/69dbb1ca02a8f9a8de98e207c4d9cb7e53c3f26d/ss_69dbb1ca02a8f9a8de98e207c4d9cb7e53c3f26d.1920x1080.jpg?t=1793876862"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/ss_a123836641fe5c8760dc7c46a437775eaf7f9e7f.600x338.jpg?t=1793876862",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/ss_a123836641fe5c8760dc7c46a437775eaf7f9e7f.1920x1080.jpg?t=1793876862"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/aad11504605a39c86eef07e3006070e171bc5d52/ss_aad11504605a39c86eef07e3006070e171bc5d52.600x338.jpg?t=1793876862",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/979110/aad11504605a39c86eef07e3006070e171bc5d52/ss_aad11504605a39c86eef07e3006070e171bc5d52.1920x1080.jpg?t=1793876862"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 10/7"
+  ],
+  [
+   "프로세서",
+   "1.8 GHz"
+  ],
+  [
+   "메모리",
+   "2 GB RAM"
+  ],
+  [
+   "그래픽",
+   "128MB 3D OpenGL 2.0 Compatible"
+  ],
+  [
+   "저장 공간",
+   "250 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-08T11:32:10.015Z"
+}
