@@ -1,0 +1,80 @@
+{
+ "id": "2784470",
+ "name": "9 Kings 나인 킹즈",
+ "description": "빠른 템포의 로그라이크 왕국 건설 게임. 제국을 키우고 강력한 라이벌 왕들과 대규모 전투를 벌이세요. 수천 가지 파격적인 빌드로 게임을 깨뜨리고 왕중왕이 되어야 합니다.",
+ "descLang": "ko",
+ "genres": [
+  "RPG",
+  "전략"
+ ],
+ "developers": [
+  "Sad Socket"
+ ],
+ "publishers": [
+  "Hooded Horse",
+  "Sidekick Publishing"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/8a33a3ab2c3226768c4653009354ee8af6da0ff8/ss_8a33a3ab2c3226768c4653009354ee8af6da0ff8.600x338.jpg?t=1796662609",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/8a33a3ab2c3226768c4653009354ee8af6da0ff8/ss_8a33a3ab2c3226768c4653009354ee8af6da0ff8.1920x1080.jpg?t=1796662609"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/97c945f6430ac846df710a7418a9050c043f3478/ss_97c945f6430ac846df710a7418a9050c043f3478.600x338.jpg?t=1796662609",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/97c945f6430ac846df710a7418a9050c043f3478/ss_97c945f6430ac846df710a7418a9050c043f3478.1920x1080.jpg?t=1796662609"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/930e1484af2a1eb7a9744aac9e720d93a4084233/ss_930e1484af2a1eb7a9744aac9e720d93a4084233.600x338.jpg?t=1796662609",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/930e1484af2a1eb7a9744aac9e720d93a4084233/ss_930e1484af2a1eb7a9744aac9e720d93a4084233.1920x1080.jpg?t=1796662609"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/5c995e976a379ad3f197954915123a00a9dc9035/ss_5c995e976a379ad3f197954915123a00a9dc9035.600x338.jpg?t=1796662609",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/5c995e976a379ad3f197954915123a00a9dc9035/ss_5c995e976a379ad3f197954915123a00a9dc9035.1920x1080.jpg?t=1796662609"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/60d20acd92c2ebd01f2eb0167dc739d024789f78/ss_60d20acd92c2ebd01f2eb0167dc739d024789f78.600x338.jpg?t=1796662609",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/60d20acd92c2ebd01f2eb0167dc739d024789f78/ss_60d20acd92c2ebd01f2eb0167dc739d024789f78.1920x1080.jpg?t=1796662609"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/46b913b1889ca33a839e67cda2e8074f6c1b50a2/ss_46b913b1889ca33a839e67cda2e8074f6c1b50a2.600x338.jpg?t=1796662609",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/46b913b1889ca33a839e67cda2e8074f6c1b50a2/ss_46b913b1889ca33a839e67cda2e8074f6c1b50a2.1920x1080.jpg?t=1796662609"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/32c087bec1a1b292c812ea1fa6d012c24f6ab1c0/ss_32c087bec1a1b292c812ea1fa6d012c24f6ab1c0.600x338.jpg?t=1796662609",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/32c087bec1a1b292c812ea1fa6d012c24f6ab1c0/ss_32c087bec1a1b292c812ea1fa6d012c24f6ab1c0.1920x1080.jpg?t=1796662609"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/ec7d7042dd9f846c0e04241a49fb079615350274/ss_ec7d7042dd9f846c0e04241a49fb079615350274.600x338.jpg?t=1796662609",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2784470/ec7d7042dd9f846c0e04241a49fb079615350274/ss_ec7d7042dd9f846c0e04241a49fb079615350274.1920x1080.jpg?t=1796662609"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows® 10 (64-bit)"
+  ],
+  [
+   "프로세서",
+   "Intel® Core™ i5-750 (quad-core) / AMD® Phenom™ II X4 965 (quad-core)"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA® GeForce® GT 630 (2 GB) / AMD® Radeon™ HD 6670 (2 GB)"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "500 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-09T04:08:40.423Z"
+}
