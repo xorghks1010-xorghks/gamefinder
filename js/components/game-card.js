@@ -32,7 +32,7 @@
   function imageCandidates(g, type, i) {
     var list;
     // 마지막 후보는 항상 thumbImage(작은 캡슐): 신작처럼 큰 이미지가 없는 게임도 이미지는 보이게 함
-    if (type === 'rank') list = (i === 1) ? [g.heroImage, g.coverImage, g.headerImage] : [g.coverImage, g.headerImage];
+    if (type === 'rank') list = (i === 1) ? [g.heroImage, g.coverImage, g.headerImage] : [g.coverImage, g.headerImage];   // 2위(가로 칸): 글씨 없는 히어로 + 로고 / 1·3~5위(세로 2:3 칸): 세로 표지
     else if (type === 'latest') list = [g.headerImage, g.coverImage];
     else if (type === 'feature') list = [g.heroImage, g.headerImage, g.coverImage];
     else list = [g.coverImage, g.headerImage];
@@ -60,7 +60,9 @@
 
   function media(g, type, i, extra) {
     // 작은 캡슐만 있는 게임은 같은 이미지를 블러 배경(--art)으로 깔아 빈 느낌을 줄임
-    var art = g.thumbImage ? ' has-art" style="--art:url(\'' + esc(g.thumbImage) + '\')' : '';
+    // 인기 순위 카드는 이미지 전체를 보여주므로(잘림 없음) 남는 여백을 같은 대표 이미지의 블러로 채움
+    var artUrl = type === 'rank' ? (imageCandidates(g, type, i)[0] || g.thumbImage) : g.thumbImage;
+    var art = artUrl ? ' has-art" style="--art:url(\'' + esc(artUrl) + '\')' : '';
     return '<div class="gf-card__media' + art + '">' + fallback(g) + imgTag(g, type, i) + (extra || '') + '</div>';
   }
 
@@ -80,6 +82,14 @@
   function href(g) { return GF.routes.gameHref(g.id); }
 
   // ---------- 인기 순위 카드 ----------
+  // 2위(가로 칸)는 글씨 없는 히어로 키아트를 쓰므로, Steam 공식 로고(투명 PNG)를 그 위에 얹음(Steam 라이브러리와 같은 방식).
+  // 로고를 못 불러오면 bindImageFallback 이 로고를 지우고 로고가 들어 있는 가로 헤더 이미지로 바꿈
+  function heroLogo(g, i) {
+    if (i !== 1 || !g.heroImage || !g.logoImage) return '';
+    return '<img class="gf-card__logo" src="' + esc(g.logoImage) + '"' + (g.headerImage ? ' data-header="' + esc(g.headerImage) + '"' : '') +
+      ' alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
+  }
+
   function rank(g, i) {
     var n = g.ranking || (i + 1);
     var kr = g.origin === 'KR';                       // 편집 선정 국내 인기작: 순위 숫자 대신 'KR'
@@ -87,11 +97,12 @@
     return (
       '<li class="gf-item gf-item--rank gf-item--r' + (i + 1) + '">' +
         '<article class="gf-card gf-card--rank" data-game-id="' + esc(g.id) + '">' +
-          media(g, 'rank', i) +
+          media(g, 'rank', i, heroLogo(g, i)) +
           '<span class="gf-card__shade"></span>' +
-          '<span class="gf-card__rank" aria-hidden="true">' + (kr ? 'KR' : pad(n)) + '</span>' +
           (score ? '<span class="gf-card__chip"><span class="gf-card__star">' + STAR + '</span>' + score + '</span>' : '') +
           '<div class="gf-card__info">' +
+            // 순위·국내 표시는 이미지 위쪽(게임 로고 자리)을 가리지 않도록 제목 바로 위에 둠
+            '<span class="gf-card__rank' + (kr ? ' gf-card__rank--kr' : '') + '" aria-hidden="true">' + (kr ? '국내 추천' : pad(n)) + '</span>' +
             // 링크는 제목에만 걸고 카드 전체는 ::after 로 클릭 영역을 넓힘 (링크 이름이 길어지지 않게)
             '<h3 class="gf-card__title"><a class="gf-card__stretch" href="' + href(g) + '"><span class="sr-only">' + (kr ? '국내 인기작 ' : n + '위 ') + '</span>' + esc(g.title) + '</a></h3>' +
             '<p class="gf-card__meta">' + metaLine(g) + '</p>' +
@@ -337,7 +348,21 @@
   function bindImageFallback(container) {
     function onError(e) {
       var img = e.target;
-      if (!img.classList || !img.classList.contains('gf-card__img')) return;
+      if (!img.classList) return;
+      // 히어로 위 로고 실패 → 로고를 지우고, 바탕을 로고가 들어 있는 헤더 이미지로 교체
+      if (img.classList.contains('gf-card__logo')) {
+        var main = img.parentNode && img.parentNode.querySelector('.gf-card__img');
+        var header = img.dataset.header;
+        img.remove();
+        if (main && header && main.getAttribute('src') !== header) { main.classList.add('is-wide', 'is-contain'); main.src = header; }
+        return;
+      }
+      if (!img.classList.contains('gf-card__img')) return;
+      // 바탕(히어로)이 실패해 다른 이미지로 바뀌면 그 이미지엔 이미 로고가 있으므로 얹은 로고는 지움
+      var logo = img.parentNode && img.parentNode.querySelector('.gf-card__logo');
+      if (logo) logo.remove();
+      // 순위 카드에서 대체 이미지로 바뀌면 칸 모양과 비율이 달라 잘릴 수 있으므로 전체가 보이게(contain)
+      if (img.closest && img.closest('.gf-card--rank')) img.classList.add('is-contain');
       var rest = (img.dataset.fallback || '').split(' ').filter(Boolean);
       if (!rest.length) { img.remove(); return; }
       var next = rest.shift();

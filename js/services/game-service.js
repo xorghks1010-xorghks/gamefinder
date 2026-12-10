@@ -160,6 +160,7 @@
       coverImage: steamCover(p.appId),
       heroImage: steamArt(p.appId, 'library_hero.jpg'),
       headerImage: steamArt(p.appId, 'header.jpg'),
+      logoImage: steamArt(p.appId, 'logo.png'),          // 투명 배경 공식 로고(히어로 이미지 위에 얹음)
       thumbImage: steamThumb(p.appId),
       genres: [p.genre],
       platforms: ['pc'],
@@ -222,6 +223,7 @@
       coverImage: steamCover(c.appid),
       heroImage: steamArt(c.appid, 'library_hero.jpg'),
       headerImage: steamArt(c.appid, 'header.jpg'),
+      logoImage: steamArt(c.appid, 'logo.png'),          // 투명 배경 공식 로고(히어로 이미지 위에 얹음)
       thumbImage: steamThumb(c.appid),
       genres: [],
       platforms: ['pc'],

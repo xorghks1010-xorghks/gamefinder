@@ -91,18 +91,21 @@
 .gf-section__note { margin: 28px 0 0; color: var(--muted); font-size: 14px; }
 .gf-section--dark .gf-section__note { color: rgba(255, 255, 255, 0.5); }
 
-/* ============ 1. 인기 TOP 5 — 6열 비대칭 벤토 ============ */
+/* ============ 1. 인기 TOP 5 — 15열 비대칭 벤토 ============
+   칸 모양을 이미지 모양에 맞춤(잘림·블러 여백 없음):
+   1위(6열 × 2행) = 세로 표지 2:3 / 3~5위(3열씩) = 세로 표지 2:3 / 2위(9열) = 남는 높이를 채우는 가로 히어로(글씨 없음) + 로고
+   1위 높이 - 3~5위 줄 높이 = 2위 줄 높이(1fr) */
 .gf-list--rank {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  grid-auto-rows: 330px;
+  grid-template-columns: repeat(15, minmax(0, 1fr));
+  grid-template-rows: 1fr auto;
   gap: 16px;
 }
-.gf-item--r1 { grid-column: 1 / 4; grid-row: 1 / 3; }   /* 1위: 3열 × 2행 */
-.gf-item--r2 { grid-column: 4 / 7; grid-row: 1; }       /* 2위: 와이드 */
-.gf-item--r3 { grid-column: 4 / 5; grid-row: 2; }
-.gf-item--r4 { grid-column: 5 / 6; grid-row: 2; }
-.gf-item--r5 { grid-column: 6 / 7; grid-row: 2; }
+.gf-item--r1 { grid-column: 1 / 7; grid-row: 1 / 3; }
+.gf-item--r2 { grid-column: 7 / 16; grid-row: 1; }
+.gf-item--r3 { grid-column: 7 / 10; grid-row: 2; }
+.gf-item--r4 { grid-column: 10 / 13; grid-row: 2; }
+.gf-item--r5 { grid-column: 13 / 16; grid-row: 2; }
 
 /* ============ 2. 최신 게임 — 가로 스크롤 커버 갤러리 ============ */
 .gf-list--gallery {
@@ -320,13 +323,8 @@
   .gf-sechead { flex-direction: column; align-items: flex-start; margin-bottom: 36px; }
   .gf-section__desc { font-size: 16px; }
 
-  /* 인기: 2열 — 1위·2위는 가로 전체, 3~4위는 나란히, 5위는 전체 */
-  .gf-list--rank { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: auto; gap: 14px; }
-  .gf-item--r1, .gf-item--r2, .gf-item--r3, .gf-item--r4, .gf-item--r5 { grid-column: auto; grid-row: auto; }
-  .gf-item--r1 { grid-column: 1 / -1; aspect-ratio: 16 / 11; }
-  .gf-item--r2 { grid-column: 1 / -1; aspect-ratio: 16 / 8; }
-  .gf-item--r3, .gf-item--r4 { aspect-ratio: 3 / 4; }
-  .gf-item--r5 { grid-column: 1 / -1; aspect-ratio: 16 / 8; }
+  /* 인기: 데스크톱과 같은 15열 배치, 간격만 좁게 */
+  .gf-list--rank { gap: 14px; }
 
   .gf-deals { grid-template-columns: 1fr; }
   .gf-deals__list { grid-template-rows: none; }
@@ -343,8 +341,11 @@
   .gf-sechead { margin-bottom: 28px; }
   .gf-section__desc { font-size: 15px; }
   .gf-sechead__actions { width: 100%; justify-content: space-between; }
-  .gf-item--r1 { aspect-ratio: 4 / 5; }
-  .gf-item--r2, .gf-item--r5 { aspect-ratio: 16 / 9; }
+  /* 인기(모바일): 1위 세로 표지 전체 폭 → 2위 가로 → 3~5위 세로 표지 3개 */
+  .gf-list--rank { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: none; grid-auto-rows: auto; gap: 10px; }
+  .gf-item--r1, .gf-item--r2, .gf-item--r3, .gf-item--r4, .gf-item--r5 { grid-column: auto; grid-row: auto; }
+  .gf-item--r1, .gf-item--r2 { grid-column: 1 / -1; }
+  .gf-item--r2 .gf-card__media { flex: none; aspect-ratio: 2 / 1; }
   .gf-item--latest { flex-basis: 74vw; }
   .gf-arrow { width: 40px; height: 40px; }
   .gf-genre-tiles { grid-auto-rows: 130px; gap: 10px; }

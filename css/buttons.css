@@ -1,0 +1,171 @@
+/* ============================================================
+   버튼 색 통일 — 다른 CSS 뒤에 불러와서 덮어씀
+   - 색은 2가지만: 주 버튼 = 파랑(--blue) / 보조 버튼 = 어두운 남색(--bg-soft) + 얇은 테두리
+   - 마우스를 올리면 버튼 "뒤쪽"에 파란 빛이 번짐. 버튼 자체(색·테두리·글씨)는 빛에 덮이지 않음
+   - 노랑(할인)·보라(AI)는 버튼에 쓰지 않음 — 할인율 숫자 같은 정보 표시에만 남김
+
+   구조(층 순서): 버튼 자신은 배경·테두리를 비우고 isolation 으로 층을 묶음
+     ::before (z -2) = 뒤에서 번지는 빛   →   ::after (z -1) = 버튼 색·테두리   →   글씨·아이콘
+   그래서 빛은 항상 버튼 판 "아래"에만 깔리고 버튼 위로 올라오지 않음
+   ============================================================ */
+
+.gf-slide__cta, .gf-btn, .gf-ai__cta,
+.gf-section__more, .gf-arrow, .gf-hero__arrow, .gf-week__thisweek, .gf-cal__today, .gf-tile, .gf-more {
+  isolation: isolate;
+  border-color: transparent !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  filter: none !important;
+  color: #fff;
+  transition: transform var(--t-fast) var(--ease), color var(--t-fast);
+}
+/* 위치 기준(히어로 화살표는 이미 absolute) */
+.gf-slide__cta, .gf-btn, .gf-ai__cta,
+.gf-section__more, .gf-arrow, .gf-week__thisweek, .gf-cal__today, .gf-tile, .gf-more { position: relative; }
+
+/* 버튼 판(색·테두리) */
+.gf-slide__cta::after, .gf-btn::after, .gf-ai__cta::after,
+.gf-section__more::after, .gf-arrow::after, .gf-hero__arrow::after, .gf-week__thisweek::after,
+.gf-cal__today::after, .gf-tile::after, .gf-more::after {
+  content: "";
+  position: absolute;
+  inset: -1px;                /* 원래 테두리(1px) 자리까지 덮음 */
+  z-index: -1;
+  border: 1px solid var(--line);
+  border-radius: inherit;
+  background: var(--bg-soft);
+  transition: border-color var(--t-fast);
+  pointer-events: none;
+}
+.gf-hero__arrow::after { background: rgba(17, 31, 63, 0.72); border-color: rgba(255, 255, 255, 0.28); }
+
+/* 주 버튼은 파랑 판 */
+.gf-slide__cta::after, .gf-btn::after, .gf-ai__cta::after { border-color: var(--blue); background: var(--blue); }
+
+/* 뒤에서 번지는 빛 — 버튼보다 살짝 아래쪽으로 퍼지게 */
+.gf-slide__cta::before, .gf-btn::before, .gf-ai__cta::before,
+.gf-section__more::before, .gf-arrow::before, .gf-hero__arrow::before, .gf-week__thisweek::before,
+.gf-cal__today::before, .gf-tile::before, .gf-more::before {
+  content: "";
+  position: absolute;
+  inset: 4px 6px -8px;
+  z-index: -2;
+  border-radius: inherit;
+  background: var(--blue);
+  filter: blur(14px);
+  opacity: 0;
+  transform: scale(0.85);
+  transition: opacity var(--t-base) var(--ease), transform var(--t-base) var(--ease);
+  pointer-events: none;
+}
+/* 주 버튼은 가만히 있어도 아주 약한 빛 */
+.gf-slide__cta::before, .gf-btn::before, .gf-ai__cta::before { opacity: 0.35; }
+
+/* 호버·키보드 포커스: 뒤쪽 빛이 커지고, 보조 버튼은 테두리만 파랑으로 */
+:is(.gf-slide__cta, .gf-btn, .gf-ai__cta, .gf-section__more, .gf-arrow, .gf-hero__arrow, .gf-week__thisweek, .gf-cal__today, .gf-tile, .gf-more):is(:hover, :focus-visible)::before {
+  opacity: 0.85;
+  transform: scale(1.04);
+}
+:is(.gf-section__more, .gf-arrow, .gf-hero__arrow, .gf-week__thisweek, .gf-cal__today, .gf-tile, .gf-more):is(:hover, :focus-visible)::after {
+  border-color: var(--blue);
+}
+:is(.gf-section__more, .gf-arrow, .gf-hero__arrow, .gf-week__thisweek, .gf-cal__today, .gf-tile, .gf-more):hover { color: #fff; }
+
+/* 비활성(더 갈 수 없는 화살표·불러오는 중 버튼)은 하이라이트 없음 */
+.gf-arrow[aria-disabled="true"]::before, .gf-more:disabled::before { opacity: 0 !important; }
+.gf-arrow[aria-disabled="true"]:hover::after, .gf-more:disabled:hover::after { border-color: var(--line); }
+
+/* 장르 텍스트 칩·아이콘 색 */
+.gf-tile--genre { color: var(--text); font-weight: 600; }
+.gf-tile__icon, .gf-tile:hover .gf-tile__icon { color: var(--blue-soft); }
+
+/* ---------- AI 예시 칩 (따옴표에 ::before/::after 를 써서 빛은 아래쪽 그림자로) ---------- */
+.gf-ai__chip {
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
+  color: #fff;
+  backdrop-filter: none;
+  transition: transform var(--t-fast) var(--ease), box-shadow var(--t-base) var(--ease), border-color var(--t-fast);
+}
+.gf-ai__chip::before, .gf-ai__chip::after { color: var(--blue-soft); }
+.gf-ai__chip:hover, .gf-ai__chip:focus-visible {
+  border-color: var(--blue);
+  background: var(--bg-soft);
+  box-shadow: 0 10px 24px -6px rgba(52, 104, 245, 0.75);   /* 테두리 밖 아래쪽으로만 번짐 */
+}
+.gf-ai__chip[aria-pressed="true"] {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: #fff;
+  box-shadow: 0 8px 20px -8px rgba(52, 104, 245, 0.6);
+}
+.gf-ai__chip[aria-pressed="true"]:hover { background: var(--blue); box-shadow: 0 12px 28px -6px rgba(52, 104, 245, 0.85); }
+
+/* AI '예시 미리보기' 라벨도 보라 대신 파랑 계열 */
+.gf-ai__demo-badge { border-color: rgba(157, 184, 255, 0.5); color: var(--blue-soft); }
+
+@media (prefers-reduced-motion: reduce) {
+  .gf-slide__cta, .gf-btn, .gf-ai__cta, .gf-section__more, .gf-arrow, .gf-hero__arrow,
+  .gf-week__thisweek, .gf-cal__today, .gf-tile, .gf-ai__chip, .gf-more,
+  .gf-slide__cta::before, .gf-btn::before, .gf-ai__cta::before, .gf-section__more::before, .gf-arrow::before,
+  .gf-hero__arrow::before, .gf-week__thisweek::before, .gf-cal__today::before, .gf-tile::before, .gf-more::before { transition: none; }
+}
+
+/* ============================================================
+   나머지 모든 버튼 (헤더·상세·AI 추천 페이지·목록·캘린더·맨 위로 등)
+   - 호버해도 버튼 면(배경·투명도·밝기)은 바꾸지 않음
+   - 빛은 box-shadow(버튼 테두리 "바깥"에만 그려져 버튼을 덮지 않음)로 아래쪽 뒤에서 번지게
+   ============================================================ */
+:root { --glow-behind: 0 10px 26px -6px rgba(52, 104, 245, 0.8); }
+
+/* 주 버튼(파랑) — 보라 그라데이션도 파랑으로 통일 */
+.gf-aip__btn--main, .gf-dcta--main, .gf-page__search button, .gf-chip[aria-pressed="true"] {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: #fff;
+  box-shadow: 0 8px 20px -10px rgba(52, 104, 245, 0.7);
+  filter: none;
+  opacity: 1;
+}
+:is(.gf-aip__btn--main, .gf-dcta--main, .gf-page__search button, .gf-chip[aria-pressed="true"]):is(:hover, :focus-visible):not(:disabled) {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: #fff;
+  filter: none;
+  opacity: 1;
+  box-shadow: var(--glow-behind);
+}
+
+/* 보조 버튼 — 면은 그대로, 테두리만 파랑 + 뒤쪽 빛 */
+:is(.gf-aip__btn:not(.gf-aip__btn--main), .gf-aip__plat, .gf-aip__item, .gf-chip:not([aria-pressed="true"]),
+    .gf-dcta:not(.gf-dcta--main), .gf-dhero__back, .gf-dbuy, .gf-dtr, .gf-state__retry, .gf-totop, .gf-cal__navbtn, .gf-ai__pick-link) {
+  transition: transform var(--t-fast) var(--ease), border-color var(--t-fast), box-shadow var(--t-base) var(--ease);
+}
+.gf-dcta:not(.gf-dcta--main):hover { background: rgba(255, 255, 255, 0.08); }
+.gf-dhero__back:hover { background: rgba(10, 18, 34, 0.45); }
+.gf-dbuy:hover { background: transparent; color: var(--heading); }
+.gf-dtr:hover:not(:disabled), .gf-state__retry:hover { background: transparent; color: var(--blue-soft); }
+.gf-totop:hover { background: rgba(13, 24, 48, 0.82); }
+.gf-ai__pick-link:hover { background: rgba(255, 255, 255, 0.06); }
+:is(.gf-aip__btn:not(.gf-aip__btn--main), .gf-aip__plat, .gf-aip__item, .gf-chip:not([aria-pressed="true"]),
+    .gf-dcta:not(.gf-dcta--main), .gf-dhero__back, .gf-dbuy, .gf-dtr, .gf-state__retry, .gf-totop, .gf-cal__navbtn, .gf-ai__pick-link):is(:hover, :focus-visible):not(:disabled) {
+  border-color: var(--blue);
+  box-shadow: var(--glow-behind);
+}
+
+/* AI 추천 페이지 선택 항목도 보라 대신 파랑 */
+.gf-aip__item.is-on { border-color: var(--blue); background: rgba(52, 104, 245, 0.16); }
+.gf-aip__item.is-on .gf-aip__tog { color: var(--blue-soft); }
+
+/* 테두리 없는 아이콘·글자 버튼(헤더 메뉴·검색·일시정지·삭제·관심 ☆): 호버로 면을 덮지 않고 색만 바꿈 + 뒤쪽 빛 */
+.gf-nav__link:hover:not([aria-current="page"]) { background: transparent; color: #fff; text-shadow: 0 0 14px rgba(110, 150, 255, 0.9); }
+.gf-search__btn:hover, .gf-aip__rm:hover { background: transparent; color: #fff; }
+.gf-hero__pause:hover { background: transparent; color: #fff; box-shadow: var(--glow-behind); }
+.gf-cal__fav:hover { background: rgba(8, 14, 30, 0.72); box-shadow: var(--glow-behind); }
+.gf-cal__games--rows .gf-cal__fav:hover { background: transparent; box-shadow: none; }
+
+/* 카드형 링크(TOP 5 카드·장르 타일): 이미지 위에 색을 덮던 호버 → 카드 뒤쪽 빛으로 */
+.gf-card--rank::after { display: none; }
+.gf-genre-tile:hover::after { background: linear-gradient(0deg, rgba(8, 14, 30, 0.88) 0%, rgba(8, 14, 30, 0.2) 70%); }   /* 호버해도 이미지 위 색은 그대로 */
+.gf-card--rank, .gf-genre-tile { transition: transform 0.45s var(--ease), box-shadow var(--t-base) var(--ease); }
+.gf-card--rank:is(:hover, :focus-within), .gf-genre-tile:is(:hover, :focus-visible) { box-shadow: 0 16px 36px -10px rgba(52, 104, 245, 0.75); }

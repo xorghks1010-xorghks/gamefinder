@@ -24,19 +24,20 @@
   transition: translate 0.6s var(--ease);
 }
 
-/* 커서를 따라다니는 은은한 빛 */
-.gf-hero::after {
+/* 커서를 따라다니는 은은한 빛 — 각 슬라이드 안에서 배경 이미지(z 1~2) 위, 장식·글씨·버튼(z 3~4) 아래에 깔림
+   (예전엔 Hero 맨 위 층이라 버튼·제목까지 뿌옇게 덮었음) */
+.gf-slide::after {
   content: "";
   position: absolute;
   inset: 0;
-  z-index: 1;
+  z-index: 2;
   background: radial-gradient(440px circle at var(--mx) var(--my), rgba(255, 255, 255, 0.14), transparent 62%);
   mix-blend-mode: screen;
   opacity: 0;
   transition: opacity 0.4s var(--ease);
   pointer-events: none;
 }
-.gf-hero.is-hovering::after { opacity: 1; }
+.gf-hero.is-hovering .gf-slide::after { opacity: 1; }
 
 /* ============ 2) 카드 틸트 + 빛 반사 ============ */
 .gf-card--rank,
@@ -53,10 +54,11 @@
   transition: transform 0.12s linear;
 }
 
+/* 카드 빛 반사: 이미지(z 2)·그림자(z 3) 위, 글씨·버튼 층(z 4) 아래 — 빛이 버튼·제목을 덮지 않음 */
 .gf-card__glare {
   position: absolute;
   inset: 0;
-  z-index: 6;
+  z-index: 3;
   background: radial-gradient(360px circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 255, 255, 0.28), transparent 55%);
   mix-blend-mode: soft-light;
   opacity: 0;
@@ -91,7 +93,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .gf-slide__img, .gf-slide__deco > *, .gf-slide__text { translate: none; transition: none; }
-  .gf-hero::after, .gf-card__glare { display: none; }
+  .gf-slide::after, .gf-card__glare { display: none; }
   .gf-card--rank, .gf-card--latest, .gf-card--feature,
   .gf-card--rank.is-tilting, .gf-card--latest.is-tilting, .gf-card--feature.is-tilting { transform: none; transition: none; }
   .gf-reveal .gf-item, .gf-reveal .gf-deals__feature { opacity: 1; transform: none; transition: none; }
