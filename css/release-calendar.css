@@ -1,0 +1,203 @@
+/* 신작 출시 캘린더 (#/new) — js/components/release-calendar.js
+   넓은 화면: 7열 달력 / 720px 이하: 게임이 있는 날만 세로 목록 */
+
+#page-new .container { max-width: var(--container); }   /* 달력은 7칸이라 다른 목록 페이지(1040px)보다 넓게 */
+
+/* ---------- 달 이동 ---------- */
+.gf-cal__nav { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.gf-cal__month { min-width: 7.5em; margin: 0; color: var(--heading); font-size: clamp(22px, 3vw, 28px); font-weight: 800; text-align: center; }
+.gf-cal__navbtn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; padding: 0;
+  border: 1px solid var(--line); border-radius: 50%;
+  background: var(--bg-soft); color: var(--text);
+  font: inherit; font-size: 26px; line-height: 1; cursor: pointer;
+}
+.gf-cal__navbtn:hover:not(:disabled) { border-color: var(--blue-soft); color: var(--blue-soft); }
+.gf-cal__navbtn:disabled { opacity: 0.35; cursor: default; }
+.gf-cal__today {
+  min-height: 40px; margin-left: 4px; padding: 0 16px;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: transparent; color: var(--text); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
+}
+.gf-cal__today:hover { border-color: var(--blue-soft); color: var(--blue-soft); }
+.gf-cal__today[hidden] { display: none; }
+.gf-cal .gf-page__notice a { margin-left: 4px; color: var(--blue-soft); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- 달력 ---------- */
+.gf-cal__week, .gf-cal__grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.gf-cal__week { margin-bottom: 8px; color: var(--muted); font-size: 14px; font-weight: 700; text-align: center; }
+.gf-cal__week .is-sun, .gf-cal__day.is-sun .gf-cal__dnum { color: #ff9b9b; }
+.gf-cal__week .is-sat, .gf-cal__day.is-sat .gf-cal__dnum { color: var(--blue-soft); }
+
+.gf-cal__grid {
+  gap: 1px; margin: 0; padding: 0; list-style: none;
+  border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+  background: var(--line);                     /* 칸 사이 1px 선 */
+}
+.gf-cal__day { position: relative; display: flex; flex-direction: column; gap: 6px; min-width: 0; min-height: 132px; padding: 8px; background: var(--bg-soft); }
+.gf-cal__day.is-blank { background: var(--bg); }
+.gf-cal__day.is-past.is-empty { background: #0e1a36; }
+.gf-cal__day.is-today { box-shadow: inset 0 0 0 2px var(--blue); }
+
+.gf-cal__date { display: flex; align-items: center; gap: 6px; margin: 0; }
+.gf-cal__dnum { color: var(--text); font-size: 15px; font-weight: 800; }
+.gf-cal__dfull { display: none; }
+.gf-cal__todaytag { padding: 1px 8px; border-radius: 999px; background: var(--blue); color: #fff; font-size: 12px; font-weight: 700; }
+
+.gf-cal__games { display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.gf-cal__game { position: relative; min-width: 0; }
+.gf-cal__game[data-extra] { display: none; }
+.gf-cal__day.is-open .gf-cal__game[data-extra] { display: block; }
+
+.gf-cal__link { display: block; color: var(--text); text-decoration: none; border-radius: 8px; }
+.gf-cal__link:focus-visible { outline: 2px solid var(--blue-soft); outline-offset: 2px; }
+.gf-cal__thumb { display: block; aspect-ratio: 231 / 87; overflow: hidden; border-radius: 6px; background: var(--navy); }
+.gf-cal__thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.gf-cal__text { display: block; min-width: 0; }
+.gf-cal__name {
+  display: block; margin-top: 4px; overflow: hidden;
+  font-size: 13px; font-weight: 600; line-height: 1.35; white-space: nowrap; text-overflow: ellipsis;
+}
+.gf-cal__link:hover .gf-cal__name { color: var(--blue-soft); }
+.gf-cal__meta { display: none; }
+.gf-cal__soon {
+  display: inline-block; margin-right: 6px; padding: 1px 7px; border: 1px solid var(--blue-soft); border-radius: 999px;
+  color: var(--blue-soft); font-size: 12px; font-weight: 700; line-height: 1.5;
+}
+
+/* ☆ 관심 게임 (달력 칸: 이미지 오른쪽 위) */
+.gf-cal__fav {
+  position: absolute; top: 4px; right: 4px;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; padding: 0;
+  border: 0; border-radius: 50%;
+  background: rgba(8, 14, 30, 0.72); color: #fff;
+  font: inherit; font-size: 16px; line-height: 1; cursor: pointer;
+}
+.gf-cal__fav:hover { background: rgba(8, 14, 30, 0.9); color: var(--sale); }
+.gf-cal__fav:focus-visible { outline: 2px solid var(--blue-soft); outline-offset: 1px; }
+.gf-cal__game.is-fav .gf-cal__fav { color: var(--sale); }
+.gf-cal__game.is-fav .gf-cal__thumb { box-shadow: 0 0 0 2px var(--sale); }
+
+.gf-cal__more {
+  align-self: flex-start; min-height: 28px; padding: 0 4px;
+  border: 0; background: none; color: var(--blue-soft);
+  font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.gf-cal__more:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- 날짜 미정 (월만 정해진 게임) / 좁은 화면 목록: 가로형 줄 ---------- */
+.gf-cal__undated { margin-top: 32px; }
+.gf-cal__subtitle { margin: 0 0 14px; color: var(--heading); font-size: 19px; font-weight: 800; }
+.gf-cal__subtitle span { margin-left: 6px; color: var(--muted); font-size: 15px; font-weight: 600; }
+.gf-cal__games--rows { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+
+.gf-cal__games--rows .gf-cal__game { display: flex; align-items: center; gap: 8px; padding: 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-soft); }
+.gf-cal__games--rows .gf-cal__link { display: flex; flex: 1; align-items: center; gap: 12px; min-width: 0; }
+.gf-cal__games--rows .gf-cal__thumb { flex: none; width: 120px; }
+.gf-cal__games--rows .gf-cal__name { margin-top: 0; font-size: 15px; white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.gf-cal__games--rows .gf-cal__meta { display: block; margin-top: 4px; color: var(--muted); font-size: 13px; }
+.gf-cal__games--rows .gf-cal__fav { position: static; flex: none; width: 44px; height: 44px; background: transparent; color: var(--muted); font-size: 22px; }
+.gf-cal__games--rows .gf-cal__game.is-fav .gf-cal__fav { color: var(--sale); }
+.gf-cal__games--rows .gf-cal__game.is-fav .gf-cal__thumb { box-shadow: none; }
+.gf-cal__games--rows .gf-cal__game.is-fav { border-color: rgba(255, 176, 32, 0.55); }
+
+/* ---------- 좁은 화면: 게임이 있는 날만 세로 목록 ---------- */
+@media (max-width: 720px) {
+  .gf-cal__week { display: none; }
+  .gf-cal__grid { display: block; border: 0; border-radius: 0; background: none; overflow: visible; }
+  .gf-cal__day.is-blank, .gf-cal__day.is-empty { display: none; }
+  .gf-cal__day { min-height: 0; padding: 0 0 22px; background: none; gap: 10px; }
+  .gf-cal__day.is-today { box-shadow: none; }
+  .gf-cal__dnum { display: none; }
+  .gf-cal__dfull { display: inline; color: var(--heading); font-size: 17px; font-weight: 800; }
+  .gf-cal__day.is-sun .gf-cal__dfull { color: #ff9b9b; }
+  .gf-cal__day.is-sat .gf-cal__dfull { color: var(--blue-soft); }
+
+  /* 날짜 칸 안의 게임도 가로형 줄로 */
+  .gf-cal__day .gf-cal__game { display: flex; align-items: center; gap: 8px; padding: 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-soft); }
+  .gf-cal__day .gf-cal__game[data-extra] { display: none; }
+  .gf-cal__day.is-open .gf-cal__game[data-extra] { display: flex; }
+  .gf-cal__day .gf-cal__link { display: flex; flex: 1; align-items: center; gap: 12px; min-width: 0; }
+  .gf-cal__day .gf-cal__thumb { flex: none; width: clamp(96px, 30vw, 132px); }
+  .gf-cal__day .gf-cal__name { margin-top: 0; font-size: 15px; white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .gf-cal__day .gf-cal__meta { display: block; margin-top: 4px; color: var(--muted); font-size: 13px; }
+  .gf-cal__day .gf-cal__fav { position: static; flex: none; width: 44px; height: 44px; background: transparent; color: var(--muted); font-size: 22px; }
+  .gf-cal__day .gf-cal__game.is-fav { border-color: rgba(255, 176, 32, 0.55); }
+  .gf-cal__day .gf-cal__game.is-fav .gf-cal__thumb { box-shadow: none; }
+  .gf-cal__day .gf-cal__game.is-fav .gf-cal__fav { color: var(--sale); }
+  .gf-cal__more { min-height: 44px; }
+
+  .gf-cal__games--rows { grid-template-columns: 1fr; }
+  .gf-cal__nav { flex-wrap: wrap; }
+}
+
+/* ======================================================================
+   메인 '최신 게임' — 주간 출시 캘린더 (js/components/release-week.js)
+   1024px 이상: 7칸 한 줄 / 좁은 화면: 가로 스크롤(칸 너비 고정)
+   ====================================================================== */
+.gf-week__bar { display: flex; align-items: center; gap: 12px; margin: -8px 0 16px; }
+.gf-week__range { margin: 0; color: #fff; font-size: 17px; font-weight: 700; }
+.gf-week__thisweek {
+  min-height: 36px; padding: 0 14px; border: 1px solid var(--line-dark); border-radius: 999px;
+  background: transparent; color: #fff; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
+}
+.gf-week__thisweek:hover { background: #fff; color: var(--dark); }
+.gf-week__thisweek[hidden] { display: none; }
+
+.gf-week__days {
+  display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px;
+  margin: 0; padding: 0; list-style: none;
+}
+.gf-week__day {
+  position: relative;   /* 안의 sr-only(absolute)가 가로 스크롤 영역 밖으로 빠져 페이지를 넓히지 않게 */
+  display: flex; flex-direction: column; gap: 10px; min-width: 0; min-height: 220px; padding: 12px;
+  border: 1px solid var(--line-dark); border-radius: 14px; background: rgba(255, 255, 255, 0.04);
+}
+.gf-week__day.is-today { border-color: var(--blue); box-shadow: inset 0 0 0 1px var(--blue); background: rgba(52, 104, 245, 0.1); }
+.gf-week__date { display: flex; align-items: baseline; gap: 6px; margin: 0; color: #fff; }
+.gf-week__wd { color: var(--on-dark-muted); font-size: 14px; font-weight: 700; }
+.gf-week__dn { font-size: 18px; font-weight: 800; }
+.gf-week__day.is-sun .gf-week__wd { color: #ff9b9b; }
+.gf-week__day.is-sat .gf-week__wd { color: var(--blue-soft); }
+.gf-week__date .gf-cal__todaytag { align-self: center; }
+.gf-week__day.is-past .gf-week__dn { color: rgba(255, 255, 255, 0.78); }
+
+.gf-week__games { display: flex; flex-direction: column; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.gf-week__link { display: block; color: #fff; text-decoration: none; border-radius: 8px; }
+.gf-week__link:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.gf-week__thumb { position: relative; display: block; aspect-ratio: 231 / 87; overflow: hidden; border-radius: 6px; background: var(--navy); }
+.gf-week__thumb img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform var(--t-base) var(--ease); }
+.gf-week__link:hover img { transform: scale(1.05); }
+.gf-week__star {
+  position: absolute; top: 4px; right: 4px; display: inline-flex; align-items: center; justify-content: center;
+  width: 22px; height: 22px; border-radius: 50%; background: rgba(8, 14, 30, 0.75); color: var(--sale); font-size: 13px;
+}
+.gf-week__game.is-fav .gf-week__thumb { box-shadow: 0 0 0 2px var(--sale); }
+.gf-week__name {
+  display: block; margin-top: 6px; overflow: hidden;
+  font-size: 14px; font-weight: 700; line-height: 1.35; white-space: nowrap; text-overflow: ellipsis;
+}
+.gf-week__link:hover .gf-week__name { color: var(--blue-soft); }
+.gf-week__meta { display: block; margin-top: 3px; overflow: hidden; color: var(--on-dark-muted); font-size: 12px; white-space: nowrap; text-overflow: ellipsis; }
+.gf-week__meta .gf-cal__soon { padding: 0 6px; font-size: 11px; }
+.gf-week__none { margin: auto 0; color: rgba(255, 255, 255, 0.45); font-size: 14px; text-align: center; }
+.gf-week__more { align-self: flex-start; margin-top: auto; color: var(--blue-soft); font-size: 13px; font-weight: 700; text-decoration: none; }
+.gf-week__more:hover { text-decoration: underline; text-underline-offset: 3px; }
+.gf-week__body .gf-loading { min-height: 220px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .gf-week__thumb img { transition: none; }
+  .gf-week__link:hover img { transform: none; }
+}
+
+@media (max-width: 1023px) {
+  .gf-week__days {
+    display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 2px;
+    padding-bottom: 8px; -webkit-overflow-scrolling: touch;
+  }
+  .gf-week__day { flex: 0 0 clamp(180px, 44vw, 220px); scroll-snap-align: start; }
+  .gf-week__day.is-none { flex-basis: 108px; }   /* 게임이 없는 날은 좁게 */
+  .gf-week__bar { margin-top: 0; }
+}

@@ -88,7 +88,7 @@
       var rows =
         dlRow('개발사', esc(g.developer)) +
         dlRow('퍼블리셔', esc(g.publisher)) +
-        dlRow('출시일', g.releaseDate ? esc(fmt.formatDate(g.releaseDate)) : '') +
+        dlRow('출시일', g.releaseDate ? esc(fmt.formatDate(g.releaseDate)) + (g.comingSoon ? ' (출시 예정)' : '') : (g.comingSoon ? '출시 예정' : '')) +
         dlRow('장르', esc((g.genres || []).join(', '))) +
         dlRow('플랫폼', esc(platforms)) +
         dlRow('한국어', g.koreanSupport === true ? '지원' : (g.koreanSupport === false ? '미지원' : '')) +
@@ -98,7 +98,7 @@
 
     function priceHtml(g) {
       if (!g.deals.length) {
-        return g.free ? '' : section('가격 비교', '<p class="gf-dmuted">가격 정보가 없습니다.</p>', 'gf-d-price');
+        return g.free ? '' : section('가격 비교', '<p class="gf-dmuted">' + (g.comingSoon ? '아직 출시되지 않은 게임이라 가격 정보가 없습니다.' : '가격 정보가 없습니다.') + '</p>', 'gf-d-price');
       }
       var best = g.deals[0].price;
       var rows = g.deals.map(function (d) {

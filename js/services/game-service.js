@@ -61,8 +61,6 @@
   // 국내 개발사·퍼블리셔 (개발사 또는 퍼블리셔 이름에 포함). Guild Wars 2 는 NCsoft 퍼블리싱이지만 해외 개발작이라 제외.
   var KR_COMPANY = /nexon|ncsoft|\bnc\b|krafton|netmarble|kakao|neople|smilegate|com2us|pearl abyss|gravity|\bkog\b|shift up|devsisters|webzen|wemade|actoz|joycity|gamevil|nhn|hanbit|ndoors|bluehole|blue hole/i;
   var KR_EXCLUDE = /guild wars/i;
-  var DOMESTIC_MAX = 3;                  // 최신 목록에 섞는 국내 게임 최대 개수
-  var DOMESTIC_WINDOW_DAYS = 365;        // 이 기간 안에 출시된 국내 게임만 "최신"으로 취급
 
   function normTitle(t) { return String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC').toLowerCase().replace(/[^a-z0-9가-힣]/g, ''); }
 
@@ -84,33 +82,6 @@
     return games;
   }
 
-  // 최근 1년 내 출시된 국내 PC 게임 → 목록용 Game 객체 (최신 순, steamTitles 와 겹치면 제외)
-  function domesticRecent(ftg, steamTitles, max) {
-    var now = Date.now();
-    return ftg.filter(function (x) {
-      if (!/Windows/.test(x.platform || '')) return false;
-      if (!(KR_COMPANY.test(x.developer || '') || KR_COMPANY.test(x.publisher || ''))) return false;
-      if (KR_EXCLUDE.test(x.title)) return false;
-      if (steamTitles[normTitle(x.title)]) return false;
-      var t = new Date(x.release_date + 'T00:00:00').getTime();
-      return t <= now && now - t <= DOMESTIC_WINDOW_DAYS * 86400000;
-    }).sort(function (a, b) { return a.release_date < b.release_date ? 1 : -1; })
-      .slice(0, max || DOMESTIC_MAX).map(function (x) {
-        return {
-          id: 'ftg-' + x.id,
-          title: x.title,
-          coverImage: '',
-          headerImage: x.thumbnail,        // 가로형(365x206) — 최신 카드의 가로 이미지 자리에 사용
-          thumbImage: '',
-          genres: x.genre ? [x.genre] : [],
-          platforms: ['pc'],
-          releaseDate: x.release_date,
-          origin: 'KR',                    // 카드에 '국내' 표시
-          note: '국내 온라인 게임'
-        };
-      });
-  }
-
   // dealID 는 API 가 이미 URL 인코딩된 값으로 주므로 그대로 붙임 (다시 인코딩하면 잘못된 ID 가 됨)
   function dealUrl(dealId) { return 'https://www.cheapshark.com/redirect?dealID=' + dealId; }
 
@@ -118,7 +89,15 @@
   // scripts/fetch-images.mjs 가 만든 data/catalog/images.js(GF.imageData)에 "예전 주소가 404 인 게임의 정확한 주소"가 있으면 그걸 쓰고,
   // 없으면 예전 규칙을 씀. (파일이 없어도 동작)
   var IMAGE_BASE = 'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/';
-  function imgEntry(appId) { var d = GF.imageData; return (d && d.map && d.map[String(appId)]) || null; }
+  // 출시 캘린더 데이터에도 같은 형식의 이미지 경로가 있어 함께 찾음:
+  //   data/calendar/releases.js(캘린더 화면용: 가로 h·작은 캡슐 s) + details.js(상세 페이지용: 세로 표지 c·키아트 r)
+  function imgEntry(appId) {
+    var d = GF.imageData, id = String(appId);
+    if (d && d.map && d.map[id]) return d.map[id];
+    var row = calendarRow(id), det = GF.calendarDetail && GF.calendarDetail[id];
+    if (!row || !row.img) return null;
+    return det ? { t: row.img.t, h: row.img.h, s: row.img.s, c: det.c, r: det.r } : row.img;
+  }
   function imgUrl(appId, e, k) { return IMAGE_BASE + appId + '/' + e[k] + (e.t ? '?t=' + e.t : ''); }
 
   function steamCover(appId) {
@@ -313,33 +292,6 @@
     });
   }
 
-  function liveLatest() {
-    var q = '/deals?storeID=1&sortBy=Release&steamRating=70&pageSize=60';
-    var now = Date.now() / 1000;
-    return Promise.all([getJson(q + '&pageNumber=0'), getJson(q + '&pageNumber=1'), getFtg()]).then(function (res) {
-      // 정렬 상단에는 미래 날짜(잘못된 값 포함)가 섞여 있어 오늘 이전만 사용
-      var all = uniqueGames(res[0].concat(res[1]));
-      var pool = all.filter(function (d) {
-        return d.releaseDate > 0 && d.releaseDate <= now && parseInt(d.steamRatingCount, 10) >= 50;
-      });
-      pool.sort(function (a, b) { return b.releaseDate - a.releaseDate; });
-      // 국내 온라인 게임(FreeToGame)을 최대 3개 섞음: Steam 에 이미 있는 제목은 Steam 쪽만 사용
-      var steamTitles = {};
-      all.forEach(function (d) { steamTitles[normTitle(d.title)] = true; });
-      var domestic = domesticRecent(res[2], steamTitles);
-      var steam = fillGenres(pool.slice(0, 8 - domestic.length).map(function (d) {   // 가로 갤러리라 총 8개
-        var g = baseGame(d);
-        g.releaseDate = toIsoDate(d.releaseDate);
-        g.note = reviewNote(d);
-        return g;
-      }), res[2]);
-      // 출시일 순으로만 정렬하면 국내 게임이 맨 끝으로 밀려 스크롤해야 보이므로, Steam 최신 순 목록의 3·6·8번째 자리에 끼워 넣음
-      var out = steam.slice();
-      [2, 5, 7].forEach(function (pos, k) { if (domestic[k]) out.splice(Math.min(pos, out.length), 0, domestic[k]); });
-      return out;
-    });
-  }
-
   // CheapShark deal 한 줄 → 앱 공통 game 객체
   function dealGame(d) {
     var g = baseGame(d);
@@ -466,48 +418,24 @@
     });
   }
 
-  // ---------- 신작 전체 목록 (#/new) ----------
-  // CheapShark 는 출시일 정렬(sortBy=Release)의 앞쪽에 "미래 날짜"(잘못된 값 포함)가 많고(첫 페이지 60개 중 출시된 것 16개, 그중 리뷰 50개 이상 5개),
-  // 한 페이지가 며칠치뿐이라 → 한 번 요청에 여러 API 페이지를 이어서 받아 최소 REL_MIN_ITEMS 개를 채움.
-  // cursor = { p: 다음 API 페이지 번호 }. (국내 온라인 게임은 신작 페이지에 넣지 않음 — 메인 '최신 게임'에서만 섞어 보여줌)
-  var REL_API_PAGE = 60, REL_MIN_ITEMS = 16, REL_MAX_FETCH = 3;
-
-  function steamReleaseChunk(cursor) {
-    var now = Date.now() / 1000, out = [], p = cursor.p, fetched = 0, more = true;
-    function step() {
-      return getJson('/deals?storeID=1&sortBy=Release&steamRating=70&pageSize=' + REL_API_PAGE + '&pageNumber=' + p).then(function (deals) {
-        fetched++; p++;
-        more = deals.length >= REL_API_PAGE;
-        deals.forEach(function (d) {
-          if (!(d.releaseDate > 0 && d.releaseDate <= now)) return;      // 미래·없는 날짜 제외
-          if (parseInt(d.steamRatingCount, 10) >= 50) out.push(d);       // 리뷰 50개 미만 제외 (메인 최신 게임과 같은 기준)
-        });
-        if (more && uniqueGames(out).length < REL_MIN_ITEMS && fetched < REL_MAX_FETCH) return step();
-      });
-    }
-    return step().then(function () { return { deals: uniqueGames(out), nextP: p, more: more }; });
+  // ---------- 출시 캘린더 (#/new) ----------
+  // scripts/fetch-calendar.mjs 가 미리 받아 둔 Steam 출시 예정작(정확한 날짜·월만 정해진 것) + 지난달 1일 이후 출시된 인기 신작.
+  // (예전 신작 목록은 CheapShark 출시순을 썼지만, 미래 날짜가 대부분 분기·연도 말일로 바꾼 임시 날짜라 캘린더에 쓸 수 없어 교체)
+  var calendarIndex = null;
+  function calendarRow(id) {
+    var c = GF.calendarData;
+    if (!c || !c.items) return null;
+    if (!calendarIndex) { calendarIndex = {}; c.items.forEach(function (x) { calendarIndex[x.id] = x; }); }
+    return calendarIndex[id] || null;
   }
 
-  /** getReleaseList(cursor) → Promise<{ items, hasMore, next }> — 처음엔 cursor 없이 호출 */
-  function getReleaseList(cursor) {
+  /** getCalendar() → Promise<{ asOf, from, to, items }> (?mock=error 는 실패, ?mock=empty 는 빈 목록) */
+  function getCalendar() {
     var mode = mockMode();
-    if (mode) {
-      return mockRespond({ items: GF.mockData.latest.slice(), hasMore: false }, mode).then(function (r) {
-        return Array.isArray(r) ? { items: r, hasMore: false } : r;   // ?mock=empty 는 [] 로 응답함
-      });
-    }
-    cursor = cursor || { p: 0 };
-    // FreeToGame 은 장르를 채우는 데만 씀 (실패하면 장르 없이 표시)
-    return Promise.all([steamReleaseChunk(cursor), getFtg()]).then(function (res) {
-      var chunk = res[0];
-      chunk.deals.sort(function (a, b) { return b.releaseDate - a.releaseDate; });
-      var items = fillGenres(chunk.deals.map(function (d) {
-        var g = baseGame(d);
-        g.releaseDate = toIsoDate(d.releaseDate);
-        g.note = reviewNote(d);
-        return g;
-      }), res[1]);
-      return { items: items, hasMore: chunk.more, next: { p: chunk.nextP } };
+    if (mode === 'error') return mockRespond(null, mode);
+    return loadDataScript('data/calendar/releases.js', 'calendarData').then(function (c) {
+      if (mode === 'empty') return { asOf: c.asOf, from: c.from, to: c.to, items: [] };
+      return mode === 'slow' ? mockRespond(c, mode) : c;
     });
   }
 
@@ -1112,12 +1040,16 @@
       getStores(),
       getFtg(),
       getSteamStatic(appId),
-      getChart()
+      getChart(),
+      loadDataScript('data/calendar/releases.js', 'calendarData').catch(function () { return null; }),
+      loadDataScript('data/calendar/details.js', 'calendarDetail').catch(function () { return null; })
     ]).then(function (res) {
       var deal = res[0][0], stores = res[1], ftgList = res[2], st = res[3];
       // 인기 차트에 있는 무료 게임(CS2·Dota 2 등)은 CheapShark 가격 정보도, 저장된 Steam 파일도 없을 수 있어 차트의 이름을 마지막 대안으로 씀
       var chartRow = res[4] && res[4].items.filter(function (c) { return c.appid === appId; })[0];
-      var title = (deal && deal.title) || (kr && kr.title) || (st && st.name) || (chartRow && chartRow.name) || '';
+      // 출시 예정작(캘린더)은 CheapShark·저장된 상세 어디에도 없어서 캘린더 데이터(이름·출시일·태그·소개·개발사)를 대신 씀
+      var cal = calendarRow(appId), calDet = (cal && res[6] && res[6][appId]) || {};
+      var title = (deal && deal.title) || (kr && kr.title) || (st && st.name) || (chartRow && chartRow.name) || (cal && cal.n) || '';
       if (!title) throw notFound();
       var ftgRow = ftgList.filter(function (x) { return normTitle(x.title) === normTitle(title); })[0];
       // 주의: 브라우저에서는 /games?steamAppID= 요청만 막혀서(Failed to fetch) 제목으로 검색한 뒤 Steam ID 가 같은 항목을 고름
@@ -1140,20 +1072,22 @@
         return {
           // 무료 여부: Steam 이 알려준 값(차트·저장된 상세) 우선. 없으면 "가격 정보가 없으면 무료"로 추정 (유료인데 CheapShark 에 가격이 없는 게임이 '무료'로 보이는 것을 막음)
           id: appId, title: title, source: 'Steam',
-          free: chartRow ? !!chartRow.isFree : (st && typeof st.isFree === 'boolean' ? st.isFree : !deals.length),
+          // 캘린더에서만 찾은 게임은 무료 여부를 몰라 '무료'로 추정하지 않음
+          free: chartRow ? !!chartRow.isFree : (st && typeof st.isFree === 'boolean' ? st.isFree : (!deals.length && !cal)),
           origin: (kr || isKrCompany(x.developer, x.publisher)) ? 'KR' : '',
           heroImage: steamArt(appId, 'library_hero.jpg'), headerImage: steamArt(appId, 'header.jpg'), coverImage: steamCover(appId), steamAppId: appId,
-          genres: (st && st.genres.length) ? st.genres : (kr ? [kr.genre] : (x.genre ? [x.genre] : [])), platforms: ['pc'],
-          releaseDate: deal ? toIsoDate(deal.releaseDate) : (r2[1] ? r2[1].release_date : null),
+          genres: (st && st.genres.length) ? st.genres : (kr ? [kr.genre] : (x.genre ? [x.genre] : (cal ? cal.k : []))), platforms: ['pc'],
+          releaseDate: (cal && cal.d) || (deal ? toIsoDate(deal.releaseDate) : (r2[1] ? r2[1].release_date : null)),   // 캘린더에 있으면 캘린더와 같은 한국 시간 날짜
+          comingSoon: !!(cal && !cal.r) && !deal,
           rating: deal ? { steamPercent: parseInt(deal.steamRatingPercent, 10) || null, steamCount: parseInt(deal.steamRatingCount, 10) || null,
                            metacritic: parseInt(deal.metacriticScore, 10) || null } : null,
           deals: deals, cheapestEver: best ? { price: parseFloat(best.price), date: toIsoDate(best.date) } : null,
           // 소개 우선순위: 직접 쓴 한국어(편집 선정 국내 게임) > Steam 스토어 설명(한국어 또는 영문) > FreeToGame 영문
-          description: (kr && kr.ko) || (st && st.description) || x.description,
-          descLang: (kr && kr.ko) ? 'ko' : ((st && st.description) ? st.descLang : 'en'),
-          descSource: (kr && kr.ko) ? 'manual' : ((st && st.description) ? 'steam' : 'ftg'),
+          description: (kr && kr.ko) || (st && st.description) || x.description || (calDet.desc) || '',
+          descLang: (kr && kr.ko) ? 'ko' : ((st && st.description) ? st.descLang : (x.description ? 'en' : (calDet.desc && /[가-힣]/.test(calDet.desc) ? 'ko' : 'en'))),
+          descSource: (kr && kr.ko) ? 'manual' : ((st && st.description) || (!x.description && calDet.desc) ? 'steam' : 'ftg'),
           screenshots: (st && st.screenshots.length) ? st.screenshots : x.screenshots,
-          developer: (st && st.developers.length) ? st.developers.join(', ') : x.developer,
+          developer: (st && st.developers.length) ? st.developers.join(', ') : (x.developer || (calDet.dev) || ''),
           publisher: (st && st.publishers.length) ? st.publishers.join(', ') : x.publisher,
           officialUrl: x.officialUrl,
           requirements: (st && st.requirements.length) ? st.requirements : x.requirements,
@@ -1197,10 +1131,9 @@
   GF.gameService = {
     getGameDetail: getGameDetail,
     getPopularGames: pick(livePopular, function () { return GF.mockData.popular.slice(0, 5); }),
-    getLatestGames:  pick(liveLatest,  function () { return GF.mockData.latest.slice(0, 8); }),
     getSaleGames:    pick(liveSale,    function () { return GF.mockData.sale.slice(0, 5).map(withDiscount); }),
     getSaleList:     getSaleList,
-    getReleaseList:  getReleaseList,
+    getCalendar:     getCalendar,
     getRankList:     getRankList,
     getPsRankList:   getPsRankList,
     getSearchList:   getSearchList,

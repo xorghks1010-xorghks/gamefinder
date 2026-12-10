@@ -1,6 +1,6 @@
 # Steam 데이터를 자동으로 새로 받아 저장소에 반영합니다.
 # - 브라우저는 Steam API 를 직접 읽을 수 없어서(CORS), scripts/*.mjs 가 미리 받아 둔 파일을 사이트가 읽습니다.
-# - 매일(한국 시간 새벽 04:17): Steam 상세(data/steam) + 인기 차트(data/charts)
+# - 매일(한국 시간 새벽 04:17): Steam 상세(data/steam) + 인기 차트(data/charts) + 출시 캘린더(data/calendar)
 # - 매주 일요일(UTC 기준)·직접 실행할 때만: 게임 카탈로그 + 세부 분류(태그) + 이미지 주소 + PS5 월간 순위
 #   → 이 셋은 30·60일 단위로 바뀌는 데이터라 매일 받을 필요가 없고, 요청이 많아 속도 제한 위험이 큼
 # - 한 단계가 실패하거나 시간 초과되어도 나머지 단계는 계속 진행하고, 그때까지 받은 데이터는 커밋합니다.
@@ -51,6 +51,11 @@ jobs:
         timeout-minutes: 15
         run: node scripts/fetch-charts.mjs
 
+      - name: 출시 캘린더 받기 (Steam 출시 예정작·최근 출시 인기 신작, 요청 약 40회·1분 안팎)
+        continue-on-error: true
+        timeout-minutes: 10
+        run: node scripts/fetch-calendar.mjs
+
       - name: 게임 카탈로그 받기 (새 게임·30일 지난 게임만 받아 보통은 빠름)
         if: steps.when.outputs.heavy == 'true'
         continue-on-error: true
@@ -81,7 +86,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/steam data/charts data/catalog
+          git add data/steam data/charts data/catalog data/calendar
           if git diff --cached --quiet; then
             echo "변경 없음"
           else

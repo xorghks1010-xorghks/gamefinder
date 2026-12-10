@@ -148,21 +148,7 @@
                '장르 필터는 데이터가 없어 아직 제공하지 않습니다. 다른 콘솔은 순위 데이터를 구하지 못해 PS5만 제공합니다.';
       },
       load: function (f, cursor) { return f.platform === 'ps5' ? svc.getPsRankList(f.region) : svc.getRankList(cursor); }
-    },
-
-    'new': {
-      route: 'new',
-      kicker: '02 · NEW RELEASES',
-      title: '신작',
-      description: '새롭게 출시된 PC 게임을 출시일이 가까운 순서로 확인해 보세요.',
-      noun: '신작 게임',
-      card: 'release',
-      firstCursor: { p: 0 },   // game-service 의 getReleaseList cursor
-      empty: '조건에 맞는 신작이 없습니다.',
-      mockNote: '개발 단계의 예시 데이터입니다. 출시일은 Steam 스토어 기준이며, 실제 최신 출시 목록과 다를 수 있습니다.',
-      note: '데이터: CheapShark · Steam. 출시일 기준 최신 PC 게임이며 Steam 리뷰 50개 미만의 게임은 제외합니다. ' +
-            '플랫폼·장르 필터는 데이터가 부족해(PC 게임만 제공, 장르는 일부 게임에만 있음) 아직 제공하지 않습니다.',
-      load: function (f, cursor) { return svc.getReleaseList(cursor); }
     }
+    // 신작(#/new)은 목록이 아니라 월간 캘린더라 js/components/release-calendar.js (GF.pageFactories.new) 로 만듦
   };
 })(window.GameFinder = window.GameFinder || {});

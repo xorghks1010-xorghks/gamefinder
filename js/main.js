@@ -19,16 +19,13 @@
       note: '데이터: Steam 공식 인기 차트(최대 동시접속자 수 기준, 하루 단위 집계). KR 표시 2개는 국내 대표 온라인 게임을 편집해 함께 보여드리는 것으로 순위에 포함되지 않습니다.',
       load: svc.getPopularGames
     }),
-    GF.createGameSection(document.getElementById('latest'), {
+    // '최신 게임'은 주간 출시 캘린더 (js/components/release-week.js) — 신작 페이지(#/new)의 월간 캘린더와 같은 데이터
+    GF.createReleaseWeek(document.getElementById('latest'), {
       id: 'latest',
       kicker: '02 · NEW RELEASES',
       title: '최신 게임',
-      description: '새롭게 출시된 게임들을 확인해보세요.',
-      viewAllRouteId: 'new',
-      layout: 'gallery',
-      sampleNote: MOCK ? SAMPLE + '출시일은 Steam 스토어 기준이며, 실제 최신 출시 목록과 다를 수 있습니다.' : '',
-      note: '데이터: CheapShark · Steam · FreeToGame. 출시일 기준 최신 PC 게임이며(Steam은 리뷰 50개 미만 제외), 최근 1년 내 출시된 국내 온라인 게임을 최대 3개 사이사이에 함께 표시합니다(‘국내’ 표시, 날짜는 각 카드 참고).',
-      load: svc.getLatestGames
+      description: '이번 주에 출시됐거나 곧 나올 PC 게임을 날짜별로 확인해보세요.',
+      note: '데이터: Steam. 출시된 게임은 Steam 리뷰가 일정 수 이상인 인기 신작, 출시 예정 게임은 Steam 인기 출시 예정작 중 날짜가 정해진 게임입니다. 하루 한 번 받아 둔 정보라 실시간이 아니며, 날짜는 한국 시간 기준입니다.'
     }),
     GF.createGameSection(document.getElementById('sale'), {
       id: 'sale',
