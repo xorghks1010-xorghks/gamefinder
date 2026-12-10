@@ -1,0 +1,81 @@
+{
+ "id": "2659460",
+ "name": "Blood of Rome",
+ "description": "로마 군단을 이끌고 적의 대군을 돌파하라. 레벨업할 때마다 새로운 병사가 합류하는 뱀서라이크. 부대를 진화시키고, 장군을 강화하고, 막을 수 없는 군대를 만들어라. 로마를 위해 정복하라.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "인디",
+  "RPG",
+  "전략"
+ ],
+ "developers": [
+  "Pixelatus"
+ ],
+ "publishers": [
+  "Pixelatus"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/5cfaaf19beec6738d9ca62450539a6d1055dab40/ss_5cfaaf19beec6738d9ca62450539a6d1055dab40.600x338.jpg?t=1796836767",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/5cfaaf19beec6738d9ca62450539a6d1055dab40/ss_5cfaaf19beec6738d9ca62450539a6d1055dab40.1920x1080.jpg?t=1796836767"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/a0a22391d5396a3824e5cbcd2466e252d37ff67c/ss_a0a22391d5396a3824e5cbcd2466e252d37ff67c.600x338.jpg?t=1796836767",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/a0a22391d5396a3824e5cbcd2466e252d37ff67c/ss_a0a22391d5396a3824e5cbcd2466e252d37ff67c.1920x1080.jpg?t=1796836767"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/5f01e0397028c532c2b013feb79efc7d4558e9a9/ss_5f01e0397028c532c2b013feb79efc7d4558e9a9.600x338.jpg?t=1796836767",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/5f01e0397028c532c2b013feb79efc7d4558e9a9/ss_5f01e0397028c532c2b013feb79efc7d4558e9a9.1920x1080.jpg?t=1796836767"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/70e99a269a2af2f0bab7e1eae5ae10aec7dc5afc/ss_70e99a269a2af2f0bab7e1eae5ae10aec7dc5afc.600x338.jpg?t=1796836767",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/70e99a269a2af2f0bab7e1eae5ae10aec7dc5afc/ss_70e99a269a2af2f0bab7e1eae5ae10aec7dc5afc.1920x1080.jpg?t=1796836767"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/75f5661bb8984e4e63b81fe5d802ced814467503/ss_75f5661bb8984e4e63b81fe5d802ced814467503.600x338.jpg?t=1796836767",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/75f5661bb8984e4e63b81fe5d802ced814467503/ss_75f5661bb8984e4e63b81fe5d802ced814467503.1920x1080.jpg?t=1796836767"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/178a48ac9a6dba0373a21b78d9001d6087446086/ss_178a48ac9a6dba0373a21b78d9001d6087446086.600x338.jpg?t=1796836767",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/178a48ac9a6dba0373a21b78d9001d6087446086/ss_178a48ac9a6dba0373a21b78d9001d6087446086.1920x1080.jpg?t=1796836767"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/8dee6565ebca6d1daa9ef320aa501fc2415af868/ss_8dee6565ebca6d1daa9ef320aa501fc2415af868.600x338.jpg?t=1796836767",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/8dee6565ebca6d1daa9ef320aa501fc2415af868/ss_8dee6565ebca6d1daa9ef320aa501fc2415af868.1920x1080.jpg?t=1796836767"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/33c0f5d1c2c7a5d34fa3cb99a419a59911f4cd51/ss_33c0f5d1c2c7a5d34fa3cb99a419a59911f4cd51.600x338.jpg?t=1796836767",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/33c0f5d1c2c7a5d34fa3cb99a419a59911f4cd51/ss_33c0f5d1c2c7a5d34fa3cb99a419a59911f4cd51.1920x1080.jpg?t=1796836767"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10, 64비트"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-6100 / AMD Ryzen 3 1200"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 750 Ti, 2 GB / AMD Radeon RX 550, 2 GB"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "5 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-10T08:20:07.442Z"
+}

@@ -1,0 +1,80 @@
+{
+ "id": "317320",
+ "name": "Nelly Cootalot: The Fowl Fleet",
+ "description": "Pirate heroine Nelly Cootalot takes on the villainous Baron Widebeard in this point and click adventure game. Meet a hilarious cast of characters including Tom Baker (Dr Who) and face perplexing challenges in your search for the Treasure of the Seventh Sea.",
+ "descLang": "en",
+ "genres": [
+  "어드벤처",
+  "인디"
+ ],
+ "developers": [
+  "Alasdair Beckett-King",
+  "Application Systems Heidelberg"
+ ],
+ "publishers": [
+  "Application Systems Heidelberg"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_d6dc20aef1ed93b434528cebc4df2143eaeeafcf.600x338.jpg?t=1793794251",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_d6dc20aef1ed93b434528cebc4df2143eaeeafcf.1920x1080.jpg?t=1793794251"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_77c4ec27563280c60ec2dacff4d6730a492486a2.600x338.jpg?t=1793794251",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_77c4ec27563280c60ec2dacff4d6730a492486a2.1920x1080.jpg?t=1793794251"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_39bc6223c152745c00d6086db6d3083d07c23188.600x338.jpg?t=1793794251",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_39bc6223c152745c00d6086db6d3083d07c23188.1920x1080.jpg?t=1793794251"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_50df33eef895c6a2633ced96e3e85748c6e390de.600x338.jpg?t=1793794251",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_50df33eef895c6a2633ced96e3e85748c6e390de.1920x1080.jpg?t=1793794251"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_cd214827a21e0faafc57856cdc8778c90286dbf7.600x338.jpg?t=1793794251",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_cd214827a21e0faafc57856cdc8778c90286dbf7.1920x1080.jpg?t=1793794251"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_d4a58c2e99076f90a5e8e7e9a25d3969fc9c31c9.600x338.jpg?t=1793794251",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_d4a58c2e99076f90a5e8e7e9a25d3969fc9c31c9.1920x1080.jpg?t=1793794251"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_4b22a9695b4626613961665d7806a6fb31d59550.600x338.jpg?t=1793794251",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_4b22a9695b4626613961665d7806a6fb31d59550.1920x1080.jpg?t=1793794251"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_9134af56c70c6aa78491dbf89c6dcc4dfa428a55.600x338.jpg?t=1793794251",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/317320/ss_9134af56c70c6aa78491dbf89c6dcc4dfa428a55.1920x1080.jpg?t=1793794251"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7 SP1"
+  ],
+  [
+   "프로세서",
+   "1.2 GHz"
+  ],
+  [
+   "메모리",
+   "2 GB RAM"
+  ],
+  [
+   "그래픽",
+   "256MB VRAM"
+  ],
+  [
+   "DirectX",
+   "버전 9.0"
+  ],
+  [
+   "저장 공간",
+   "6 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-10T08:20:30.476Z"
+}

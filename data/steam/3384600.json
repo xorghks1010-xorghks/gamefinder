@@ -1,0 +1,86 @@
+{
+ "id": "3384600",
+ "name": "레이튼 교수와 증기의 신세계",
+ "description": "시리즈 누적 판매량 2,000만 장을 돌파한 수수께끼 판타지 어드벤처, 레이튼 시리즈의 새로운 이야기. 증기 기관을 이용해 급격한 기술 혁신을 이룬 발명의 도시 「스팀 바이슨」. 이곳에서 벌어진 불가사의한 사건을 계기로 레이튼 교수와 루크의 새 모험이 시작됩니다.",
+ "descLang": "ko",
+ "genres": [
+  "어드벤처"
+ ],
+ "developers": [
+  "LEVEL5 Inc."
+ ],
+ "publishers": [
+  "LEVEL5 Inc."
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/4d875cc9a5a5c3587df638025f5e235ba9043e06/ss_4d875cc9a5a5c3587df638025f5e235ba9043e06.600x338.jpg?t=1796829310",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/4d875cc9a5a5c3587df638025f5e235ba9043e06/ss_4d875cc9a5a5c3587df638025f5e235ba9043e06.1920x1080.jpg?t=1796829310"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf/ss_7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf.600x338.jpg?t=1796829310",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf/ss_7e4ec2a6ba978ca8bc65a81aaea8f8528efe13bf.1920x1080.jpg?t=1796829310"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/6285416c0e8375f39aa161fed7c77fbe3e1f6744/ss_6285416c0e8375f39aa161fed7c77fbe3e1f6744.600x338.jpg?t=1796829310",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/6285416c0e8375f39aa161fed7c77fbe3e1f6744/ss_6285416c0e8375f39aa161fed7c77fbe3e1f6744.1920x1080.jpg?t=1796829310"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/63d43de84cab3c339068eb6e8d3fa7e0784a55ea/ss_63d43de84cab3c339068eb6e8d3fa7e0784a55ea.600x338.jpg?t=1796829310",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/63d43de84cab3c339068eb6e8d3fa7e0784a55ea/ss_63d43de84cab3c339068eb6e8d3fa7e0784a55ea.1920x1080.jpg?t=1796829310"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/cb16da93e5b230e6486fcfeac2797674f33d184d/ss_cb16da93e5b230e6486fcfeac2797674f33d184d.600x338.jpg?t=1796829310",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/cb16da93e5b230e6486fcfeac2797674f33d184d/ss_cb16da93e5b230e6486fcfeac2797674f33d184d.1920x1080.jpg?t=1796829310"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/aad2590613ae2e199a681d904f31413156d69e66/ss_aad2590613ae2e199a681d904f31413156d69e66.600x338.jpg?t=1796829310",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/aad2590613ae2e199a681d904f31413156d69e66/ss_aad2590613ae2e199a681d904f31413156d69e66.1920x1080.jpg?t=1796829310"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/9e7265bfd578cb2a9906ffca32ac077ee528c35d/ss_9e7265bfd578cb2a9906ffca32ac077ee528c35d.600x338.jpg?t=1796829310",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/9e7265bfd578cb2a9906ffca32ac077ee528c35d/ss_9e7265bfd578cb2a9906ffca32ac077ee528c35d.1920x1080.jpg?t=1796829310"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/1834da94b062079698bc592feb7a7cd6a0760d0a/ss_1834da94b062079698bc592feb7a7cd6a0760d0a.600x338.jpg?t=1796829310",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3384600/1834da94b062079698bc592feb7a7cd6a0760d0a/ss_1834da94b062079698bc592feb7a7cd6a0760d0a.1920x1080.jpg?t=1796829310"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 11 64bit"
+  ],
+  [
+   "프로세서",
+   "Intel(R) Core(TM) i3-10100F CPU @ 3.60GHz / AMD Ryzen 3 3100"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX1050Ti / Radeon RX 570"
+  ],
+  [
+   "DirectX",
+   "버전 12"
+  ],
+  [
+   "저장 공간",
+   "22 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "DirectX compatible soundcard / Onboard chipset"
+  ],
+  [
+   "추가 사항",
+   "Estimated performance: 1920x1080@30fps with graphics preset settings at \"Low\"."
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-10T08:19:59.047Z"
+}

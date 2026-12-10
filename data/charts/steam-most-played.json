@@ -1,29 +1,29 @@
 {
- "updatedAt": "2026-12-09T04:08:54.242Z",
- "rollupDate": "2026-12-08",
+ "updatedAt": "2026-12-10T08:20:40.785Z",
+ "rollupDate": "2026-12-09",
  "items": [
   {
    "rank": 1,
    "appid": "730",
    "name": "Counter-Strike 2",
    "lastWeekRank": 1,
-   "peak": 1143592,
+   "peak": 1249570,
    "isFree": true
   },
   {
    "rank": 2,
-   "appid": "570",
-   "name": "Dota 2",
+   "appid": "578080",
+   "name": "PUBG: BATTLEGROUNDS",
    "lastWeekRank": 2,
-   "peak": 834057,
+   "peak": 913604,
    "isFree": true
   },
   {
    "rank": 3,
-   "appid": "578080",
-   "name": "PUBG: BATTLEGROUNDS",
+   "appid": "570",
+   "name": "Dota 2",
    "lastWeekRank": 3,
-   "peak": 826316,
+   "peak": 792302,
    "isFree": true
   },
   {
@@ -31,7 +31,7 @@
    "appid": "431960",
    "name": "Wallpaper Engine",
    "lastWeekRank": 4,
-   "peak": 106912,
+   "peak": 106225,
    "isFree": false
   },
   {
@@ -39,7 +39,7 @@
    "appid": "4262460",
    "name": "ROB RUN",
    "lastWeekRank": 5,
-   "peak": 415306,
+   "peak": 398429,
    "isFree": true
   },
   {
@@ -47,7 +47,7 @@
    "appid": "1422450",
    "name": "Deadlock",
    "lastWeekRank": 6,
-   "peak": 177878,
+   "peak": 172675,
    "isFree": false
   },
   {
@@ -55,151 +55,151 @@
    "appid": "1172470",
    "name": "Apex Legends™",
    "lastWeekRank": 7,
-   "peak": 219446,
+   "peak": 218592,
    "isFree": true
   },
   {
    "rank": 8,
-   "appid": "2868840",
-   "name": "Slay the Spire 2",
-   "lastWeekRank": 8,
-   "peak": 119588,
+   "appid": "4150720",
+   "name": "Drunken Goddess Reflux",
+   "lastWeekRank": -1,
+   "peak": 128399,
    "isFree": false
   },
   {
    "rank": 9,
-   "appid": "1938090",
-   "name": "Call of Duty®",
-   "lastWeekRank": 9,
-   "peak": 86794,
+   "appid": "2868840",
+   "name": "Slay the Spire 2",
+   "lastWeekRank": 8,
+   "peak": 117619,
    "isFree": false
   },
   {
    "rank": 10,
-   "appid": "359550",
-   "name": "Tom Clancy's Rainbow Six Siege",
-   "lastWeekRank": 12,
-   "peak": 76475,
+   "appid": "230410",
+   "name": "Warframe",
+   "lastWeekRank": 20,
+   "peak": 163823,
    "isFree": true
   },
   {
    "rank": 11,
-   "appid": "236390",
-   "name": "War Thunder",
-   "lastWeekRank": 14,
-   "peak": 77545,
+   "appid": "359550",
+   "name": "Tom Clancy's Rainbow Six Siege",
+   "lastWeekRank": 9,
+   "peak": 76398,
    "isFree": true
   },
   {
    "rank": 12,
-   "appid": "3240220",
-   "name": "Grand Theft Auto V Enhanced",
+   "appid": "1938090",
+   "name": "Call of Duty®",
    "lastWeekRank": 10,
-   "peak": 104160,
+   "peak": 80849,
    "isFree": false
   },
   {
    "rank": 13,
-   "appid": "1174180",
-   "name": "Red Dead Redemption 2",
-   "lastWeekRank": 13,
-   "peak": 79785,
-   "isFree": false
-  },
-  {
-   "rank": 14,
-   "appid": "381210",
-   "name": "Dead by Daylight",
-   "lastWeekRank": 15,
-   "peak": 62858,
-   "isFree": false
-  },
-  {
-   "rank": 15,
-   "appid": "2357570",
-   "name": "Overwatch®",
-   "lastWeekRank": 21,
-   "peak": 67707,
+   "appid": "236390",
+   "name": "War Thunder",
+   "lastWeekRank": 14,
+   "peak": 73093,
    "isFree": true
   },
   {
+   "rank": 14,
+   "appid": "2357570",
+   "name": "Overwatch®",
+   "lastWeekRank": 21,
+   "peak": 65193,
+   "isFree": true
+  },
+  {
+   "rank": 15,
+   "appid": "381210",
+   "name": "Dead by Daylight",
+   "lastWeekRank": 15,
+   "peak": 58511,
+   "isFree": false
+  },
+  {
    "rank": 16,
-   "appid": "1091500",
-   "name": "Cyberpunk 2077",
+   "appid": "3240220",
+   "name": "Grand Theft Auto V Enhanced",
    "lastWeekRank": 11,
-   "peak": 62607,
+   "peak": 102749,
    "isFree": false
   },
   {
    "rank": 17,
    "appid": "553850",
    "name": "HELLDIVERS™ 2",
-   "lastWeekRank": 34,
-   "peak": 64673,
+   "lastWeekRank": 35,
+   "peak": 51599,
    "isFree": false
   },
   {
    "rank": 18,
-   "appid": "322170",
-   "name": "Geometry Dash",
-   "lastWeekRank": 16,
-   "peak": 49067,
+   "appid": "1091500",
+   "name": "Cyberpunk 2077",
+   "lastWeekRank": 12,
+   "peak": 66567,
    "isFree": false
   },
   {
    "rank": 19,
-   "appid": "2767030",
-   "name": "Marvel Rivals",
-   "lastWeekRank": 17,
-   "peak": 63699,
-   "isFree": true
+   "appid": "1174180",
+   "name": "Red Dead Redemption 2",
+   "lastWeekRank": 13,
+   "peak": 73013,
+   "isFree": false
   },
   {
    "rank": 20,
-   "appid": "1973530",
-   "name": "Limbus Company",
-   "lastWeekRank": 19,
-   "peak": 44257,
-   "isFree": true
+   "appid": "322170",
+   "name": "Geometry Dash",
+   "lastWeekRank": 16,
+   "peak": 49105,
+   "isFree": false
   },
   {
    "rank": 21,
-   "appid": "230410",
-   "name": "Warframe",
-   "lastWeekRank": 20,
-   "peak": 61444,
+   "appid": "2767030",
+   "name": "Marvel Rivals",
+   "lastWeekRank": 18,
+   "peak": 66784,
    "isFree": true
   },
   {
    "rank": 22,
-   "appid": "4150720",
-   "name": "Drunken Goddess Reflux",
-   "lastWeekRank": -1,
-   "peak": 109934,
-   "isFree": false
-  },
-  {
-   "rank": 23,
    "appid": "440",
    "name": "Team Fortress 2",
    "lastWeekRank": 25,
-   "peak": 111683,
+   "peak": 136907,
+   "isFree": true
+  },
+  {
+   "rank": 23,
+   "appid": "1973530",
+   "name": "Limbus Company",
+   "lastWeekRank": 17,
+   "peak": 46636,
    "isFree": true
   },
   {
    "rank": 24,
-   "appid": "252490",
-   "name": "Rust",
-   "lastWeekRank": 29,
-   "peak": 107931,
+   "appid": "250900",
+   "name": "The Binding of Isaac: Rebirth",
+   "lastWeekRank": 22,
+   "peak": 35750,
    "isFree": false
   },
   {
    "rank": 25,
-   "appid": "250900",
-   "name": "The Binding of Isaac: Rebirth",
-   "lastWeekRank": 22,
-   "peak": 37669,
+   "appid": "252490",
+   "name": "Rust",
+   "lastWeekRank": 33,
+   "peak": 103322,
    "isFree": false
   },
   {
@@ -207,7 +207,7 @@
    "appid": "413150",
    "name": "Stardew Valley",
    "lastWeekRank": 24,
-   "peak": 68193,
+   "peak": 65280,
    "isFree": false
   },
   {
@@ -215,583 +215,583 @@
    "appid": "271590",
    "name": "Grand Theft Auto V Legacy",
    "lastWeekRank": 23,
-   "peak": 75737,
+   "peak": 74966,
    "isFree": false
   },
   {
    "rank": 28,
    "appid": "105600",
    "name": "Terraria",
-   "lastWeekRank": 26,
-   "peak": 34662,
+   "lastWeekRank": 27,
+   "peak": 33486,
    "isFree": false
   },
   {
    "rank": 29,
    "appid": "4115450",
    "name": "Phantom Blade Zero",
-   "lastWeekRank": 18,
-   "peak": 77915,
+   "lastWeekRank": 19,
+   "peak": 72704,
    "isFree": false
   },
   {
    "rank": 30,
-   "appid": "4080220",
-   "name": "EA SPORTS FC™ 27",
-   "lastWeekRank": 30,
-   "peak": 57461,
-   "isFree": false
+   "appid": "438100",
+   "name": "VRChat",
+   "lastWeekRank": 31,
+   "peak": 52777,
+   "isFree": true
   },
   {
    "rank": 31,
-   "appid": "227300",
-   "name": "Euro Truck Simulator 2",
-   "lastWeekRank": 27,
-   "peak": 42260,
+   "appid": "4080220",
+   "name": "EA SPORTS FC™ 27",
+   "lastWeekRank": 29,
+   "peak": 55562,
    "isFree": false
   },
   {
    "rank": 32,
-   "appid": "438100",
-   "name": "VRChat",
-   "lastWeekRank": 32,
-   "peak": 53580,
-   "isFree": true
+   "appid": "227300",
+   "name": "Euro Truck Simulator 2",
+   "lastWeekRank": 28,
+   "peak": 39415,
+   "isFree": false
   },
   {
    "rank": 33,
    "appid": "2507950",
    "name": "Delta Force",
-   "lastWeekRank": 31,
-   "peak": 88228,
+   "lastWeekRank": 30,
+   "peak": 86631,
    "isFree": true
   },
   {
    "rank": 34,
-   "appid": "550",
-   "name": "Left 4 Dead 2",
-   "lastWeekRank": 35,
-   "peak": 29050,
-   "isFree": false
+   "appid": "3393110",
+   "name": "AION 2",
+   "lastWeekRank": 26,
+   "peak": 91257,
+   "isFree": true
   },
   {
    "rank": 35,
-   "appid": "2272360",
-   "name": "Warhammer 40,000: Dawn of War IV",
-   "lastWeekRank": 59,
-   "peak": 42894,
+   "appid": "2807960",
+   "name": "Battlefield™ 6",
+   "lastWeekRank": 34,
+   "peak": 30521,
    "isFree": false
   },
   {
    "rank": 36,
-   "appid": "1808500",
-   "name": "ARC Raiders",
-   "lastWeekRank": 41,
-   "peak": 54011,
+   "appid": "550",
+   "name": "Left 4 Dead 2",
+   "lastWeekRank": 36,
+   "peak": 29008,
    "isFree": false
   },
   {
    "rank": 37,
-   "appid": "3393110",
-   "name": "AION 2",
-   "lastWeekRank": 28,
-   "peak": 85421,
-   "isFree": true
+   "appid": "1808500",
+   "name": "ARC Raiders",
+   "lastWeekRank": 41,
+   "peak": 48274,
+   "isFree": false
   },
   {
    "rank": 38,
-   "appid": "2807960",
-   "name": "Battlefield™ 6",
-   "lastWeekRank": 33,
-   "peak": 30227,
+   "appid": "108600",
+   "name": "Project Zomboid",
+   "lastWeekRank": 50,
+   "peak": 40212,
    "isFree": false
   },
   {
    "rank": 39,
    "appid": "322330",
    "name": "Don't Starve Together",
-   "lastWeekRank": 36,
-   "peak": 50431,
+   "lastWeekRank": 32,
+   "peak": 49066,
    "isFree": false
   },
   {
    "rank": 40,
-   "appid": "108600",
-   "name": "Project Zomboid",
-   "lastWeekRank": 47,
-   "peak": 39177,
+   "appid": "3065800",
+   "name": "Marathon",
+   "lastWeekRank": -1,
+   "peak": 50538,
    "isFree": false
   },
   {
    "rank": 41,
-   "appid": "1086940",
-   "name": "Baldur's Gate 3",
-   "lastWeekRank": 39,
-   "peak": 40387,
+   "appid": "2272360",
+   "name": "Warhammer 40,000: Dawn of War IV",
+   "lastWeekRank": 62,
+   "peak": 38752,
    "isFree": false
   },
   {
    "rank": 42,
-   "appid": "3241660",
-   "name": "R.E.P.O.",
-   "lastWeekRank": 38,
-   "peak": 25241,
-   "isFree": false
-  },
-  {
-   "rank": 43,
    "appid": "1203220",
    "name": "NARAKA: BLADEPOINT",
-   "lastWeekRank": 40,
-   "peak": 57555,
+   "lastWeekRank": 39,
+   "peak": 56210,
    "isFree": true
   },
   {
+   "rank": 43,
+   "appid": "1086940",
+   "name": "Baldur's Gate 3",
+   "lastWeekRank": 40,
+   "peak": 38734,
+   "isFree": false
+  },
+  {
    "rank": 44,
-   "appid": "252950",
-   "name": "Rocket League®",
-   "lastWeekRank": 45,
-   "peak": 25484,
+   "appid": "3241660",
+   "name": "R.E.P.O.",
+   "lastWeekRank": 37,
+   "peak": 24170,
    "isFree": false
   },
   {
    "rank": 45,
-   "appid": "1449850",
-   "name": "Yu-Gi-Oh! Master Duel",
+   "appid": "252950",
+   "name": "Rocket League®",
    "lastWeekRank": 46,
-   "peak": 20760,
-   "isFree": true
-  },
-  {
-   "rank": 46,
-   "appid": "394360",
-   "name": "Hearts of Iron IV",
-   "lastWeekRank": 43,
-   "peak": 37682,
+   "peak": 25784,
    "isFree": false
   },
   {
+   "rank": 46,
+   "appid": "1449850",
+   "name": "Yu-Gi-Oh! Master Duel",
+   "lastWeekRank": 49,
+   "peak": 25602,
+   "isFree": true
+  },
+  {
    "rank": 47,
-   "appid": "1867240",
-   "name": "WARDOGS",
-   "lastWeekRank": 37,
-   "peak": 43624,
+   "appid": "394360",
+   "name": "Hearts of Iron IV",
+   "lastWeekRank": 43,
+   "peak": 36661,
    "isFree": false
   },
   {
    "rank": 48,
    "appid": "284160",
    "name": "BeamNG.drive",
-   "lastWeekRank": 44,
-   "peak": 23317,
+   "lastWeekRank": 45,
+   "peak": 23008,
    "isFree": false
   },
   {
    "rank": 49,
    "appid": "1665460",
    "name": "eFootball™",
-   "lastWeekRank": 52,
-   "peak": 19085,
+   "lastWeekRank": 54,
+   "peak": 18170,
    "isFree": true
   },
   {
    "rank": 50,
-   "appid": "3419430",
-   "name": "Bongo Cat",
-   "lastWeekRank": 49,
-   "peak": 214462,
-   "isFree": true
-  },
-  {
-   "rank": 51,
-   "appid": "489830",
-   "name": "The Elder Scrolls V: Skyrim Special Edition",
-   "lastWeekRank": 50,
-   "peak": 29933,
+   "appid": "1867240",
+   "name": "WARDOGS",
+   "lastWeekRank": 38,
+   "peak": 41485,
    "isFree": false
   },
   {
+   "rank": 51,
+   "appid": "3419430",
+   "name": "Bongo Cat",
+   "lastWeekRank": 47,
+   "peak": 190774,
+   "isFree": true
+  },
+  {
    "rank": 52,
-   "appid": "4000",
-   "name": "Garry's Mod",
-   "lastWeekRank": 48,
-   "peak": 27272,
+   "appid": "1030300",
+   "name": "Hollow Knight: Silksong",
+   "lastWeekRank": 75,
+   "peak": 23934,
    "isFree": false
   },
   {
    "rank": 53,
-   "appid": "1361210",
-   "name": "Warhammer 40,000: Darktide",
-   "lastWeekRank": 161,
-   "peak": 35059,
+   "appid": "4000",
+   "name": "Garry's Mod",
+   "lastWeekRank": 51,
+   "peak": 27112,
    "isFree": false
   },
   {
    "rank": 54,
-   "appid": "4348910",
-   "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-   "lastWeekRank": 42,
-   "peak": 46590,
+   "appid": "489830",
+   "name": "The Elder Scrolls V: Skyrim Special Edition",
+   "lastWeekRank": 52,
+   "peak": 28386,
    "isFree": false
   },
   {
    "rank": 55,
-   "appid": "1222670",
-   "name": "The Sims™ 4",
-   "lastWeekRank": 53,
-   "peak": 27944,
+   "appid": "1905180",
+   "name": "OBS Studio",
+   "lastWeekRank": 57,
+   "peak": 30347,
    "isFree": true
   },
   {
    "rank": 56,
-   "appid": "960090",
-   "name": "Bloons TD 6",
-   "lastWeekRank": 71,
-   "peak": 14779,
+   "appid": "4530370",
+   "name": "Football Manager 27",
+   "lastWeekRank": 59,
+   "peak": 57713,
    "isFree": false
   },
   {
    "rank": 57,
-   "appid": "1905180",
-   "name": "OBS Studio",
-   "lastWeekRank": 55,
-   "peak": 30564,
-   "isFree": true
+   "appid": "4348910",
+   "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+   "lastWeekRank": 44,
+   "peak": 44534,
+   "isFree": false
   },
   {
    "rank": 58,
    "appid": "3405690",
    "name": "EA SPORTS FC™ 26",
-   "lastWeekRank": 56,
-   "peak": 21198,
+   "lastWeekRank": 60,
+   "peak": 20390,
    "isFree": false
   },
   {
    "rank": 59,
-   "appid": "1030300",
-   "name": "Hollow Knight: Silksong",
-   "lastWeekRank": 72,
-   "peak": 22927,
-   "isFree": false
+   "appid": "1222670",
+   "name": "The Sims™ 4",
+   "lastWeekRank": 58,
+   "peak": 26527,
+   "isFree": true
   },
   {
    "rank": 60,
-   "appid": "4530370",
-   "name": "Football Manager 27",
-   "lastWeekRank": 54,
-   "peak": 58329,
+   "appid": "1361210",
+   "name": "Warhammer 40,000: Darktide",
+   "lastWeekRank": 158,
+   "peak": 27117,
    "isFree": false
   },
   {
    "rank": 61,
-   "appid": "892970",
-   "name": "Valheim",
-   "lastWeekRank": 51,
-   "peak": 35551,
+   "appid": "739630",
+   "name": "Phasmophobia",
+   "lastWeekRank": 94,
+   "peak": 17913,
    "isFree": false
   },
   {
    "rank": 62,
    "appid": "1245620",
    "name": "ELDEN RING",
-   "lastWeekRank": 61,
-   "peak": 27346,
+   "lastWeekRank": 65,
+   "peak": 26242,
    "isFree": false
   },
   {
    "rank": 63,
-   "appid": "1364780",
-   "name": "Street Fighter™ 6",
-   "lastWeekRank": 64,
-   "peak": 28555,
+   "appid": "960090",
+   "name": "Bloons TD 6",
+   "lastWeekRank": 42,
+   "peak": 13639,
    "isFree": false
   },
   {
    "rank": 64,
-   "appid": "292030",
-   "name": "The Witcher 3: Wild Hunt — Remastered",
-   "lastWeekRank": 57,
-   "peak": 24382,
+   "appid": "1364780",
+   "name": "Street Fighter™ 6",
+   "lastWeekRank": 67,
+   "peak": 28914,
    "isFree": false
   },
   {
    "rank": 65,
-   "appid": "1366800",
-   "name": "Crosshair X",
-   "lastWeekRank": 65,
-   "peak": 42145,
+   "appid": "892970",
+   "name": "Valheim",
+   "lastWeekRank": 55,
+   "peak": 33573,
    "isFree": false
   },
   {
    "rank": 66,
-   "appid": "4162040",
-   "name": "Zenless Zone Zero",
-   "lastWeekRank": 73,
-   "peak": 13053,
+   "appid": "291550",
+   "name": "Brawlhalla",
+   "lastWeekRank": 70,
+   "peak": 14409,
    "isFree": true
   },
   {
    "rank": 67,
-   "appid": "1623730",
-   "name": "Palworld",
-   "lastWeekRank": 80,
-   "peak": 39273,
+   "appid": "1366800",
+   "name": "Crosshair X",
+   "lastWeekRank": 68,
+   "peak": 40432,
    "isFree": false
   },
   {
    "rank": 68,
-   "appid": "739630",
-   "name": "Phasmophobia",
-   "lastWeekRank": 96,
-   "peak": 20066,
+   "appid": "2483190",
+   "name": "Forza Horizon 6",
+   "lastWeekRank": 61,
+   "peak": 15352,
    "isFree": false
   },
   {
    "rank": 69,
-   "appid": "2246340",
-   "name": "Monster Hunter Wilds",
-   "lastWeekRank": 100,
-   "peak": 30408,
+   "appid": "1623730",
+   "name": "Palworld",
+   "lastWeekRank": 79,
+   "peak": 38819,
    "isFree": false
   },
   {
    "rank": 70,
-   "appid": "291550",
-   "name": "Brawlhalla",
-   "lastWeekRank": 69,
-   "peak": 13105,
-   "isFree": true
+   "appid": "292030",
+   "name": "The Witcher 3: Wild Hunt — Remastered",
+   "lastWeekRank": 63,
+   "peak": 22759,
+   "isFree": false
   },
   {
    "rank": 71,
-   "appid": "294100",
-   "name": "RimWorld",
-   "lastWeekRank": 82,
-   "peak": 31935,
+   "appid": "594650",
+   "name": "Hunt: Showdown 1896",
+   "lastWeekRank": 90,
+   "peak": 31090,
    "isFree": false
   },
   {
    "rank": 72,
-   "appid": "289070",
-   "name": "Sid Meier’s Civilization® VI",
-   "lastWeekRank": 66,
-   "peak": 33133,
+   "appid": "1304930",
+   "name": "The Outlast Trials",
+   "lastWeekRank": 122,
+   "peak": 18674,
    "isFree": false
   },
   {
    "rank": 73,
-   "appid": "594650",
-   "name": "Hunt: Showdown 1896",
-   "lastWeekRank": 91,
-   "peak": 30319,
+   "appid": "4162040",
+   "name": "Zenless Zone Zero",
+   "lastWeekRank": 53,
+   "peak": 11961,
+   "isFree": true
+  },
+  {
+   "rank": 74,
+   "appid": "2246340",
+   "name": "Monster Hunter Wilds",
+   "lastWeekRank": 97,
+   "peak": 30027,
    "isFree": false
   },
   {
    "rank": 75,
-   "appid": "2483190",
-   "name": "Forza Horizon 6",
-   "lastWeekRank": 63,
-   "peak": 15302,
-   "isFree": false
+   "appid": "3678970",
+   "name": "TBH: Task Bar Hero",
+   "lastWeekRank": 64,
+   "peak": 64924,
+   "isFree": true
   },
   {
    "rank": 76,
-   "appid": "4019220",
-   "name": "Dressmaker",
-   "lastWeekRank": 105,
-   "peak": 20996,
+   "appid": "289070",
+   "name": "Sid Meier’s Civilization® VI",
+   "lastWeekRank": 69,
+   "peak": 32160,
    "isFree": false
   },
   {
    "rank": 77,
-   "appid": "3678970",
-   "name": "TBH: Task Bar Hero",
-   "lastWeekRank": 62,
-   "peak": 65777,
-   "isFree": true
-  },
-  {
-   "rank": 78,
-   "appid": "4126040",
-   "name": "Aniimo",
-   "lastWeekRank": 60,
-   "peak": 17404,
-   "isFree": true
+   "appid": "294100",
+   "name": "RimWorld",
+   "lastWeekRank": 83,
+   "peak": 31139,
+   "isFree": false
   },
   {
    "rank": 79,
    "appid": "221100",
    "name": "DayZ",
-   "lastWeekRank": 75,
-   "peak": 43756,
+   "lastWeekRank": 78,
+   "peak": 41428,
    "isFree": false
   },
   {
    "rank": 80,
-   "appid": "1144200",
-   "name": "Ready or Not",
-   "lastWeekRank": 109,
-   "peak": 14746,
-   "isFree": false
+   "appid": "4126040",
+   "name": "Aniimo",
+   "lastWeekRank": 66,
+   "peak": 17228,
+   "isFree": true
   },
   {
    "rank": 81,
-   "appid": "2694490",
-   "name": "Path of Exile 2",
-   "lastWeekRank": 107,
-   "peak": 14337,
+   "appid": "4019220",
+   "name": "Dressmaker",
+   "lastWeekRank": 102,
+   "peak": 19081,
    "isFree": false
   },
   {
    "rank": 82,
-   "appid": "2300320",
-   "name": "Farming Simulator 25",
-   "lastWeekRank": 79,
-   "peak": 35912,
+   "appid": "2694490",
+   "name": "Path of Exile 2",
+   "lastWeekRank": 108,
+   "peak": 14259,
    "isFree": false
   },
   {
    "rank": 83,
-   "appid": "3513350",
-   "name": "Wuthering Waves",
-   "lastWeekRank": 77,
-   "peak": 7983,
-   "isFree": true
-  },
-  {
-   "rank": 84,
-   "appid": "244210",
-   "name": "Assetto Corsa",
-   "lastWeekRank": 76,
-   "peak": 13113,
+   "appid": "2300320",
+   "name": "Farming Simulator 25",
+   "lastWeekRank": 81,
+   "peak": 35241,
    "isFree": false
   },
   {
+   "rank": 84,
+   "appid": "3513350",
+   "name": "Wuthering Waves",
+   "lastWeekRank": 80,
+   "peak": 7412,
+   "isFree": true
+  },
+  {
    "rank": 85,
-   "appid": "1142710",
-   "name": "Total War: WARHAMMER III",
-   "lastWeekRank": 70,
-   "peak": 23227,
+   "appid": "1144200",
+   "name": "Ready or Not",
+   "lastWeekRank": 114,
+   "peak": 14169,
    "isFree": false
   },
   {
    "rank": 86,
-   "appid": "813780",
-   "name": "Age of Empires II: Definitive Edition",
-   "lastWeekRank": 86,
-   "peak": 21774,
+   "appid": "1142710",
+   "name": "Total War: WARHAMMER III",
+   "lastWeekRank": 72,
+   "peak": 23295,
    "isFree": false
   },
   {
    "rank": 87,
-   "appid": "714010",
-   "name": "Aimlabs",
-   "lastWeekRank": 89,
-   "peak": 6340,
-   "isFree": true
-  },
-  {
-   "rank": 88,
-   "appid": "3224770",
-   "name": "Umamusume: Pretty Derby",
-   "lastWeekRank": 93,
-   "peak": 12063,
-   "isFree": true
-  },
-  {
-   "rank": 89,
-   "appid": "1426210",
-   "name": "It Takes Two",
-   "lastWeekRank": 58,
-   "peak": 34892,
+   "appid": "244210",
+   "name": "Assetto Corsa",
+   "lastWeekRank": 77,
+   "peak": 11978,
    "isFree": false
   },
   {
+   "rank": 88,
+   "appid": "2183900",
+   "name": "Warhammer 40,000: Space Marine 2",
+   "lastWeekRank": 76,
+   "peak": 16461,
+   "isFree": false
+  },
+  {
+   "rank": 89,
+   "appid": "714010",
+   "name": "Aimlabs",
+   "lastWeekRank": 84,
+   "peak": 6244,
+   "isFree": true
+  },
+  {
    "rank": 90,
-   "appid": "548430",
-   "name": "Deep Rock Galactic",
-   "lastWeekRank": 156,
-   "peak": 16356,
+   "appid": "813780",
+   "name": "Age of Empires II: Definitive Edition",
+   "lastWeekRank": 87,
+   "peak": 19550,
    "isFree": false
   },
   {
    "rank": 91,
    "appid": "261550",
    "name": "Mount & Blade II: Bannerlord",
-   "lastWeekRank": 87,
-   "peak": 26000,
+   "lastWeekRank": 88,
+   "peak": 27228,
    "isFree": false
   },
   {
    "rank": 92,
-   "appid": "3527290",
-   "name": "PEAK",
-   "lastWeekRank": 85,
-   "peak": 12555,
-   "isFree": false
+   "appid": "3224770",
+   "name": "Umamusume: Pretty Derby",
+   "lastWeekRank": 73,
+   "peak": 11332,
+   "isFree": true
   },
   {
    "rank": 93,
-   "appid": "2073620",
-   "name": "Arena Breakout: Infinite",
-   "lastWeekRank": 92,
-   "peak": 24454,
+   "appid": "1818450",
+   "name": "STALZONE",
+   "lastWeekRank": 105,
+   "peak": 42447,
    "isFree": true
   },
   {
    "rank": 94,
-   "appid": "2183900",
-   "name": "Warhammer 40,000: Space Marine 2",
-   "lastWeekRank": 74,
-   "peak": 14317,
+   "appid": "367520",
+   "name": "Hollow Knight",
+   "lastWeekRank": 133,
+   "peak": 14222,
    "isFree": false
   },
   {
    "rank": 95,
-   "appid": "552990",
-   "name": "World of Warships",
-   "lastWeekRank": 128,
-   "peak": 16107,
+   "appid": "2073620",
+   "name": "Arena Breakout: Infinite",
+   "lastWeekRank": 92,
+   "peak": 23232,
    "isFree": true
   },
   {
    "rank": 96,
-   "appid": "1942280",
-   "name": "Brotato",
-   "lastWeekRank": 84,
-   "peak": 16951,
-   "isFree": false
+   "appid": "552990",
+   "name": "World of Warships",
+   "lastWeekRank": 120,
+   "peak": 16573,
+   "isFree": true
   },
   {
    "rank": 97,
-   "appid": "1203620",
-   "name": "Enshrouded",
-   "lastWeekRank": 83,
-   "peak": 26600,
+   "appid": "1942280",
+   "name": "Brotato",
+   "lastWeekRank": 86,
+   "peak": 16233,
    "isFree": false
   },
   {
    "rank": 98,
-   "appid": "1962700",
-   "name": "Subnautica 2",
-   "lastWeekRank": 81,
-   "peak": 14861,
+   "appid": "3527290",
+   "name": "PEAK",
+   "lastWeekRank": 85,
+   "peak": 11930,
    "isFree": false
   },
   {
    "rank": 99,
    "appid": "251570",
    "name": "7 Days to Die",
-   "lastWeekRank": 97,
-   "peak": 24518,
+   "lastWeekRank": 98,
+   "peak": 23865,
    "isFree": false
   },
   {
    "rank": 100,
-   "appid": "1304930",
-   "name": "The Outlast Trials",
-   "lastWeekRank": 124,
-   "peak": 18065,
+   "appid": "1426210",
+   "name": "It Takes Two",
+   "lastWeekRank": 56,
+   "peak": 31610,
    "isFree": false
   }
  ],
@@ -963,6 +963,12 @@
    "name": "Blender",
    "type": "game",
    "isFree": true
+  },
+  {
+   "appid": 367520,
+   "name": "Hollow Knight",
+   "type": "game",
+   "isFree": false
   },
   {
    "appid": 381210,
@@ -1229,6 +1235,12 @@
    "isFree": false
   },
   {
+   "appid": 1818450,
+   "name": "STALZONE",
+   "type": "game",
+   "isFree": true
+  },
+  {
    "appid": 1867240,
    "name": "WARDOGS",
    "type": "game",
@@ -1351,6 +1363,12 @@
   {
    "appid": 2868840,
    "name": "Slay the Spire 2",
+   "type": "game",
+   "isFree": false
+  },
+  {
+   "appid": 3065800,
+   "name": "Marathon",
    "type": "game",
    "isFree": false
   },

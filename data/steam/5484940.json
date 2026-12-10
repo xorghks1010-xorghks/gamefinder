@@ -1,0 +1,85 @@
+{
+ "id": "5484940",
+ "name": "World League Football",
+ "description": "158개국, 298개 리그, 4,393개 클럽을 아우르는 본격 축구 매니지먼트 게임. 실시간 2D 분석으로 전술을 짜고 홍염이 타오르는 관중석 앞에서 팀을 지휘하세요. 바뀌는 중계권, 해외 아카데미, 감독실 면담, 소셜 미디어, 무직 시절 TV 해설까지 축구의 모든 순간을 경험합니다.",
+ "descLang": "ko",
+ "genres": [
+  "인디",
+  "시뮬레이션",
+  "스포츠",
+  "전략"
+ ],
+ "developers": [
+  "ALP Interactive"
+ ],
+ "publishers": [
+  "Atero Games"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/169e3f4ea8433addd9224ba021bf4fb8552d84d7/ss_169e3f4ea8433addd9224ba021bf4fb8552d84d7.600x338.jpg?t=1796835500",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/169e3f4ea8433addd9224ba021bf4fb8552d84d7/ss_169e3f4ea8433addd9224ba021bf4fb8552d84d7.1920x1080.jpg?t=1796835500"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/2d80049873fb753a501fb13b0bfe3939cc0603f3/ss_2d80049873fb753a501fb13b0bfe3939cc0603f3.600x338.jpg?t=1796835500",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/2d80049873fb753a501fb13b0bfe3939cc0603f3/ss_2d80049873fb753a501fb13b0bfe3939cc0603f3.1920x1080.jpg?t=1796835500"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/8c27a846f444621bdcca0a8e3854b41d0c809255/ss_8c27a846f444621bdcca0a8e3854b41d0c809255.600x338.jpg?t=1796835500",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/8c27a846f444621bdcca0a8e3854b41d0c809255/ss_8c27a846f444621bdcca0a8e3854b41d0c809255.1920x1080.jpg?t=1796835500"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/6534da8e6065383e72157f7b600162dd31fda846/ss_6534da8e6065383e72157f7b600162dd31fda846.600x338.jpg?t=1796835500",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/6534da8e6065383e72157f7b600162dd31fda846/ss_6534da8e6065383e72157f7b600162dd31fda846.1920x1080.jpg?t=1796835500"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/b6c6d70a6fd9357babd2a212aee6dc883e4fbc26/ss_b6c6d70a6fd9357babd2a212aee6dc883e4fbc26.600x338.jpg?t=1796835500",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/b6c6d70a6fd9357babd2a212aee6dc883e4fbc26/ss_b6c6d70a6fd9357babd2a212aee6dc883e4fbc26.1920x1080.jpg?t=1796835500"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/4a1218919cffc225201fc30f2589f50eeff6b2fa/ss_4a1218919cffc225201fc30f2589f50eeff6b2fa.600x338.jpg?t=1796835500",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/4a1218919cffc225201fc30f2589f50eeff6b2fa/ss_4a1218919cffc225201fc30f2589f50eeff6b2fa.1920x1080.jpg?t=1796835500"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/282c2e738e0353d63fe6e74b9de3968ccee8bfbb/ss_282c2e738e0353d63fe6e74b9de3968ccee8bfbb.600x338.jpg?t=1796835500",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/282c2e738e0353d63fe6e74b9de3968ccee8bfbb/ss_282c2e738e0353d63fe6e74b9de3968ccee8bfbb.1920x1080.jpg?t=1796835500"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/e129fa0f78543a64a03c9e2eb0a2ad6b3544696d/ss_e129fa0f78543a64a03c9e2eb0a2ad6b3544696d.600x338.jpg?t=1796835500",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/e129fa0f78543a64a03c9e2eb0a2ad6b3544696d/ss_e129fa0f78543a64a03c9e2eb0a2ad6b3544696d.1920x1080.jpg?t=1796835500"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 (64-bit)"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-8100 / AMD Ryzen 3 2200G (or equivalent 64-bit quad-core CPU)"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 750 Ti / AMD Radeon RX 550 / Intel UHD Graphics 630 (2 GB VRAM)"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "2 GB 사용 가능 공간"
+  ],
+  [
+   "추가 사항",
+   "Target 720p / 30 FPS (Low / Medium preset). Minimum display 1280x720. Plays offline."
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-10T08:20:04.172Z"
+}

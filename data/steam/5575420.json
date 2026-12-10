@@ -1,0 +1,82 @@
+{
+ "id": "5575420",
+ "name": "Put Out The Sun",
+ "description": "Put Out The Sun은 '별 끄기'라는 황당한 일을 다룬 협동 인크리멘털 게임이에요. 팔 네 개 달린 외계인 크루가 되어 태양에 내려앉고, 침을 뱉고 물을 뿌려 캄캄하게 꺼 나가세요. 얼음을 캐고, 컨베이어 벨트와 터렛을 짓고, 마지막 불꽃이 꺼질 때까지 모든 걸 자동화하세요. 1~6인 플레이.",
+ "descLang": "ko",
+ "genres": [
+  "시뮬레이션"
+ ],
+ "developers": [
+  "BchaoStudio"
+ ],
+ "publishers": [
+  "BchaoStudio"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/0d8d7c88bfa01093199f0400225b8ac9eb8c2e9e/ss_0d8d7c88bfa01093199f0400225b8ac9eb8c2e9e.600x338.jpg?t=1796827157",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/0d8d7c88bfa01093199f0400225b8ac9eb8c2e9e/ss_0d8d7c88bfa01093199f0400225b8ac9eb8c2e9e.1920x1080.jpg?t=1796827157"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/fb2990c0abf111e4f636e87458bc5b35975ff38a/ss_fb2990c0abf111e4f636e87458bc5b35975ff38a.600x338.jpg?t=1796827157",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/fb2990c0abf111e4f636e87458bc5b35975ff38a/ss_fb2990c0abf111e4f636e87458bc5b35975ff38a.1920x1080.jpg?t=1796827157"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/7cbd695117fb1995eb650a25855b897f827b330a/ss_7cbd695117fb1995eb650a25855b897f827b330a.600x338.jpg?t=1796827157",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/7cbd695117fb1995eb650a25855b897f827b330a/ss_7cbd695117fb1995eb650a25855b897f827b330a.1920x1080.jpg?t=1796827157"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/404c54e091316dd30bab551e813e4723d82e6659/ss_404c54e091316dd30bab551e813e4723d82e6659.600x338.jpg?t=1796827157",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/404c54e091316dd30bab551e813e4723d82e6659/ss_404c54e091316dd30bab551e813e4723d82e6659.1920x1080.jpg?t=1796827157"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/9043f557ffce1eace27bd52ac75a15c752a855a9/ss_9043f557ffce1eace27bd52ac75a15c752a855a9.600x338.jpg?t=1796827157",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/9043f557ffce1eace27bd52ac75a15c752a855a9/ss_9043f557ffce1eace27bd52ac75a15c752a855a9.1920x1080.jpg?t=1796827157"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/20a70a907bb3c71816948f691b14cd90d04b5d11/ss_20a70a907bb3c71816948f691b14cd90d04b5d11.600x338.jpg?t=1796827157",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/20a70a907bb3c71816948f691b14cd90d04b5d11/ss_20a70a907bb3c71816948f691b14cd90d04b5d11.1920x1080.jpg?t=1796827157"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/39ba1c185450ffe1b56deed89e9f23a23c1d9212/ss_39ba1c185450ffe1b56deed89e9f23a23c1d9212.600x338.jpg?t=1796827157",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/39ba1c185450ffe1b56deed89e9f23a23c1d9212/ss_39ba1c185450ffe1b56deed89e9f23a23c1d9212.1920x1080.jpg?t=1796827157"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/2f049d36ccaa201a86b0bbe66caa0a5c04282568/ss_2f049d36ccaa201a86b0bbe66caa0a5c04282568.600x338.jpg?t=1796827157",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/2f049d36ccaa201a86b0bbe66caa0a5c04282568/ss_2f049d36ccaa201a86b0bbe66caa0a5c04282568.1920x1080.jpg?t=1796827157"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5-7400 / AMD Ryzen 5 1600"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GTX 1060 (6GB) / AMD RX 580 (8GB)"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "네트워크",
+   "초고속 인터넷 연결"
+  ],
+  [
+   "저장 공간",
+   "2 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-10T08:20:05.790Z"
+}

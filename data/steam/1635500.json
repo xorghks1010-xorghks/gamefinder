@@ -1,0 +1,80 @@
+{
+ "id": "1635500",
+ "name": "Elements Destiny",
+ "description": "Unleash the power of the elements and face your destiny. Elements Destiny is a 2D fantasy RPG with pixelated retro visuals. Embark on an emotional journey and experience a deep story, challenging turn-based combat, handcrafted artwork, and an epic soundtrack!",
+ "descLang": "en",
+ "genres": [
+  "어드벤처",
+  "인디",
+  "RPG"
+ ],
+ "developers": [
+  "ShrooMoon UG"
+ ],
+ "publishers": [
+  "Deck13"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/3e484b6a57b2e9e3065d6f298bb91e33cb8e75ee/ss_3e484b6a57b2e9e3065d6f298bb91e33cb8e75ee.600x338.jpg?t=1796754340",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/3e484b6a57b2e9e3065d6f298bb91e33cb8e75ee/ss_3e484b6a57b2e9e3065d6f298bb91e33cb8e75ee.1920x1080.jpg?t=1796754340"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/64afebcb00a736284e11ad9bc6eb418c48282b0c/ss_64afebcb00a736284e11ad9bc6eb418c48282b0c.600x338.jpg?t=1796754340",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/64afebcb00a736284e11ad9bc6eb418c48282b0c/ss_64afebcb00a736284e11ad9bc6eb418c48282b0c.1920x1080.jpg?t=1796754340"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/ss_0636cdcd5a04b5c4a542b0d24338a3c383b8b008.600x338.jpg?t=1796754340",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/ss_0636cdcd5a04b5c4a542b0d24338a3c383b8b008.1920x1080.jpg?t=1796754340"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/ss_e2e967ca15de162dbae09a4c6dcfa9c95cf017ab.600x338.jpg?t=1796754340",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/ss_e2e967ca15de162dbae09a4c6dcfa9c95cf017ab.1920x1080.jpg?t=1796754340"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/5bf784b2e246a40aa880db6a08a969c22860bcb8/ss_5bf784b2e246a40aa880db6a08a969c22860bcb8.600x338.jpg?t=1796754340",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/5bf784b2e246a40aa880db6a08a969c22860bcb8/ss_5bf784b2e246a40aa880db6a08a969c22860bcb8.1920x1080.jpg?t=1796754340"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/33c17eb7276108c59a95fc50290360f0a2a2f672/ss_33c17eb7276108c59a95fc50290360f0a2a2f672.600x338.jpg?t=1796754340",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/33c17eb7276108c59a95fc50290360f0a2a2f672/ss_33c17eb7276108c59a95fc50290360f0a2a2f672.1920x1080.jpg?t=1796754340"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/ss_1dce28c103d4d515c223b0bf22c869bec7312370.600x338.jpg?t=1796754340",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/ss_1dce28c103d4d515c223b0bf22c869bec7312370.1920x1080.jpg?t=1796754340"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/ss_9de7f8b521de7a625cef1bd1a736e38961f6e171.600x338.jpg?t=1796754340",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1635500/ss_9de7f8b521de7a625cef1bd1a736e38961f6e171.1920x1080.jpg?t=1796754340"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7/Windows 8/Windows 10"
+  ],
+  [
+   "프로세서",
+   "Dual Core Processor 2 Ghz"
+  ],
+  [
+   "메모리",
+   "2 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Integrated Graphics Card"
+  ],
+  [
+   "DirectX",
+   "버전 9.0c"
+  ],
+  [
+   "저장 공간",
+   "9 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-10T08:20:10.732Z"
+}

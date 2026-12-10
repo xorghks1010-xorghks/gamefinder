@@ -1,0 +1,81 @@
+{
+ "id": "3749760",
+ "name": "장사 시작! 나의 초밥 푸드트럭",
+ "description": "따뜻하고 여유로운 시뮬레이션 경영 게임입니다. 할머니의 초밥 푸드트럭을 물려받아 아름다운 섬에서 꿈을 펼쳐보세요. 식재료를 준비하고 트럭을 꾸미며, 지역 주민들에게 수제 초밥을 만들어 대접하세요. 끊임없이 명성을 쌓고 성대한 축제에 참여하여, 이즈 최고의 초밥 레스토랑을 열어보세요!",
+ "descLang": "ko",
+ "genres": [
+  "캐주얼",
+  "인디",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "Greene Rapture"
+ ],
+ "publishers": [
+  "Rogue Duck Interactive",
+  "Gamersky Games"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/86863aaab27d0ff05101f48d4e94d1405a6b86cc/ss_86863aaab27d0ff05101f48d4e94d1405a6b86cc.600x338.jpg?t=1796748222",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/86863aaab27d0ff05101f48d4e94d1405a6b86cc/ss_86863aaab27d0ff05101f48d4e94d1405a6b86cc.1920x1080.jpg?t=1796748222"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/c01e85970515a13e10a9b15c31da3aabe2822797/ss_c01e85970515a13e10a9b15c31da3aabe2822797.600x338.jpg?t=1796748222",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/c01e85970515a13e10a9b15c31da3aabe2822797/ss_c01e85970515a13e10a9b15c31da3aabe2822797.1920x1080.jpg?t=1796748222"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/5b217f4cb6f6d7be45204efcdfa699c6027ab890/ss_5b217f4cb6f6d7be45204efcdfa699c6027ab890.600x338.jpg?t=1796748222",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/5b217f4cb6f6d7be45204efcdfa699c6027ab890/ss_5b217f4cb6f6d7be45204efcdfa699c6027ab890.1920x1080.jpg?t=1796748222"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/81437e8d49273b521914efde47daeee2d8b19b9a/ss_81437e8d49273b521914efde47daeee2d8b19b9a.600x338.jpg?t=1796748222",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/81437e8d49273b521914efde47daeee2d8b19b9a/ss_81437e8d49273b521914efde47daeee2d8b19b9a.1920x1080.jpg?t=1796748222"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/17208b0697381a5263792d4b5da6d926034b7fc6/ss_17208b0697381a5263792d4b5da6d926034b7fc6.600x338.jpg?t=1796748222",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/17208b0697381a5263792d4b5da6d926034b7fc6/ss_17208b0697381a5263792d4b5da6d926034b7fc6.1920x1080.jpg?t=1796748222"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/d8fdccd818bf83886e15a4b79440bf046732b3e2/ss_d8fdccd818bf83886e15a4b79440bf046732b3e2.600x338.jpg?t=1796748222",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/d8fdccd818bf83886e15a4b79440bf046732b3e2/ss_d8fdccd818bf83886e15a4b79440bf046732b3e2.1920x1080.jpg?t=1796748222"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/09a251f3e668ca655dc1196d191949733fb54e2b/ss_09a251f3e668ca655dc1196d191949733fb54e2b.600x338.jpg?t=1796748222",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/09a251f3e668ca655dc1196d191949733fb54e2b/ss_09a251f3e668ca655dc1196d191949733fb54e2b.1920x1080.jpg?t=1796748222"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/187db4d2f10f62a1dbae85dc3a36c345b83f0fb6/ss_187db4d2f10f62a1dbae85dc3a36c345b83f0fb6.600x338.jpg?t=1796748222",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3749760/187db4d2f10f62a1dbae85dc3a36c345b83f0fb6/ss_187db4d2f10f62a1dbae85dc3a36c345b83f0fb6.1920x1080.jpg?t=1796748222"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX660"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "1 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-10T08:20:15.655Z"
+}

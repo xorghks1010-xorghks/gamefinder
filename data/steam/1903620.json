@@ -1,0 +1,76 @@
+{
+ "id": "1903620",
+ "name": "Killer Frequency",
+ "description": "Killer Frequency는 정체를 알 수 없는 킬러에게 스토킹을 당하는 심야 라디오 진행자 Forrest Nash가 되어 경험해보는 1인칭 공포 어드벤처입니다. 80년대 감성을 간직한 레트로 곡의 주크박스를 들으면서 퍼즐을 풀고, 생명을 구하고, 전기실을 작동하세요!",
+ "descLang": "ko",
+ "genres": [
+  "어드벤처",
+  "인디",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "Team17"
+ ],
+ "publishers": [
+  "Team17"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_6ef64f3bdcfd63b79340b7705fd7ece44975bb85.600x338.jpg?t=1785401715",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_6ef64f3bdcfd63b79340b7705fd7ece44975bb85.1920x1080.jpg?t=1785401715"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_c298f5788e99f14f0d1bb772536d1584c0d61913.600x338.jpg?t=1785401715",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_c298f5788e99f14f0d1bb772536d1584c0d61913.1920x1080.jpg?t=1785401715"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_fd979bb656db10fd1ad4b6e8520ec20df4af061d.600x338.jpg?t=1785401715",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_fd979bb656db10fd1ad4b6e8520ec20df4af061d.1920x1080.jpg?t=1785401715"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_8458d5273361aa78b599ab18fca0b894dc3ce659.600x338.jpg?t=1785401715",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_8458d5273361aa78b599ab18fca0b894dc3ce659.1920x1080.jpg?t=1785401715"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_4e65aef0cf3bcd011f202d0be3f87f58e3cc7e82.600x338.jpg?t=1785401715",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_4e65aef0cf3bcd011f202d0be3f87f58e3cc7e82.1920x1080.jpg?t=1785401715"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_5e7c06bd24a0b268927d89c730eac2a4e1b544c2.600x338.jpg?t=1785401715",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_5e7c06bd24a0b268927d89c730eac2a4e1b544c2.1920x1080.jpg?t=1785401715"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_eacaec6bfd7f50799dd0edba249afd019d7d10c6.600x338.jpg?t=1785401715",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_eacaec6bfd7f50799dd0edba249afd019d7d10c6.1920x1080.jpg?t=1785401715"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_0941e8f2c490b0fa03be6d12fdb1173b0f043095.600x338.jpg?t=1785401715",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903620/ss_0941e8f2c490b0fa03be6d12fdb1173b0f043095.1920x1080.jpg?t=1785401715"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-540 or AMD Phenom II X4 965"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GT 730, 2 GB or AMD Radeon HD 6670, 1 GB"
+  ],
+  [
+   "저장 공간",
+   "2 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-10T08:20:18.947Z"
+}

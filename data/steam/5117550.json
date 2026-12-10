@@ -1,0 +1,94 @@
+{
+ "id": "5117550",
+ "name": "Fart Together",
+ "description": "Fart Together는 방귀의 힘으로 같은 보트를 조종하는 물리 기반 협동 장애물 게임입니다. 클래식 모드에서 2–4명이 함께 장애물을 넘거나, 최대 16명이 참가하는 팀 레이스에서 다른 팀과 겨뤄 보세요.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "어드벤처",
+  "캐주얼",
+  "인디",
+  "레이싱"
+ ],
+ "developers": [
+  "GamesMrkt"
+ ],
+ "publishers": [
+  "GamesMrkt"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/611e6829a4c01ef0d3da407fa6e7e6aa8e62af61/ss_611e6829a4c01ef0d3da407fa6e7e6aa8e62af61.600x338.jpg?t=1796859054",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/611e6829a4c01ef0d3da407fa6e7e6aa8e62af61/ss_611e6829a4c01ef0d3da407fa6e7e6aa8e62af61.1920x1080.jpg?t=1796859054"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/1c310315a546bcb0e5398647205f2bcaf3841d09/ss_1c310315a546bcb0e5398647205f2bcaf3841d09.600x338.jpg?t=1796859054",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/1c310315a546bcb0e5398647205f2bcaf3841d09/ss_1c310315a546bcb0e5398647205f2bcaf3841d09.1920x1080.jpg?t=1796859054"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/b785203a6961a61a10d6e0d6464617c59260e009/ss_b785203a6961a61a10d6e0d6464617c59260e009.600x338.jpg?t=1796859054",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/b785203a6961a61a10d6e0d6464617c59260e009/ss_b785203a6961a61a10d6e0d6464617c59260e009.1920x1080.jpg?t=1796859054"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/f16c9a459c556bedc27631860c11a58d27a2435d/ss_f16c9a459c556bedc27631860c11a58d27a2435d.600x338.jpg?t=1796859054",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/f16c9a459c556bedc27631860c11a58d27a2435d/ss_f16c9a459c556bedc27631860c11a58d27a2435d.1920x1080.jpg?t=1796859054"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/993e41922ac2f9cfe061136dc1f9debc9a54e613/ss_993e41922ac2f9cfe061136dc1f9debc9a54e613.600x338.jpg?t=1796859054",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/993e41922ac2f9cfe061136dc1f9debc9a54e613/ss_993e41922ac2f9cfe061136dc1f9debc9a54e613.1920x1080.jpg?t=1796859054"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/a8eb78ab076e602ad30405447e9a328129bdb8f5/ss_a8eb78ab076e602ad30405447e9a328129bdb8f5.600x338.jpg?t=1796859054",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/a8eb78ab076e602ad30405447e9a328129bdb8f5/ss_a8eb78ab076e602ad30405447e9a328129bdb8f5.1920x1080.jpg?t=1796859054"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/3e0bd7c8eb3fbfd77f2fb77e37c4ada03c7161f2/ss_3e0bd7c8eb3fbfd77f2fb77e37c4ada03c7161f2.600x338.jpg?t=1796859054",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/3e0bd7c8eb3fbfd77f2fb77e37c4ada03c7161f2/ss_3e0bd7c8eb3fbfd77f2fb77e37c4ada03c7161f2.1920x1080.jpg?t=1796859054"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/a94e106d08d56587f30bcada4ac328b67ed1f942/ss_a94e106d08d56587f30bcada4ac328b67ed1f942.600x338.jpg?t=1796859054",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/a94e106d08d56587f30bcada4ac328b67ed1f942/ss_a94e106d08d56587f30bcada4ac328b67ed1f942.1920x1080.jpg?t=1796859054"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5-8400 or AMD Ryzen 3 1200"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 1050 Ti or AMD Radeon RX 560"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "네트워크",
+   "초고속 인터넷 연결"
+  ],
+  [
+   "저장 공간",
+   "500 MB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "DirectX compatible"
+  ],
+  [
+   "추가 사항",
+   "A stable internet connection is required for online co-op."
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-10T08:20:14.013Z"
+}

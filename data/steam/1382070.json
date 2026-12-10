@@ -1,0 +1,79 @@
+{
+ "id": "1382070",
+ "name": "Viewfinder",
+ "description": "자신의 통찰력을 총동원해 즉석카메라 하나로 현실을 재규정하고 주변의 세계를 새롭게 바꿔나가세요. 새로운 싱글 플레이어 게임 뷰파인더는 몇 시간에 걸친 플레이 타임 동안 여러분에게 세상에 남겨진 수수께끼를 밝혀나가는 짜릿한 재미를 선사합니다.",
+ "descLang": "ko",
+ "genres": [
+  "어드벤처",
+  "인디"
+ ],
+ "developers": [
+  "Sad Owl Studios"
+ ],
+ "publishers": [
+  "Thunderful Publishing"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_504c7776817cb8a36104b31d803d18acf52b669f.600x338.jpg?t=1764842475",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_504c7776817cb8a36104b31d803d18acf52b669f.1920x1080.jpg?t=1764842475"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_6ab66f69441e3168c97bbe8020603faa75fffa48.600x338.jpg?t=1764842475",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_6ab66f69441e3168c97bbe8020603faa75fffa48.1920x1080.jpg?t=1764842475"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_1392613d4ff0f7c3f989cc899cb40ce93b3ff8fb.600x338.jpg?t=1764842475",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_1392613d4ff0f7c3f989cc899cb40ce93b3ff8fb.1920x1080.jpg?t=1764842475"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_080379206cfd1972567fce770bb79ee4b6b35d6c.600x338.jpg?t=1764842475",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_080379206cfd1972567fce770bb79ee4b6b35d6c.1920x1080.jpg?t=1764842475"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_d1a7f46de9bee3cf60f938f82ca80046802f17ca.600x338.jpg?t=1764842475",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_d1a7f46de9bee3cf60f938f82ca80046802f17ca.1920x1080.jpg?t=1764842475"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_9c9a0cdfda4c09caa0e01db6d78dbafcae657291.600x338.jpg?t=1764842475",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_9c9a0cdfda4c09caa0e01db6d78dbafcae657291.1920x1080.jpg?t=1764842475"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_101672d3c7696af1735e314eef94d6a24d803d82.600x338.jpg?t=1764842475",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_101672d3c7696af1735e314eef94d6a24d803d82.1920x1080.jpg?t=1764842475"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_8b6ebaa1da4aef08d74c48614332e30c7d3746ca.600x338.jpg?t=1764842475",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382070/ss_8b6ebaa1da4aef08d74c48614332e30c7d3746ca.1920x1080.jpg?t=1764842475"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10"
+  ],
+  [
+   "프로세서",
+   "Intel i5-9600K / AMD Ryzen 5"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "GeForce GTX 970"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "20 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-10T08:20:27.211Z"
+}
