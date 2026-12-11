@@ -201,3 +201,101 @@
   .gf-week__day.is-none { flex-basis: 108px; }   /* 게임이 없는 날은 좁게 */
   .gf-week__bar { margin-top: 0; }
 }
+
+/* ======================================================================
+   메인 '최신 게임' — 'focus' 배치 (60차, release-week.js layout:'focus')
+   왼쪽: 고른 날(처음엔 오늘) 대표 게임 크게 + 같은 날 3개 / 오른쪽: 일~토 7줄
+   좁은 화면(<1024px): 날짜 칩 가로 줄이 위, 고른 날이 아래
+   되돌리기: main.js 의 layout 을 'grid' 로 (위의 .gf-week__days 스타일이 그대로 쓰임)
+   ====================================================================== */
+.gf-wf { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+
+.gf-wf__spothead { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 0 0 14px; color: #fff; }
+.gf-wf__spotdate { font-size: 20px; font-weight: 800; }
+.gf-wf__count { color: var(--on-dark-muted); font-size: 14px; }
+
+.gf-wf__hero {
+  display: block; overflow: hidden; border: 1px solid var(--line-dark); border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04); color: #fff; text-decoration: none;
+  transition: border-color var(--t-base) var(--ease);
+}
+.gf-wf__hero:hover { border-color: rgba(255, 255, 255, 0.28); }
+.gf-wf__hero:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.gf-wf__hero.is-fav { border-color: rgba(255, 176, 32, 0.6); }
+.gf-wf__heroimg { position: relative; display: block; aspect-ratio: 460 / 215; overflow: hidden; background: var(--navy); }
+.gf-wf__heroimg img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform var(--t-slow, .5s) var(--ease); }
+.gf-wf__hero:hover .gf-wf__heroimg img { transform: scale(1.03); }
+.gf-wf__herobody { display: block; padding: 16px 20px 18px; }
+.gf-wf__heroname { display: block; overflow: hidden; font-size: clamp(19px, 2vw, 24px); font-weight: 800; line-height: 1.3; white-space: nowrap; text-overflow: ellipsis; }
+.gf-wf__hero:hover .gf-wf__heroname { color: var(--blue-soft); }
+.gf-wf__herometa { display: block; margin-top: 6px; color: var(--on-dark-muted); font-size: 14px; }
+.gf-wf__herometa .gf-cal__soon { margin-right: 6px; }
+
+.gf-wf__others { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 18px 0 0; padding: 0; list-style: none; }
+.gf-wf__other { display: block; color: #fff; text-decoration: none; border-radius: 8px; }
+.gf-wf__other:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.gf-wf__other:hover img { transform: scale(1.05); }
+.gf-wf__other:hover .gf-week__name { color: var(--blue-soft); }
+.gf-wf__other.is-fav .gf-week__thumb { box-shadow: 0 0 0 2px var(--sale); }
+.gf-wf__more { display: inline-block; margin-top: 16px; }
+.gf-wf__empty { display: grid; place-items: center; min-height: 260px; border: 1px dashed var(--line-dark); border-radius: 16px; color: var(--on-dark-muted); }
+
+/* 오른쪽 날짜 목록 */
+.gf-wf__days { display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.gf-wf__day {
+  display: grid; grid-template-columns: 60px 128px minmax(0, 1fr); align-items: center; gap: 16px;
+  width: 100%; min-height: 72px; padding: 10px 14px; border: 1px solid transparent; border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03); color: #fff; font: inherit; text-align: left; cursor: pointer;
+  transition: background-color var(--t-base) var(--ease), border-color var(--t-base) var(--ease);
+}
+button.gf-wf__day:hover { background: rgba(255, 255, 255, 0.08); }
+.gf-wf__day:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.gf-wf__day.is-sel { border-color: var(--blue); background: rgba(52, 104, 245, 0.16); }
+.gf-wf__day.is-none { grid-template-columns: 60px minmax(0, 1fr); min-height: 52px; cursor: default; background: transparent; }
+.gf-wf__day.is-none .gf-wf__dayname { color: rgba(255, 255, 255, 0.4); font-weight: 400; }
+.gf-wf__date { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 5px; row-gap: 2px; }
+.gf-wf__date .gf-cal__todaytag { padding: 0 6px; font-size: 11px; }
+.gf-wf__day.is-sun .gf-week__wd { color: #ff9b9b; }
+.gf-wf__day.is-sat .gf-week__wd { color: var(--blue-soft); }
+.gf-wf__day.is-past .gf-week__dn { color: rgba(255, 255, 255, 0.78); }
+.gf-wf__day .gf-week__dn { font-size: 16px; }
+.gf-wf__daythumb { display: block; aspect-ratio: 231 / 87; overflow: hidden; border-radius: 5px; background: var(--navy); }
+.gf-wf__daythumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.gf-wf__daytext { display: block; min-width: 0; }
+.gf-wf__dayname { display: block; overflow: hidden; font-size: 15px; font-weight: 700; white-space: nowrap; text-overflow: ellipsis; }
+.gf-wf__daycount { display: block; margin-top: 3px; color: var(--on-dark-muted); font-size: 13px; }
+.gf-wf__cnt-narrow { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .gf-wf__heroimg img, .gf-wf__day, .gf-wf__hero { transition: none; }
+  .gf-wf__hero:hover .gf-wf__heroimg img, .gf-wf__other:hover img { transform: none; }
+}
+
+@media (max-width: 1023px) {
+  .gf-wf { grid-template-columns: 1fr; gap: 18px; }
+  .gf-wf__days {
+    order: -1; flex-direction: row; gap: 8px; overflow-x: auto; padding-bottom: 6px;
+    scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch;
+  }
+  .gf-wf__days > li { flex: 0 0 auto; scroll-snap-align: start; }
+  .gf-wf__day, .gf-wf__day.is-none {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+    width: 76px; min-height: 64px; padding: 8px 6px; text-align: center;
+    border-color: var(--line-dark);
+  }
+  .gf-wf__date { flex-direction: column; align-items: center; }
+  .gf-wf__daythumb, .gf-wf__dayname { display: none; }
+  .gf-wf__day.is-none .gf-wf__dayname { display: block; font-size: 11px; }
+  .gf-wf__daytext { display: block; }
+  .gf-wf__daycount { margin: 0; }
+  .gf-wf__cnt-wide { display: none; }
+  .gf-wf__cnt-narrow { display: inline; }
+}
+@media (max-width: 600px) {
+  .gf-wf__others { grid-template-columns: 1fr; gap: 10px; }
+  .gf-wf__other { display: grid; grid-template-columns: 112px minmax(0, 1fr); grid-template-rows: auto auto; column-gap: 12px; align-items: center; }
+  .gf-wf__other .gf-week__thumb { grid-row: span 2; }
+  .gf-wf__other .gf-week__name { align-self: end; margin-top: 0; }
+  .gf-wf__other .gf-week__meta { align-self: start; }
+  .gf-wf__herobody { padding: 12px 14px 14px; }
+}

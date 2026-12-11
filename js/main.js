@@ -22,6 +22,7 @@
     // '최신 게임'은 주간 출시 캘린더 (js/components/release-week.js) — 신작 페이지(#/new)의 월간 캘린더와 같은 데이터
     GF.createReleaseWeek(document.getElementById('latest'), {
       id: 'latest',
+      layout: 'focus',   // 'focus' = 오늘 크게 + 날짜 목록(60차) / 'grid' = 7칸 바둑판(48차 원래 방식으로 되돌리기)
       kicker: '02 · NEW RELEASES',
       title: '최신 게임',
       description: '이번 주에 출시됐거나 곧 나올 PC 게임을 날짜별로 확인해보세요.',

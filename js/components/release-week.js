@@ -5,7 +5,10 @@
  * 데이터: gameService.getCalendar() (신작 페이지 #/new 의 월간 캘린더와 같은 데이터 — scripts/fetch-calendar.mjs)
  * 칸마다 인기순 DAY_LIMIT 개, 나머지는 '+N개 더' → 그 달의 월간 캘린더(#/new?month=YYYY-MM)로 이동
  * ☆ 관심 게임(신작 페이지에서 저장, localStorage 'gf-cal-favs')은 ★ 표시만 함
- * 화면: 1024px 이상은 7칸 한 줄, 그보다 좁으면 가로 스크롤(처음엔 오늘 칸이 보이게)
+ * 배치 2가지 (cfg.layout) — 되돌리려면 main.js 에서 layout 값만 바꾸면 됨
+ *   'focus'(기본, 60차): 왼쪽 = 고른 날(처음엔 오늘)의 대표 게임 크게 + 같은 날 게임 3개, 오른쪽 = 일~토 7줄(날마다 대표 게임 1개)
+ *                        날짜 줄을 누르면 왼쪽이 그날로 바뀜. 좁은 화면은 날짜 칩 가로 줄 + 아래에 고른 날
+ *   'grid'(48차 원래 방식): 7칸 한 줄, 칸마다 3개 — 1024px 이상은 7칸 한 줄, 그보다 좁으면 가로 스크롤
  */
 (function (GF) {
   'use strict';
@@ -33,6 +36,8 @@
     var data = null, byDay = {}, destroyed = false;
     var thisWeek = weekStart(new Date());
     var offset = 0;            // 이번 주 기준 몇 주 이동했는지
+    var layout = cfg.layout === 'grid' ? 'grid' : 'focus';
+    var selKey = null;         // focus 배치에서 왼쪽에 크게 보여줄 날짜 (YYYY-MM-DD)
     var minOff = 0, maxOff = 0;
 
     root.innerHTML =
@@ -55,7 +60,7 @@
           '<p class="gf-week__range" aria-live="polite"></p>' +
           '<button type="button" class="gf-week__thisweek" hidden>이번 주</button>' +
         '</div>' +
-        '<div class="gf-section__body gf-week__body"></div>' +
+        '<div class="gf-section__body gf-week__body' + (layout === 'focus' ? ' gf-week__body--focus' : '') + '"></div>' +
         (cfg.note ? '<p class="gf-section__note">' + esc(cfg.note) + '</p>' : '') +
       '</div>';
 
@@ -79,11 +84,91 @@
 
     function render() {
       var start = addDays(thisWeek, offset * 7), end = addDays(start, 6);
-      var today = ymd(new Date()), favs = loadFavs();
       rangeEl.textContent = short(start) + ' – ' + short(end) + (offset === 0 ? ' · 이번 주' : '');
       thisWeekBtn.hidden = offset === 0;
       arrows[0].disabled = offset <= minOff;
       arrows[1].disabled = offset >= maxOff;
+      if (layout === 'focus') renderFocus(start, end); else renderGrid(start, end);
+    }
+
+    // ---------- 'focus' 배치 ----------
+    function defaultDay(start) {
+      var today = ymd(new Date()), keys = [], i;
+      for (i = 0; i < 7; i++) keys.push(ymd(addDays(start, i)));
+      if (keys.indexOf(today) !== -1 && (byDay[today] || []).length) return today;
+      for (i = 0; i < 7; i++) if (keys[i] >= today && (byDay[keys[i]] || []).length) return keys[i];   // 오늘 이후 가장 가까운 날
+      for (i = 6; i >= 0; i--) if ((byDay[keys[i]] || []).length) return keys[i];                       // 지난주면 가장 최근 날
+      return null;
+    }
+    function dateLabel(key) {
+      var p = key.split('-'), d = new Date(+p[0], +p[1] - 1, +p[2]);
+      return { wd: WEEK[d.getDay()], dn: (d.getMonth() + 1) + '.' + d.getDate(), long: (d.getMonth() + 1) + '월 ' + d.getDate() + '일', day: d.getDay() };
+    }
+    function favMark(fav) { return fav ? '<span class="gf-week__star" aria-hidden="true">★</span>' : ''; }
+    function srFav(fav) { return fav ? '<span class="sr-only"> (관심 게임)</span>' : ''; }
+
+    function spotHtml(key, favs) {
+      if (!key) return '<div class="gf-wf__empty"><p>이 주에는 출시 일정이 없어요.</p></div>';
+      var list = byDay[key] || [], L = dateLabel(key), today = ymd(new Date());
+      var top = list[0], u = svc.imageUrls(top.id), fav = favs.indexOf(top.id) !== -1;
+      var rest = list.slice(1, 4), extra = list.length - 4;
+      return '<p class="gf-wf__spothead"><span class="gf-wf__spotdate">' + L.long + ' (' + L.wd + ')</span>' +
+          (key === today ? '<span class="gf-cal__todaytag">오늘</span>' : '') +
+          '<span class="gf-wf__count">' + (key < today ? '출시된' : key === today ? '오늘 출시' : '출시 예정') + ' 게임 ' + list.length + '개</span></p>' +
+        '<a class="gf-wf__hero' + (fav ? ' is-fav' : '') + '" href="' + esc(GF.routes.gameHref(top.id)) + '">' +
+          '<span class="gf-wf__heroimg"><img src="' + esc(u.header || u.thumb) + '" data-fallback="' + esc(u.thumb) + '" alt="" decoding="async" referrerpolicy="no-referrer">' + favMark(fav) + '</span>' +
+          '<span class="gf-wf__herobody">' +
+            '<span class="gf-wf__heroname">' + esc(top.n) + srFav(fav) + '</span>' +
+            '<span class="gf-wf__herometa">' + (top.r ? '' : '<span class="gf-cal__soon">출시 예정</span>') + esc(top.k.slice(0, 3).join(' · ')) + '</span>' +
+          '</span>' +
+        '</a>' +
+        (rest.length ? '<ul class="gf-wf__others">' + rest.map(function (x) {
+          var v = svc.imageUrls(x.id), f = favs.indexOf(x.id) !== -1;
+          return '<li><a class="gf-wf__other' + (f ? ' is-fav' : '') + '" href="' + esc(GF.routes.gameHref(x.id)) + '">' +
+            '<span class="gf-week__thumb"><img src="' + esc(v.thumb || v.header) + '" data-fallback="' + esc(v.header) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' + favMark(f) + '</span>' +
+            '<span class="gf-week__name">' + esc(x.n) + srFav(f) + '</span>' +
+            '<span class="gf-week__meta">' + (x.r ? '' : '<span class="gf-cal__soon">출시 예정</span>') + esc(x.k.slice(0, 2).join(' · ')) + '</span>' +
+          '</a></li>';
+        }).join('') + '</ul>' : '') +
+        (extra > 0 ? '<a class="gf-week__more gf-wf__more" href="' + esc(GF.routes.hrefOf('new') + '?month=' + key.slice(0, 7)) + '" aria-label="' + L.long + ' 게임 ' + extra + '개 더 보기 (출시 캘린더)">' + L.long + ' 게임 ' + extra + '개 더 보기</a>' : '');
+    }
+
+    function renderFocus(start, end) {
+      var today = ymd(new Date()), favs = loadFavs();
+      var inWeek = selKey && selKey >= ymd(start) && selKey <= ymd(end) && (byDay[selKey] || []).length;
+      if (!inWeek) selKey = defaultDay(start);
+      var days = '', total = 0;
+      for (var i = 0; i < 7; i++) {
+        var d = addDays(start, i), key = ymd(d), list = byDay[key] || [];
+        total += list.length;
+        var cls = 'gf-wf__day' + (key === today ? ' is-today' : '') + (key < today ? ' is-past' : '') + (i === 0 ? ' is-sun' : i === 6 ? ' is-sat' : '') + (key === selKey ? ' is-sel' : '');
+        var date = '<span class="gf-wf__date"><span class="gf-week__wd">' + WEEK[i] + '</span><span class="gf-week__dn">' + (d.getMonth() + 1) + '.' + d.getDate() + '</span>' +
+          (key === today ? '<span class="gf-cal__todaytag">오늘</span>' : '') + '</span>';
+        if (!list.length) {
+          days += '<li><div class="' + cls + ' is-none">' + date + '<span class="gf-wf__dayname">출시 없음</span></div></li>';
+          continue;
+        }
+        var top = list[0], u = svc.imageUrls(top.id);
+        days += '<li><button type="button" class="' + cls + '" data-day="' + key + '" aria-pressed="' + (key === selKey) + '">' + date +
+          '<span class="gf-wf__daythumb"><img src="' + esc(u.thumb || u.header) + '" data-fallback="' + esc(u.header) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span>' +
+          '<span class="gf-wf__daytext"><span class="gf-wf__dayname">' + esc(top.n) + '</span>' +
+            '<span class="gf-wf__daycount" aria-hidden="true"><span class="gf-wf__cnt-wide">' + (list.length > 1 ? '외 ' + (list.length - 1) + '개' : '1개') + '</span>' +
+              '<span class="gf-wf__cnt-narrow">' + list.length + '개</span></span></span>' +
+          '<span class="sr-only"> · 게임 ' + list.length + '개, 왼쪽에 크게 보기</span>' +
+        '</button></li>';
+      }
+      body.innerHTML = '<div class="gf-wf">' +
+          '<div class="gf-wf__spot" aria-live="polite">' + spotHtml(selKey, favs) + '</div>' +
+          '<ol class="gf-wf__days" aria-label="' + short(start) + '부터 ' + short(end) + '까지 출시 일정 (' + total + '개)">' + days + '</ol>' +
+        '</div>';
+      // 좁은 화면(날짜 칩 가로 스크롤)에서는 고른 날이 보이게
+      var strip = body.querySelector('.gf-wf__days'), sel = body.querySelector('.gf-wf__day.is-sel');
+      if (sel && strip.scrollWidth > strip.clientWidth + 1) strip.scrollLeft = Math.max(0, sel.parentNode.offsetLeft - strip.offsetLeft - 8);
+    }
+
+    // ---------- 'grid' 배치 (48차 원래 방식) ----------
+    function renderGrid(start, end) {
+      var today = ymd(new Date()), favs = loadFavs();
 
       var html = '', total = 0;
       for (var i = 0; i < 7; i++) {
@@ -135,8 +220,13 @@
     function onClick(e) {
       var el = e.target.closest('button');
       if (!el || !root.contains(el)) return;
-      if (el.classList.contains('gf-arrow') && data) { offset = Math.min(maxOff, Math.max(minOff, offset + Number(el.dataset.dir))); render(); }
-      else if (el === thisWeekBtn && data) { offset = 0; render(); arrows[1].focus(); }
+      if (el.classList.contains('gf-arrow') && data) { offset = Math.min(maxOff, Math.max(minOff, offset + Number(el.dataset.dir))); selKey = null; render(); }
+      else if (el === thisWeekBtn && data) { offset = 0; selKey = null; render(); arrows[1].focus(); }
+      else if (el.dataset.day && data) {
+        selKey = el.dataset.day; render();
+        var again = root.querySelector('.gf-wf__day[data-day="' + selKey + '"]');
+        if (again) again.focus();   // 다시 그려도 키보드 위치 유지
+      }
       else if (el.dataset.act === 'retry') load();
     }
     function onImgError(e) {
