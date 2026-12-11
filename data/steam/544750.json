@@ -1,0 +1,83 @@
+{
+ "id": "544750",
+ "name": "SOULCALIBUR VI",
+ "description": "\"최강의 검호들이 연주하는 빛과 어둠의 원점\" 소울 칼리버 시리즈 20주년 최신작이 등장! 무기 격투 액션 게임 최고봉의 미려한 그래픽으로 표현되는 새로운 검극을 체험하라!",
+ "descLang": "ko",
+ "genres": [
+  "액션"
+ ],
+ "developers": [
+  "BANDAI NAMCO Studios Inc.",
+  "Dimps Corporation"
+ ],
+ "publishers": [
+  "BANDAI NAMCO Entertainment"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_38779cc03d7e37c2082d1c0e630107cf2ba61332.600x338.jpg?t=1718967845",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_38779cc03d7e37c2082d1c0e630107cf2ba61332.1920x1080.jpg?t=1718967845"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_0a759f4027ad366646fac37399a04599e09c2040.600x338.jpg?t=1718967845",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_0a759f4027ad366646fac37399a04599e09c2040.1920x1080.jpg?t=1718967845"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_d836fa92be989a5793793455d3723d025f860ff1.600x338.jpg?t=1718967845",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_d836fa92be989a5793793455d3723d025f860ff1.1920x1080.jpg?t=1718967845"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_cbc118ee08695b438a37303fb0753df522687f6a.600x338.jpg?t=1718967845",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_cbc118ee08695b438a37303fb0753df522687f6a.1920x1080.jpg?t=1718967845"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_48d90ad60e5e2e46f8990896e622e40c1df1ad0d.600x338.jpg?t=1718967845",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_48d90ad60e5e2e46f8990896e622e40c1df1ad0d.1920x1080.jpg?t=1718967845"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_7beaa34d62c37585b90a58a62919428673efb7ef.600x338.jpg?t=1718967845",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_7beaa34d62c37585b90a58a62919428673efb7ef.1920x1080.jpg?t=1718967845"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_7afa4001cf72e793c38da6e3b5894d7e4169802a.600x338.jpg?t=1718967845",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_7afa4001cf72e793c38da6e3b5894d7e4169802a.1920x1080.jpg?t=1718967845"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_2d52a52a3b8707159d51674f2449c614b7a48dcf.600x338.jpg?t=1718967845",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/ss_2d52a52a3b8707159d51674f2449c614b7a48dcf.1920x1080.jpg?t=1718967845"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7, 8.1, 10 (64-bit)"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-4160 @ 3.60GHz or equivalent"
+  ],
+  [
+   "메모리",
+   "6 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 1050"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "20 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "DirectX compatible soundcard or onboard chipset"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-11T09:45:55.094Z"
+}

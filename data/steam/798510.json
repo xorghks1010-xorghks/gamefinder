@@ -1,0 +1,83 @@
+{
+ "id": "798510",
+ "name": "SUPER DRAGON BALL HEROES WORLD MISSION",
+ "description": "SUPER DRAGON BALL HEROES WORLD MISSION is a Tactical-Card game packed with exhilarating confrontation, deep card game strategy and a thrilling storyline taking place in the wide Dragon Ball Heroes universe!",
+ "descLang": "en",
+ "genres": [
+  "전략"
+ ],
+ "developers": [
+  "Dimps Corporation",
+  "SAFARI GAMES Co., Ltd."
+ ],
+ "publishers": [
+  "BANDAI NAMCO Entertainment"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798510/ss_55e9ad8302639bb9b3a71474956946bd02330857.600x338.jpg?t=1759364541",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798510/ss_55e9ad8302639bb9b3a71474956946bd02330857.1920x1080.jpg?t=1759364541"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798510/ss_7c3d55498fd7f8193252d7e7e4651a5f4a4e0526.600x338.jpg?t=1759364541",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798510/ss_7c3d55498fd7f8193252d7e7e4651a5f4a4e0526.1920x1080.jpg?t=1759364541"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798510/ss_ec11bc221f5a743ba1a64665b57728cab9f016e1.600x338.jpg?t=1759364541",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798510/ss_ec11bc221f5a743ba1a64665b57728cab9f016e1.1920x1080.jpg?t=1759364541"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798510/ss_e0f9a259c05d8d92dc1202fdd0137b19ac2b8c78.600x338.jpg?t=1759364541",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798510/ss_e0f9a259c05d8d92dc1202fdd0137b19ac2b8c78.1920x1080.jpg?t=1759364541"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798510/ss_38dfc5b165b2172dfbe34abffe187b40ed61d841.600x338.jpg?t=1759364541",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798510/ss_38dfc5b165b2172dfbe34abffe187b40ed61d841.1920x1080.jpg?t=1759364541"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798510/ss_6c01eb92bab3be11eeccb28b3416f69b72aade15.600x338.jpg?t=1759364541",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798510/ss_6c01eb92bab3be11eeccb28b3416f69b72aade15.1920x1080.jpg?t=1759364541"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798510/ss_7ed8e76d8edbaf617da6e69dc14429a37c0dc11a.600x338.jpg?t=1759364541",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/798510/ss_7ed8e76d8edbaf617da6e69dc14429a37c0dc11a.1920x1080.jpg?t=1759364541"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7 SP1, 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-4160 or AMD FX-4350"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "GeForce GTX 660 or Radeon HD 7850"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "네트워크",
+   "초고속 인터넷 연결"
+  ],
+  [
+   "저장 공간",
+   "4 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "DirectX compatible soundcard or onboard chipset"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-11T09:46:04.884Z"
+}

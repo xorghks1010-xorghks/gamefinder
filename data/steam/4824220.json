@@ -1,0 +1,84 @@
+{
+ "id": "4824220",
+ "name": "Meltdown Crew",
+ "description": "물리 기반의 혼돈이 가득한 온라인 협동 게임에서 친구들과 불안정한 원자로를 운영하세요. 고장 난 설비를 수리하고 방사선을 관리하며 정전을 버티고 모든 것이 엉망이 되기 전에 노심 용융을 막으세요.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "시뮬레이션",
+  "전략"
+ ],
+ "developers": [
+  "Meltdown Games"
+ ],
+ "publishers": [
+  "Duhndal"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/5c3b1d404e462d72eaefdec0318064e11cde47fa/ss_5c3b1d404e462d72eaefdec0318064e11cde47fa.600x338.jpg?t=1796918418",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/5c3b1d404e462d72eaefdec0318064e11cde47fa/ss_5c3b1d404e462d72eaefdec0318064e11cde47fa.1920x1080.jpg?t=1796918418"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/9afcec7ae332bd0745a94da4a0b21d754a951c88/ss_9afcec7ae332bd0745a94da4a0b21d754a951c88.600x338.jpg?t=1796918418",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/9afcec7ae332bd0745a94da4a0b21d754a951c88/ss_9afcec7ae332bd0745a94da4a0b21d754a951c88.1920x1080.jpg?t=1796918418"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/e1dc69ea58d5df9dc5754f058cacdcd5034610d3/ss_e1dc69ea58d5df9dc5754f058cacdcd5034610d3.600x338.jpg?t=1796918418",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/e1dc69ea58d5df9dc5754f058cacdcd5034610d3/ss_e1dc69ea58d5df9dc5754f058cacdcd5034610d3.1920x1080.jpg?t=1796918418"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/d8a2bc05c9a866584698dae021a0fe94bdf2bb93/ss_d8a2bc05c9a866584698dae021a0fe94bdf2bb93.600x338.jpg?t=1796918418",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/d8a2bc05c9a866584698dae021a0fe94bdf2bb93/ss_d8a2bc05c9a866584698dae021a0fe94bdf2bb93.1920x1080.jpg?t=1796918418"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/b01f5be72d976e6f2f5f7e1960e882a95bc03665/ss_b01f5be72d976e6f2f5f7e1960e882a95bc03665.600x338.jpg?t=1796918418",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/b01f5be72d976e6f2f5f7e1960e882a95bc03665/ss_b01f5be72d976e6f2f5f7e1960e882a95bc03665.1920x1080.jpg?t=1796918418"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/1ff1c2b4ede04d056fa30023347dd0fac88e1488/ss_1ff1c2b4ede04d056fa30023347dd0fac88e1488.600x338.jpg?t=1796918418",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/1ff1c2b4ede04d056fa30023347dd0fac88e1488/ss_1ff1c2b4ede04d056fa30023347dd0fac88e1488.1920x1080.jpg?t=1796918418"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/15c323d90bd6678d10296b192e76ce31bbae3cec/ss_15c323d90bd6678d10296b192e76ce31bbae3cec.600x338.jpg?t=1796918418",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/15c323d90bd6678d10296b192e76ce31bbae3cec/ss_15c323d90bd6678d10296b192e76ce31bbae3cec.1920x1080.jpg?t=1796918418"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/db9be293decbfefe23aea48f08bd34bc83cd0bf6/ss_db9be293decbfefe23aea48f08bd34bc83cd0bf6.600x338.jpg?t=1796918418",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/db9be293decbfefe23aea48f08bd34bc83cd0bf6/ss_db9be293decbfefe23aea48f08bd34bc83cd0bf6.1920x1080.jpg?t=1796918418"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 or 11"
+  ],
+  [
+   "프로세서",
+   "Intel® Core™ i5-4590"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 1050"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "1 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "예"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-11T09:45:33.621Z"
+}

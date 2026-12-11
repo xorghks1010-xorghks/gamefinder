@@ -1,0 +1,86 @@
+{
+ "id": "678950",
+ "name": "DRAGON BALL FighterZ",
+ "description": "드래곤볼 시리즈는 강력한 캐릭터들이 펼치는 끝없는 엄청난 전투 덕분에 지금까지 사랑받아 왔으며, 또한 유명합니다. 드래곤볼 파이터즈는 아크 시스템 웍스 사와 함께 애니메이션다운 뛰어난 그래픽을 매우 잘 살려, 배우기는 쉽지만 마스터하기는 어려운 격투 게임으로서 개발되었습니다.",
+ "descLang": "ko",
+ "genres": [
+  "액션"
+ ],
+ "developers": [
+  "Arc System Works"
+ ],
+ "publishers": [
+  "Bandai Namco Entertainment"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_3d48baf2e7aaf087afbab1c4268637df528eb2c8.600x338.jpg?t=1776898545",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_3d48baf2e7aaf087afbab1c4268637df528eb2c8.1920x1080.jpg?t=1776898545"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_1702e9bc7ba4ce2dce2555c8d63612aafb5c757a.600x338.jpg?t=1776898545",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_1702e9bc7ba4ce2dce2555c8d63612aafb5c757a.1920x1080.jpg?t=1776898545"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_3f18dbe6561ea68c5acb055e3eaa97f480022c24.600x338.jpg?t=1776898545",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_3f18dbe6561ea68c5acb055e3eaa97f480022c24.1920x1080.jpg?t=1776898545"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_bcced8fb8be5b0ba2ec2495ae73c6827ccd611e8.600x338.jpg?t=1776898545",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_bcced8fb8be5b0ba2ec2495ae73c6827ccd611e8.1920x1080.jpg?t=1776898545"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_23da24c6bfb4ef8af767aee077d0cc146892153a.600x338.jpg?t=1776898545",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_23da24c6bfb4ef8af767aee077d0cc146892153a.1920x1080.jpg?t=1776898545"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_239163189583f7f94812f8bef9298e1b2e668160.600x338.jpg?t=1776898545",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_239163189583f7f94812f8bef9298e1b2e668160.1920x1080.jpg?t=1776898545"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_ce878729bacf2a48a180d294ee17686633d7e017.600x338.jpg?t=1776898545",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_ce878729bacf2a48a180d294ee17686633d7e017.1920x1080.jpg?t=1776898545"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_8cc0dee7b6d6a4ece1f00a1a8fdedfc8d12a3cb6.600x338.jpg?t=1776898545",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678950/ss_8cc0dee7b6d6a4ece1f00a1a8fdedfc8d12a3cb6.1920x1080.jpg?t=1776898545"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7/8/10 (64-bit OS required)"
+  ],
+  [
+   "프로세서",
+   "AMD FX-4350, 4.2 GHz / Intel Core i5-3470, 3.20 GHz"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Radeon HD 6870, 1 GB / GeForce GTX 650 Ti, 1 GB"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "네트워크",
+   "초고속 인터넷 연결"
+  ],
+  [
+   "저장 공간",
+   "6 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "DirectX compatible soundcard or onboard chipset"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-11T09:46:01.598Z"
+}

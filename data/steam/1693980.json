@@ -1,0 +1,87 @@
+{
+ "id": "1693980",
+ "name": "Dead Space",
+ "description": "SF 서바이벌 호러 클래식 게임이 돌아옵니다! 완전히 재구성되어 원작 게임의 스릴 넘치는 세계관을 충실히 구현하는 동시에 개선된 그래픽, 오디오, 게임플레이로 더욱 몰입도 높은 경험을 제공합니다.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "어드벤처"
+ ],
+ "developers": [
+  "Motive"
+ ],
+ "publishers": [
+  "Electronic Arts"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_b4b02766216117747640523bb6e258d44053e355.600x338.jpg?t=1777396576",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_b4b02766216117747640523bb6e258d44053e355.1920x1080.jpg?t=1777396576"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_179cb4f80343d464ea2d7712b5982555271ad707.600x338.jpg?t=1777396576",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_179cb4f80343d464ea2d7712b5982555271ad707.1920x1080.jpg?t=1777396576"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_06f8cc8ad27e53078b09df03c5c3fb1c75459960.600x338.jpg?t=1777396576",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_06f8cc8ad27e53078b09df03c5c3fb1c75459960.1920x1080.jpg?t=1777396576"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_a7a0bceba764978d54ff0bb7ba0f0aa08487cd05.600x338.jpg?t=1777396576",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_a7a0bceba764978d54ff0bb7ba0f0aa08487cd05.1920x1080.jpg?t=1777396576"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_973768134ba80cf0d591a4f0a834b8ae10ddca93.600x338.jpg?t=1777396576",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_973768134ba80cf0d591a4f0a834b8ae10ddca93.1920x1080.jpg?t=1777396576"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_ac858a049e79f21d4578a24f345fbc3bc26b6669.600x338.jpg?t=1777396576",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_ac858a049e79f21d4578a24f345fbc3bc26b6669.1920x1080.jpg?t=1777396576"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_fb95fcf0b3f44661b938f75bc4de118e307cb7b3.600x338.jpg?t=1777396576",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_fb95fcf0b3f44661b938f75bc4de118e307cb7b3.1920x1080.jpg?t=1777396576"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_da53dddf36e4272641074f4eea62ad229c556f46.600x338.jpg?t=1777396576",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/ss_da53dddf36e4272641074f4eea62ad229c556f46.1920x1080.jpg?t=1777396576"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Window 10 64-bit +"
+  ],
+  [
+   "프로세서",
+   "Ryzen 5 2600x, Core i5 8600"
+  ],
+  [
+   "메모리",
+   "16 GB RAM"
+  ],
+  [
+   "그래픽",
+   "AMD RX 5700, GTX 1070"
+  ],
+  [
+   "DirectX",
+   "버전 12"
+  ],
+  [
+   "네트워크",
+   "초고속 인터넷 연결"
+  ],
+  [
+   "저장 공간",
+   "50 GB 사용 가능 공간"
+  ],
+  [
+   "추가 사항",
+   "50GB SATA SSD"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-11T09:45:50.187Z"
+}

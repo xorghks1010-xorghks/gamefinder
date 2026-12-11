@@ -1,0 +1,83 @@
+{
+ "id": "2971610",
+ "name": "HOLE",
+ "description": "Casual & Hard FPS. Be careful with jam.",
+ "descLang": "en",
+ "genres": [
+  "액션",
+  "인디"
+ ],
+ "developers": [
+  "NEGAFISH"
+ ],
+ "publishers": [
+  "NEGAFISH"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_ab4f1080b62b739c7ae89f1a3cd71ea532d12618.600x338.jpg?t=1744965442",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_ab4f1080b62b739c7ae89f1a3cd71ea532d12618.1920x1080.jpg?t=1744965442"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_7b532be0ea24b3be82c8bc8513d8f0fc54a5a412.600x338.jpg?t=1744965442",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_7b532be0ea24b3be82c8bc8513d8f0fc54a5a412.1920x1080.jpg?t=1744965442"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_f394580ccdc88c17d53ad6177844031e761e8cb1.600x338.jpg?t=1744965442",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_f394580ccdc88c17d53ad6177844031e761e8cb1.1920x1080.jpg?t=1744965442"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_8b1f19a9621c154032b5f1f57cb86367fad68a97.600x338.jpg?t=1744965442",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_8b1f19a9621c154032b5f1f57cb86367fad68a97.1920x1080.jpg?t=1744965442"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_c37d5ccb860573d4c1da0cd9d06613f1f7a2856c.600x338.jpg?t=1744965442",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_c37d5ccb860573d4c1da0cd9d06613f1f7a2856c.1920x1080.jpg?t=1744965442"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_64480e5a94bb91d501fffb1537080c84fc599d8e.600x338.jpg?t=1744965442",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_64480e5a94bb91d501fffb1537080c84fc599d8e.1920x1080.jpg?t=1744965442"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_71592ea47682b0e85c4b1cfa0641fdfb398e8053.600x338.jpg?t=1744965442",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_71592ea47682b0e85c4b1cfa0641fdfb398e8053.1920x1080.jpg?t=1744965442"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_a02d89a4b2f2893be19195c634f6d3b1b32faa74.600x338.jpg?t=1744965442",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2971610/ss_a02d89a4b2f2893be19195c634f6d3b1b32faa74.1920x1080.jpg?t=1744965442"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows10"
+  ],
+  [
+   "프로세서",
+   "Intel® Core ™ i7-10750H 2.60GHz-5.00GHz"
+  ],
+  [
+   "메모리",
+   "16 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA® GeForce® GTX 1660 Ti with Max-Q design"
+  ],
+  [
+   "DirectX",
+   "버전 12"
+  ],
+  [
+   "저장 공간",
+   "2 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "Windows Compatible Audio Device"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-11T09:45:30.163Z"
+}

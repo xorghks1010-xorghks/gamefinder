@@ -1,0 +1,82 @@
+{
+ "id": "244160",
+ "name": "Homeworld Remastered Collection",
+ "description": "Experience the epic space strategy games that redefined the RTS genre. Control your fleet and build an armada across more than 30 single-player missions. Choose unit types, fleet formations and flight tactics for each strategic situation.",
+ "descLang": "en",
+ "genres": [
+  "시뮬레이션",
+  "전략"
+ ],
+ "developers": [
+  "Gearbox Software",
+  "Aspyr (Mac)"
+ ],
+ "publishers": [
+  "Gearbox Publishing",
+  "Aspyr (Mac)",
+  "2K"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_2d5780ac7d52fa62cd1f7dbbaf54062e39205072.600x338.jpg?t=1781819205",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_2d5780ac7d52fa62cd1f7dbbaf54062e39205072.1920x1080.jpg?t=1781819205"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_30fd7cd949e975074d75496ee45c3694e58568d8.600x338.jpg?t=1781819205",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_30fd7cd949e975074d75496ee45c3694e58568d8.1920x1080.jpg?t=1781819205"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_00c4865153238dfa69fa88e135d23577e152bc79.600x338.jpg?t=1781819205",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_00c4865153238dfa69fa88e135d23577e152bc79.1920x1080.jpg?t=1781819205"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_ea9b77342982d63fddc53de39b7ec904c09dc1b8.600x338.jpg?t=1781819205",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_ea9b77342982d63fddc53de39b7ec904c09dc1b8.1920x1080.jpg?t=1781819205"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_3565a97ff6f8aaa6d79e3096247365a2c0bfd87e.600x338.jpg?t=1781819205",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_3565a97ff6f8aaa6d79e3096247365a2c0bfd87e.1920x1080.jpg?t=1781819205"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_7fe0826d4834adb0b86a4abec1ac0172a507c283.600x338.jpg?t=1781819205",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_7fe0826d4834adb0b86a4abec1ac0172a507c283.1920x1080.jpg?t=1781819205"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_680418354fc588753b0a6602ee06d23975443e4d.600x338.jpg?t=1781819205",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_680418354fc588753b0a6602ee06d23975443e4d.1920x1080.jpg?t=1781819205"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_f6f30b33726e479b1da637e25540c27ab4f6d694.600x338.jpg?t=1781819205",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/ss_f6f30b33726e479b1da637e25540c27ab4f6d694.1920x1080.jpg?t=1781819205"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows Vista"
+  ],
+  [
+   "프로세서",
+   "2.2GHz Dual Core Processor"
+  ],
+  [
+   "메모리",
+   "1 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce 8800 GTS (512MB) / ATI Radeon HD4800 (512MB)"
+  ],
+  [
+   "저장 공간",
+   "20 GB 사용 가능 공간"
+  ],
+  [
+   "추가 사항",
+   "* Game engine uses OpenGL3.3 It is important that you get the latest drivers for your video card to ensure compatibility with this product."
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-11T09:45:53.451Z"
+}

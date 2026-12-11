@@ -1,0 +1,67 @@
+{
+ "id": "2751000",
+ "name": "페르시아의 왕자: 잃어버린 왕관",
+ "description": "시공간을 원하는 대로 바꿀 수 있는 페르시아 신화를 배경으로 한 액션 어드벤처 플랫포머 게임 속에서 스타일리시하고 스릴 넘치는 모험을 즐겨 보세요. 칼싸움의 대가인 사르곤을 전설적인 존재로 만들어 낼 수 있는 건 여러분밖에 없습니다! 묘기와도 같은 전투 기술을 숙달하고 새로운 시간의 힘뿐만 아니라, 특별한 능력을 손에 넣어 보세요.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "어드벤처"
+ ],
+ "developers": [
+  "Ubisoft Montpellier"
+ ],
+ "publishers": [
+  "Ubisoft"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/ss_33461dd5d03ff17cb6f697cd0e5581179d2a79bb.600x338.jpg?t=1777993930",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/ss_33461dd5d03ff17cb6f697cd0e5581179d2a79bb.1920x1080.jpg?t=1777993930"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/ss_501d258f3625fe03cb9bca175d5c98082470f742.600x338.jpg?t=1777993930",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/ss_501d258f3625fe03cb9bca175d5c98082470f742.1920x1080.jpg?t=1777993930"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/ss_11ba725868d030749cfea0aef6a832bcdc86808d.600x338.jpg?t=1777993930",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/ss_11ba725868d030749cfea0aef6a832bcdc86808d.1920x1080.jpg?t=1777993930"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/ss_29386f461b838966bd9233339f58ceba75eff803.600x338.jpg?t=1777993930",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/ss_29386f461b838966bd9233339f58ceba75eff803.1920x1080.jpg?t=1777993930"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/ss_c134fcbaf1b6f49a27b3e571b58ba1826fa57f37.600x338.jpg?t=1777993930",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2751000/ss_c134fcbaf1b6f49a27b3e571b58ba1826fa57f37.1920x1080.jpg?t=1777993930"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 (64 bit only)"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5-4460 3.4 GHz, AMD Ryzen3 1200 3.1 GHz"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 950 (2GB VRAM) or AMD Radeon RX 5500 XT (4GB VRAM)"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "30 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-11T09:46:03.238Z"
+}

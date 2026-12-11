@@ -1,0 +1,71 @@
+{
+ "id": "5080430",
+ "name": "TV Station Tycoon",
+ "description": "Build and manage your own TV station. License shows, create schedules, attract viewers, sell advertising, grow your audience, and compete for the top spot in the ratings in this broadcasting management tycoon.",
+ "descLang": "en",
+ "genres": [
+  "시뮬레이션",
+  "전략"
+ ],
+ "developers": [
+  "Tycoon Managers"
+ ],
+ "publishers": [
+  "Tycoon Managers"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/acbfcd254054feda0ad0ee8e84f76c6e7c1a6ada/ss_acbfcd254054feda0ad0ee8e84f76c6e7c1a6ada.600x338.jpg?t=1796928701",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/acbfcd254054feda0ad0ee8e84f76c6e7c1a6ada/ss_acbfcd254054feda0ad0ee8e84f76c6e7c1a6ada.1920x1080.jpg?t=1796928701"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/0e32aa8ca795a6962495dc7f3783dbf58e4f6155/ss_0e32aa8ca795a6962495dc7f3783dbf58e4f6155.600x338.jpg?t=1796928701",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/0e32aa8ca795a6962495dc7f3783dbf58e4f6155/ss_0e32aa8ca795a6962495dc7f3783dbf58e4f6155.1920x1080.jpg?t=1796928701"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/d96cbb47f912b57ddf99ba3d43ea8a942b70bed9/ss_d96cbb47f912b57ddf99ba3d43ea8a942b70bed9.600x338.jpg?t=1796928701",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/d96cbb47f912b57ddf99ba3d43ea8a942b70bed9/ss_d96cbb47f912b57ddf99ba3d43ea8a942b70bed9.1920x1080.jpg?t=1796928701"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/9e8f58cbf0d346e557b8b40c6ef0b73644b1b996/ss_9e8f58cbf0d346e557b8b40c6ef0b73644b1b996.600x338.jpg?t=1796928701",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/9e8f58cbf0d346e557b8b40c6ef0b73644b1b996/ss_9e8f58cbf0d346e557b8b40c6ef0b73644b1b996.1920x1080.jpg?t=1796928701"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/ed6085355c1b957b191fcb2a7833c7f8185448bc/ss_ed6085355c1b957b191fcb2a7833c7f8185448bc.600x338.jpg?t=1796928701",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/ed6085355c1b957b191fcb2a7833c7f8185448bc/ss_ed6085355c1b957b191fcb2a7833c7f8185448bc.1920x1080.jpg?t=1796928701"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/2abbef66abbfdd277d5035a70a37ce37a6814727/ss_2abbef66abbfdd277d5035a70a37ce37a6814727.600x338.jpg?t=1796928701",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/2abbef66abbfdd277d5035a70a37ce37a6814727/ss_2abbef66abbfdd277d5035a70a37ce37a6814727.1920x1080.jpg?t=1796928701"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/0f18f1f809d6711237f7047590dfbde917cb2fc7/ss_0f18f1f809d6711237f7047590dfbde917cb2fc7.600x338.jpg?t=1796928701",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5080430/0f18f1f809d6711237f7047590dfbde917cb2fc7/ss_0f18f1f809d6711237f7047590dfbde917cb2fc7.1920x1080.jpg?t=1796928701"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit (or macOS 10.15+ / Ubuntu 18.04+)"
+  ],
+  [
+   "프로세서",
+   "Dual-core 2.0 GHz"
+  ],
+  [
+   "메모리",
+   "1 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent)"
+  ],
+  [
+   "저장 공간",
+   "500 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-11T09:45:36.908Z"
+}

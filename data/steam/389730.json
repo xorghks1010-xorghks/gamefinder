@@ -1,0 +1,87 @@
+{
+ "id": "389730",
+ "name": "TEKKEN 7",
+ "description": "미시마 일가의 길고 긴 전설적인 싸움에 끝을 맺는다! Unreal Engine 4로 개발되어, 유명 격투 게임 철권이 더욱 충실한 스토리와 영화같은 연출, 그리고 긴장감 넘치는 배틀로 친구나 다른 게이머들과 즐길 수 있는 게임으로 돌아옵니다.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "스포츠"
+ ],
+ "developers": [
+  "BANDAI NAMCO Studios Inc."
+ ],
+ "publishers": [
+  "BANDAI NAMCO Entertainment"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_d92a558644ad60ae5814fc4d2bbaebc5abf62fa3.600x338.jpg?t=1765812753",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_d92a558644ad60ae5814fc4d2bbaebc5abf62fa3.1920x1080.jpg?t=1765812753"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_40faa5ba39563cb899f1ab2ddd2afbf8b451d52f.600x338.jpg?t=1765812753",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_40faa5ba39563cb899f1ab2ddd2afbf8b451d52f.1920x1080.jpg?t=1765812753"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_ed3246605518907954918eb06e90705249be77d6.600x338.jpg?t=1765812753",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_ed3246605518907954918eb06e90705249be77d6.1920x1080.jpg?t=1765812753"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_4274653781c2c618f7749cdb569e2b9274fceba9.600x338.jpg?t=1765812753",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_4274653781c2c618f7749cdb569e2b9274fceba9.1920x1080.jpg?t=1765812753"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_744702d2289cc49bebb1b2fba7dd758b5534e1c5.600x338.jpg?t=1765812753",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_744702d2289cc49bebb1b2fba7dd758b5534e1c5.1920x1080.jpg?t=1765812753"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_e4266a29ed7485522c85ff61b454f3765151a0db.600x338.jpg?t=1765812753",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_e4266a29ed7485522c85ff61b454f3765151a0db.1920x1080.jpg?t=1765812753"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_8f6d9f87f50513ed756004cfa5b2b54cdeb1df18.600x338.jpg?t=1765812753",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_8f6d9f87f50513ed756004cfa5b2b54cdeb1df18.1920x1080.jpg?t=1765812753"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_c7a9506d38bf22e205217cede4da7a909de2d493.600x338.jpg?t=1765812753",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/389730/ss_c7a9506d38bf22e205217cede4da7a909de2d493.1920x1080.jpg?t=1765812753"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7/8/10 (64-bit OS required)"
+  ],
+  [
+   "프로세서",
+   "Intel Core i3-4160 @ 3.60GHz or equivalent"
+  ],
+  [
+   "메모리",
+   "6 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 660 2GB, GTX 750Ti 2GB, or equivalent"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "네트워크",
+   "초고속 인터넷 연결"
+  ],
+  [
+   "저장 공간",
+   "60 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "DirectX compatible soundcard or onboard chipset"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-11T09:45:59.976Z"
+}
