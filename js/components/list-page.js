@@ -13,6 +13,8 @@
  *        //   multi: true 면 여러 개 선택(같은 그룹 안은 OR) → 값은 id 배열, 주소엔 param=a,b. title 이 있으면 그룹 앞에 보이는 이름을 붙임
  *        //   showIf: { param, value } — 다른 그룹이 그 값일 때만 이 그룹을 보여줌(안 보일 때는 값이 기본값으로 돌아감). 예: 인기 순위의 PS5 지역 선택
  *   chips: {...}                                        // groups 에 그룹 하나만 쓸 때의 줄임 표기 (단일 선택)
+ *   filterStyle: 'dropdown'                             // 선택 사항(61차, 게임 찾기): 그룹마다 '장르 ▾' 버튼 한 줄 + 누르면 칩 목록이 펼쳐짐,
+ *        //   고른 조건은 아래에 'RPG ×' 태그로 표시. 없으면(기본) 예전처럼 그룹마다 칩을 모두 펼쳐 보여줌 — 되돌리려면 설정에서 이 줄만 지우면 됨
  *   sort:  { label, param, def, options: [{id,label}] },   // 선택 사항: 정렬 select
  *   query: { param, label, placeholder, prompt, required, max },   // 선택 사항: 검색어(주소 쿼리 param). required 면 비었을 때 prompt 안내만 보여줌
  *   unsupported(params) → 안내 문구 | '',                // 선택 사항: 주소에 이 페이지가 못 다루는 필터(예: 콘솔 플랫폼)가 있으면 목록 대신 이유를 보여줌
@@ -56,6 +58,8 @@
     var asOf = '';               // 데이터 기준일 (load 결과에 asOf 가 있으면 개수 옆에 표시)
     var total = null;            // 조건에 맞는 전체 개수 (load 결과에 total 이 있을 때)
     var sortId = 'gf-' + cfg.route + '-sort';
+    var DD = cfg.filterStyle === 'dropdown' && groups.length > 0;
+    var openDd = null;           // 지금 펼쳐진 드롭다운(.gf-dd) — 한 번에 하나만
 
     function firstCursor() { return cfg.firstCursor !== undefined ? cfg.firstCursor : 0; }
     function defOf(c) { return c.multi ? [] : c.def; }
@@ -98,13 +102,27 @@
 
     // ---------- 뼈대 ----------
     var tools = '';
-    groups.forEach(function (g) {
+    function chipHtml(g, o) {
+      return '<button type="button" class="gf-chip" data-param="' + esc(g.param) + '" data-value="' + esc(o.id) + '" aria-pressed="false">' + esc(o.label) + '</button>';
+    }
+    if (DD) groups.forEach(function (g) {   // 드롭다운: 버튼 + 펼침 목록(안의 칩은 기존 칩과 같은 동작)
+      var pid = 'gf-' + cfg.route + '-dd-' + g.param;
+      tools += '<div class="gf-dd" data-param="' + esc(g.param) + '">' +
+        '<button type="button" class="gf-dd__btn" aria-expanded="false" aria-controls="' + pid + '">' +
+          '<span class="gf-dd__label">' + esc(g.title || g.label) + '</span><span class="gf-dd__n" hidden></span>' +
+          '<svg class="gf-dd__caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+        '</button>' +
+        '<div class="gf-dd__panel" id="' + pid + '" hidden>' +
+          '<div class="gf-dd__head"><p class="gf-dd__title">' + esc(g.label) + '</p><button type="button" class="gf-dd__done">완료</button></div>' +
+          '<div class="gf-chips" role="group" aria-label="' + esc(g.label) + '">' + g.options.map(function (o) { return chipHtml(g, o); }).join('') + '</div>' +
+        '</div>' +
+      '</div>';
+    });
+    else groups.forEach(function (g) {
       tools += '<div class="gf-toolgroup" data-param="' + esc(g.param) + '">' +
         (g.title ? '<span class="gf-toolgroup__title">' + esc(g.title) + '</span>' : '') +
         '<div class="gf-chips" role="group" aria-label="' + esc(g.label) + '">' +
-          g.options.map(function (o) {
-            return '<button type="button" class="gf-chip" data-param="' + esc(g.param) + '" data-value="' + esc(o.id) + '" aria-pressed="false">' + esc(o.label) + '</button>';
-          }).join('') +
+          g.options.map(function (o) { return chipHtml(g, o); }).join('') +
         '</div></div>';
     });
     if (cfg.sort) {
@@ -128,7 +146,8 @@
         '<h1 class="gf-section__title gf-page__title" tabindex="-1">' + esc(cfg.title) + '</h1>' +
         '<p class="gf-section__desc">' + esc(cfg.description) + '</p>' +
         searchForm +
-        (tools ? '<div class="gf-page__tools' + (groups.length > 1 ? ' is-stacked' : '') + '">' + tools + '</div>' : '') +
+        (tools ? '<div class="gf-page__tools' + (DD ? ' gf-page__tools--dd' : groups.length > 1 ? ' is-stacked' : '') + '">' + tools + '</div>' : '') +
+        (DD ? '<div class="gf-dd-picked" hidden></div><div class="gf-dd-backdrop" hidden></div>' : '') +
       '</div></div>' +
       '<div class="container gf-page__body">' +
         '<p class="gf-page__count" role="status"></p>' +
@@ -141,7 +160,9 @@
     var titleEl = root.querySelector('.gf-page__title');
     var descEl = root.querySelector('.gf-section__desc');
     var noteEl = root.querySelector('.gf-section__note');
-    var groupEls = root.querySelectorAll('.gf-toolgroup');
+    var groupEls = root.querySelectorAll('.gf-toolgroup, .gf-dd');
+    var pickedEl = root.querySelector('.gf-dd-picked');
+    var backdropEl = root.querySelector('.gf-dd-backdrop');
     var formEl = root.querySelector('.gf-page__search');
     var inputEl = formEl && formEl.querySelector('input');
     var chipEls = root.querySelectorAll('.gf-chip');
@@ -168,6 +189,46 @@
         var g = groups.filter(function (x) { return x.param === el.dataset.param; })[0];
         el.hidden = !!(g && g.showIf && filters[g.showIf.param] !== g.showIf.value);
       });
+      if (DD) syncDropdowns();
+    }
+
+    // ---------- 드롭다운 (filterStyle: 'dropdown') ----------
+    function pickedOf(g) {   // 기본값이 아닌 선택들 [{id,label}]
+      var v = filters[g.param];
+      if (sameValue(v, defOf(g))) return [];
+      return g.options.filter(function (o) { return Array.isArray(v) ? v.indexOf(o.id) !== -1 : v === o.id; });
+    }
+    function syncDropdowns() {
+      var tags = '';
+      groups.forEach(function (g) {
+        var dd = root.querySelector('.gf-dd[data-param="' + g.param + '"]');
+        var picked = pickedOf(g), n = dd.querySelector('.gf-dd__n');
+        n.hidden = !picked.length;
+        n.textContent = picked.length;
+        dd.querySelector('.gf-dd__btn').classList.toggle('is-active', picked.length > 0);
+        dd.querySelector('.gf-dd__btn').setAttribute('aria-label', (g.title || g.label) + (picked.length ? ', ' + picked.length + '개 선택됨' : ''));
+        picked.forEach(function (o) {
+          tags += '<button type="button" class="gf-dd-tag" data-param="' + esc(g.param) + '" data-value="' + esc(o.id) + '" aria-label="' + esc((g.title || '') + ' ' + o.label) + ' 조건 빼기">' +
+            esc(o.label) + '<span aria-hidden="true">×</span></button>';
+        });
+      });
+      pickedEl.innerHTML = tags ? tags + '<button type="button" class="gf-dd-clear">조건 모두 지우기</button>' : '';
+      pickedEl.hidden = !tags;
+    }
+    function setOpen(dd, open, focusBtn) {
+      if (!dd) return;
+      dd.classList.toggle('is-open', open);
+      dd.querySelector('.gf-dd__btn').setAttribute('aria-expanded', String(open));
+      dd.querySelector('.gf-dd__panel').hidden = !open;
+      if (open) openDd = dd; else if (openDd === dd) openDd = null;
+      backdropEl.hidden = !openDd;
+      if (!open && focusBtn) dd.querySelector('.gf-dd__btn').focus();
+    }
+    function onDocClick(e) {   // 바깥을 누르면 닫음
+      if (openDd && !openDd.contains(e.target)) setOpen(openDd, false);
+    }
+    function onKey(e) {
+      if (e.key === 'Escape' && openDd) { setOpen(openDd, false, true); }
     }
 
     function setCount(text) { countEl.textContent = text; }
@@ -322,6 +383,25 @@
     }
 
     function onClick(e) {
+      if (DD) {
+        var btn = e.target.closest('.gf-dd__btn');
+        if (btn) { var dd = btn.parentNode, willOpen = !dd.classList.contains('is-open'); if (openDd && openDd !== dd) setOpen(openDd, false); setOpen(dd, willOpen); return; }
+        if (e.target.closest('.gf-dd__done')) { setOpen(openDd, false, true); return; }
+        var tag = e.target.closest('.gf-dd-tag');
+        if (tag) {   // 태그 × : 그 조건만 뺌(단일 선택 그룹은 기본값으로)
+          var g = groups.filter(function (x) { return x.param === tag.dataset.param; })[0];
+          root.querySelector('.gf-dd[data-param="' + g.param + '"] .gf-dd__btn').focus();   // 태그가 사라져도 키보드 위치 유지
+          go(withChange(g.param, g.multi ? filters[g.param].filter(function (v) { return v !== tag.dataset.value; }) : g.def));
+          return;
+        }
+        if (e.target.closest('.gf-dd-clear')) {   // 칩 조건만 지움(검색어·정렬은 유지)
+          var next = {}; for (var k in filters) next[k] = filters[k];
+          groups.forEach(function (x) { next[x.param] = defOf(x); });
+          root.querySelector('.gf-dd__btn').focus();
+          go(normalize(next));
+          return;
+        }
+      }
       var chip = e.target.closest('.gf-chip');
       if (chip) { onChip(chip); return; }
       if (e.target.closest('.gf-more')) { loadMore(); return; }
@@ -336,6 +416,7 @@
     }
 
     root.addEventListener('click', onClick);
+    if (DD) { document.addEventListener('click', onDocClick); document.addEventListener('keydown', onKey); }
     if (sortEl) sortEl.addEventListener('change', onSortChange);
     if (formEl) formEl.addEventListener('submit', onSearchSubmit);
 
@@ -351,10 +432,11 @@
         if (changed) loadFirst();   // 같은 조건으로 돌아오면(상세 → 뒤로가기) 불러온 목록을 그대로 둠
         if (opts && opts.focus) titleEl.focus({ preventScroll: true });
       },
-      hide: function () { document.title = BASE_TITLE; },
+      hide: function () { document.title = BASE_TITLE; if (openDd) setOpen(openDd, false); },
       destroy: function () {
         seq++;
         root.removeEventListener('click', onClick);
+        if (DD) { document.removeEventListener('click', onDocClick); document.removeEventListener('keydown', onKey); }
         if (sortEl) sortEl.removeEventListener('change', onSortChange);
         if (formEl) formEl.removeEventListener('submit', onSearchSubmit);
         unbindImages();

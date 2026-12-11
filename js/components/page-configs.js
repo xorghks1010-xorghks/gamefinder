@@ -43,6 +43,7 @@
       noun: '게임',
       loadingText: '게임을 찾는 중…',
       query: { param: 'q', label: '게임명으로 좁히기', placeholder: '게임명·분류로 좁히기 (한글·영어)', max: 100 },
+      filterStyle: 'dropdown',   // 61차: 그룹별 드롭다운 한 줄 + 고른 조건 태그. 이 줄을 지우면 예전(칩 전부 펼침)으로 돌아감
       groups: [
         { label: '플랫폼 선택 (여러 개 선택 가능)', title: '플랫폼', param: 'platform', multi: true, options: [
           { id: 'pc', label: 'PC' }, { id: 'ps5', label: 'PS5' }, { id: 'xbox', label: 'Xbox Series X|S' }, { id: 'switch2', label: 'Switch / Switch 2' }
