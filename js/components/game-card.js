@@ -226,8 +226,8 @@
         (d.discountRate > 0 ? '<span class="gf-card__pricebox-sub"><s class="gf-card__price-old">' + GF.utils.formatPrice(d.regularPrice, d.currency) + '</s>' +
           '<span class="gf-card__off-badge" aria-label="' + d.discountRate + '퍼센트 할인">-' + d.discountRate + '%</span></span>' : '') + '</div>';
     } else if (g.free || g.metacritic) {
-      // 가격이 없는 카탈로그 게임: '무료' 표시와 Metacritic 점수
-      right = '<div class="gf-card__pricebox">' + (g.free ? '<span class="gf-card__free">무료</span>' : '') +
+      // 가격이 없는 카탈로그 게임: 'FREE' 표시(화면낭독기는 '무료')와 Metacritic 점수
+      right = '<div class="gf-card__pricebox">' + (g.free ? '<span class="gf-card__free"><span aria-hidden="true">FREE</span><span class="sr-only">무료</span></span>' : '') +
         (g.metacritic ? '<span class="gf-card__off-badge gf-card__mc"><span class="sr-only">Metacritic </span>' + g.metacritic + '</span>' : '') + '</div>';
     }
     return (
