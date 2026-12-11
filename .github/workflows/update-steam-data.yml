@@ -25,11 +25,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120      # 어딘가에서 응답이 멈춰도 최대 2시간 뒤 종료 (기본값은 360분)
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 24
 
       # 일요일(UTC)이거나 직접 실행했을 때만 무거운 단계(카탈로그·태그·이미지)를 돌림
       - name: 오늘 무거운 갱신을 할지 정하기
