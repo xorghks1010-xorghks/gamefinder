@@ -25,6 +25,9 @@
   function ymd(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
   function addDays(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
   function weekStart(d) { return addDays(d, -d.getDay()); }   // 일요일 시작
+  // 빈칸: 작은 카드와 같은 뼈대(썸네일·이름·설명 줄)라 높이가 같음, 썸네일 자리만 점선으로 보임
+  var EMPTY_SLOT = '<li class="is-empty" aria-hidden="true"><span class="gf-wf__other"><span class="gf-week__thumb"></span>' +
+    '<span class="gf-week__name">&nbsp;</span><span class="gf-week__meta">&nbsp;</span></span></li>';
   function short(d) { return (d.getMonth() + 1) + '월 ' + d.getDate() + '일'; }
   function loadFavs() {
     try { var a = JSON.parse(localStorage.getItem(FAV_KEY) || '[]'); return Array.isArray(a) ? a.map(String) : []; } catch (e) { return []; }
@@ -108,7 +111,10 @@
     function srFav(fav) { return fav ? '<span class="sr-only"> (관심 게임)</span>' : ''; }
 
     function spotHtml(key, favs) {
-      if (!key) return '<div class="gf-wf__empty"><p>이 주에는 출시 일정이 없어요.</p></div>';
+      // 크기 고정(60차 후속 2): 어떤 날을 골라도 같은 뼈대(제목 줄 + 큰 카드 + 작은 칸 3개)라서 높이가 변하지 않음
+      if (!key) return '<p class="gf-wf__spothead"><span class="gf-wf__count">이 주에는 출시 일정이 없어요.</span></p>' +
+        '<div class="gf-wf__hero is-empty" aria-hidden="true"><span class="gf-wf__heroimg"></span><span class="gf-wf__herobody"><span class="gf-wf__heroname">&nbsp;</span><span class="gf-wf__herometa">&nbsp;</span></span></div>' +
+        '<ul class="gf-wf__others" aria-hidden="true">' + EMPTY_SLOT + EMPTY_SLOT + EMPTY_SLOT + '</ul>';
       var list = byDay[key] || [], L = dateLabel(key), today = ymd(new Date());
       var top = list[0], u = svc.imageUrls(top.id), fav = favs.indexOf(top.id) !== -1;
       var rest = list.slice(1, 4), extra = list.length - 4;
@@ -124,14 +130,14 @@
             '<span class="gf-wf__herometa">' + (top.r ? '' : '<span class="gf-cal__soon">출시 예정</span>') + esc(top.k.slice(0, 3).join(' · ')) + '</span>' +
           '</span>' +
         '</a>' +
-        (rest.length ? '<ul class="gf-wf__others">' + rest.map(function (x) {
+        '<ul class="gf-wf__others">' + rest.map(function (x) {
           var v = svc.imageUrls(x.id), f = favs.indexOf(x.id) !== -1;
           return '<li><a class="gf-wf__other' + (f ? ' is-fav' : '') + '" href="' + esc(GF.routes.gameHref(x.id)) + '">' +
             '<span class="gf-week__thumb"><img src="' + esc(v.thumb || v.header) + '" data-fallback="' + esc(v.header) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">' + favMark(f) + '</span>' +
             '<span class="gf-week__name">' + esc(x.n) + srFav(f) + '</span>' +
             '<span class="gf-week__meta">' + (x.r ? '' : '<span class="gf-cal__soon">출시 예정</span>') + esc(x.k.slice(0, 2).join(' · ')) + '</span>' +
           '</a></li>';
-        }).join('') + '</ul>' : '');
+        }).join('') + new Array(4 - rest.length).join(EMPTY_SLOT) + '</ul>';   // 게임이 3개보다 적으면 빈칸으로 자리 유지
     }
 
     function renderFocus(start, end) {

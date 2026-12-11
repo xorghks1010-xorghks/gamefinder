@@ -212,11 +212,12 @@
 /* 좌우 정렬(60차 후속): 두 열 모두 같은 높이의 제목 줄(36px + 14px) → 큰 카드와 날짜 목록의 시작선이 같음,
    오른쪽 7줄은 왼쪽 높이에 맞춰 똑같이 늘어남 → 끝선이 같음 */
 .gf-wf__side { display: flex; flex-direction: column; min-width: 0; }
+.gf-wf__spot { min-width: 0; }
 .gf-wf__sidehead { display: flex; align-items: center; min-height: 36px; margin: 0 0 14px; color: var(--on-dark-muted); font-size: 14px; font-weight: 700; }
 
-.gf-wf__spothead { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; min-height: 36px; margin: 0 0 14px; color: #fff; }
+.gf-wf__spothead { display: flex; flex-wrap: nowrap; align-items: center; gap: 10px; height: 36px; white-space: nowrap; margin: 0 0 14px; color: #fff; }
 .gf-wf__spotdate { font-size: 20px; font-weight: 800; }
-.gf-wf__count { color: var(--on-dark-muted); font-size: 14px; }
+.gf-wf__count { min-width: 0; overflow: hidden; color: var(--on-dark-muted); font-size: 14px; text-overflow: ellipsis; }
 
 .gf-wf__hero {
   display: block; overflow: hidden; border: 1px solid var(--line-dark); border-radius: 16px;
@@ -227,12 +228,14 @@
 .gf-wf__hero:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 .gf-wf__hero.is-fav { border-color: rgba(255, 176, 32, 0.6); }
 .gf-wf__heroimg { position: relative; display: block; aspect-ratio: 460 / 215; overflow: hidden; background: var(--navy); }
-.gf-wf__heroimg img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform var(--t-slow, .5s) var(--ease); }
+.gf-wf__heroimg img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; transition: transform var(--t-slow, .5s) var(--ease); }
 .gf-wf__hero:hover .gf-wf__heroimg img { transform: scale(1.03); }
 .gf-wf__herobody { display: block; padding: 16px 20px 18px; }
-.gf-wf__heroname { display: block; overflow: hidden; font-size: clamp(19px, 2vw, 24px); font-weight: 800; line-height: 1.3; white-space: nowrap; text-overflow: ellipsis; }
+.gf-wf__heroname { display: block; height: 32px; overflow: hidden; font-size: clamp(19px, 2vw, 24px); font-weight: 800; line-height: 32px; white-space: nowrap; text-overflow: ellipsis; }
 .gf-wf__hero:hover .gf-wf__heroname { color: var(--blue-soft); }
-.gf-wf__herometa { display: block; margin-top: 6px; color: var(--on-dark-muted); font-size: 14px; }
+.gf-wf__herometa { display: block; height: 22px; margin-top: 6px; overflow: hidden; color: var(--on-dark-muted); font-size: 14px; line-height: 22px; white-space: nowrap; text-overflow: ellipsis; }
+.gf-wf__hero.is-empty { border-style: dashed; background: transparent; }
+.gf-wf__hero.is-empty .gf-wf__heroimg { background: rgba(255, 255, 255, 0.03); }
 .gf-wf__herometa .gf-cal__soon { margin-right: 6px; }
 
 .gf-wf__others { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 18px 0 0; padding: 0; list-style: none; }
@@ -241,9 +244,16 @@
 .gf-wf__other:hover img { transform: scale(1.05); }
 .gf-wf__other:hover .gf-week__name { color: var(--blue-soft); }
 .gf-wf__other.is-fav .gf-week__thumb { box-shadow: 0 0 0 2px var(--sale); }
+/* 이미지 원본 크기가 칸 높이를 밀어내지 않게(크기 고정) */
+.gf-wf__other .gf-week__thumb img, .gf-wf__daythumb img { position: absolute; inset: 0; }
+.gf-wf__daythumb { position: relative; }
+.gf-wf__other .gf-week__name { height: 19px; line-height: 19px; }
+.gf-wf__other .gf-week__meta { height: 22px; line-height: 22px; }   /* '출시 예정' 배지가 있어도 줄 높이 같게 */
+/* 같은 날 게임이 3개보다 적을 때: 같은 뼈대의 빈칸으로 자리 유지(썸네일 자리만 점선) */
+.gf-wf__others > li.is-empty .gf-week__thumb { box-sizing: border-box; border: 1px dashed var(--line-dark); background: transparent; }
+.gf-wf__others > li.is-empty .gf-week__name, .gf-wf__others > li.is-empty .gf-week__meta { visibility: hidden; }
 .gf-wf__more { display: inline-flex; align-items: center; gap: 2px; margin: 0 0 0 auto; }
 .gf-wf__more svg { width: 16px; height: 16px; }
-.gf-wf__empty { display: grid; place-items: center; min-height: 260px; border: 1px dashed var(--line-dark); border-radius: 16px; color: var(--on-dark-muted); }
 
 /* 오른쪽 날짜 목록 */
 .gf-wf__days { display: flex; flex: 1; flex-direction: column; gap: 8px; margin: 0; padding: 0; list-style: none; }
@@ -278,23 +288,25 @@ button.gf-wf__day:hover { background: rgba(255, 255, 255, 0.08); }
 }
 
 @media (max-width: 1023px) {
-  .gf-wf { grid-template-columns: 1fr; gap: 18px; }
+  .gf-wf { grid-template-columns: minmax(0, 1fr); gap: 18px; }   /* 글자 길이가 열 폭을 늘리지 않게 */
   .gf-wf__side { order: -1; }
   .gf-wf__sidehead { display: none; }
   .gf-wf__days > li { flex: 0 0 auto; min-height: 0; }
   .gf-wf__days {
-    flex-direction: row; gap: 8px; overflow-x: auto; padding-bottom: 6px;
+    flex-direction: row; gap: 8px; overflow-x: auto; padding: 10px 0 6px;   /* 위 10px: 칩 위에 걸친 '오늘' 배지 자리 */
     scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch;
   }
   .gf-wf__days > li { scroll-snap-align: start; }
   .gf-wf__day, .gf-wf__day.is-none {
     display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-    width: 76px; height: auto; min-height: 64px; padding: 8px 6px; text-align: center;
+    position: relative; width: 76px; height: 78px; min-height: 0; padding: 10px 6px 8px; text-align: center; line-height: 1.25;
     border-color: var(--line-dark);
   }
   .gf-wf__date { flex-direction: column; align-items: center; }
+  /* '오늘' 배지는 칩 위 테두리에 걸쳐 놓아 칩 높이가 바뀌지 않게 */
+  .gf-wf__date .gf-cal__todaytag { position: absolute; top: -9px; left: 50%; transform: translateX(-50%); line-height: 16px; }
   .gf-wf__daythumb, .gf-wf__dayname { display: none; }
-  .gf-wf__day.is-none .gf-wf__dayname { display: block; font-size: 11px; }
+  .gf-wf__day.is-none .gf-wf__dayname { display: block; font-size: 12px; line-height: 1.25; }
   .gf-wf__daytext { display: block; }
   .gf-wf__daycount { margin: 0; }
   .gf-wf__cnt-wide { display: none; }
