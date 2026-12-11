@@ -350,7 +350,16 @@
 
     return {
       show: show,
-      hide: function () { document.title = BASE_TITLE; },
+      hide: function () {
+        document.title = BASE_TITLE;
+        // 다른 화면으로 넘어가면 선택(플랫폼·고른 게임·검색어·진행 단계)을 초기화 → 다시 오면 1단계부터
+        clearTimers();
+        seq++;
+        state = { step: 1, platform: ['pc'], picks: [], query: '' };
+        message = '';
+        lastKey = null;
+        curTitle = 'AI 추천';
+      },
       destroy: function () {
         clearTimers();
         seq++;
