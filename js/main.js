@@ -46,6 +46,8 @@
   var notice = GF.createRouteNotice();
   var toTop = GF.createToTop();
   var motion = GF.createMotion(document.getElementById('hero'));   // Hero 시차 · 카드 틸트 (마우스 전용)
+  // 메인에서 마우스 휠 한 번 = 다음 멈춤 지점(섹션 시작/긴 섹션의 끝)까지 이동 (js/components/section-step.js) — 끄려면 이 줄과 아래 destroy 줄을 지우면 됨
+  var sectionStep = GF.createSectionStep(document.getElementById('main'), { header: '.gf-header', extra: [document.getElementById('footer-root')] });
 
   // ---------- 화면 전환: 메인 / 목록 페이지(#/sale, #/new …) / 게임 상세(#/game/<id>) ----------
   // 같은 페이지 안에서 <main id="main"> · <main id="page-…"> · <main id="detail"> 중 하나만 보여줍니다.
@@ -134,6 +136,7 @@
     notice.destroy();
     toTop.destroy();
     motion.destroy();
+    sectionStep.destroy();
     window.removeEventListener('hashchange', onRoute);
     document.removeEventListener('click', onHomeClick);
     detail.destroy();
