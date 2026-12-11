@@ -208,9 +208,13 @@
    좁은 화면(<1024px): 날짜 칩 가로 줄이 위, 고른 날이 아래
    되돌리기: main.js 의 layout 을 'grid' 로 (위의 .gf-week__days 스타일이 그대로 쓰임)
    ====================================================================== */
-.gf-wf { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.gf-wf { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px; align-items: stretch; }
+/* 좌우 정렬(60차 후속): 두 열 모두 같은 높이의 제목 줄(36px + 14px) → 큰 카드와 날짜 목록의 시작선이 같음,
+   오른쪽 7줄은 왼쪽 높이에 맞춰 똑같이 늘어남 → 끝선이 같음 */
+.gf-wf__side { display: flex; flex-direction: column; min-width: 0; }
+.gf-wf__sidehead { display: flex; align-items: center; min-height: 36px; margin: 0 0 14px; color: var(--on-dark-muted); font-size: 14px; font-weight: 700; }
 
-.gf-wf__spothead { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 0 0 14px; color: #fff; }
+.gf-wf__spothead { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; min-height: 36px; margin: 0 0 14px; color: #fff; }
 .gf-wf__spotdate { font-size: 20px; font-weight: 800; }
 .gf-wf__count { color: var(--on-dark-muted); font-size: 14px; }
 
@@ -237,21 +241,23 @@
 .gf-wf__other:hover img { transform: scale(1.05); }
 .gf-wf__other:hover .gf-week__name { color: var(--blue-soft); }
 .gf-wf__other.is-fav .gf-week__thumb { box-shadow: 0 0 0 2px var(--sale); }
-.gf-wf__more { display: inline-block; margin-top: 16px; }
+.gf-wf__more { display: inline-flex; align-items: center; gap: 2px; margin: 0 0 0 auto; }
+.gf-wf__more svg { width: 16px; height: 16px; }
 .gf-wf__empty { display: grid; place-items: center; min-height: 260px; border: 1px dashed var(--line-dark); border-radius: 16px; color: var(--on-dark-muted); }
 
 /* 오른쪽 날짜 목록 */
-.gf-wf__days { display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.gf-wf__days { display: flex; flex: 1; flex-direction: column; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.gf-wf__days > li { display: flex; flex: 1 1 0; min-height: 56px; }
 .gf-wf__day {
   display: grid; grid-template-columns: 60px 128px minmax(0, 1fr); align-items: center; gap: 16px;
-  width: 100%; min-height: 72px; padding: 10px 14px; border: 1px solid transparent; border-radius: 12px;
+  width: 100%; height: 100%; padding: 8px 14px; border: 1px solid transparent; border-radius: 12px;
   background: rgba(255, 255, 255, 0.03); color: #fff; font: inherit; text-align: left; cursor: pointer;
   transition: background-color var(--t-base) var(--ease), border-color var(--t-base) var(--ease);
 }
 button.gf-wf__day:hover { background: rgba(255, 255, 255, 0.08); }
 .gf-wf__day:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 .gf-wf__day.is-sel { border-color: var(--blue); background: rgba(52, 104, 245, 0.16); }
-.gf-wf__day.is-none { grid-template-columns: 60px minmax(0, 1fr); min-height: 52px; cursor: default; background: transparent; }
+.gf-wf__day.is-none { grid-template-columns: 60px minmax(0, 1fr); cursor: default; background: transparent; border: 1px dashed var(--line-dark); }
 .gf-wf__day.is-none .gf-wf__dayname { color: rgba(255, 255, 255, 0.4); font-weight: 400; }
 .gf-wf__date { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 5px; row-gap: 2px; }
 .gf-wf__date .gf-cal__todaytag { padding: 0 6px; font-size: 11px; }
@@ -273,14 +279,17 @@ button.gf-wf__day:hover { background: rgba(255, 255, 255, 0.08); }
 
 @media (max-width: 1023px) {
   .gf-wf { grid-template-columns: 1fr; gap: 18px; }
+  .gf-wf__side { order: -1; }
+  .gf-wf__sidehead { display: none; }
+  .gf-wf__days > li { flex: 0 0 auto; min-height: 0; }
   .gf-wf__days {
-    order: -1; flex-direction: row; gap: 8px; overflow-x: auto; padding-bottom: 6px;
+    flex-direction: row; gap: 8px; overflow-x: auto; padding-bottom: 6px;
     scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch;
   }
-  .gf-wf__days > li { flex: 0 0 auto; scroll-snap-align: start; }
+  .gf-wf__days > li { scroll-snap-align: start; }
   .gf-wf__day, .gf-wf__day.is-none {
     display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-    width: 76px; min-height: 64px; padding: 8px 6px; text-align: center;
+    width: 76px; height: auto; min-height: 64px; padding: 8px 6px; text-align: center;
     border-color: var(--line-dark);
   }
   .gf-wf__date { flex-direction: column; align-items: center; }

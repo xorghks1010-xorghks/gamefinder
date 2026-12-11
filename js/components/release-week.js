@@ -114,7 +114,9 @@
       var rest = list.slice(1, 4), extra = list.length - 4;
       return '<p class="gf-wf__spothead"><span class="gf-wf__spotdate">' + L.long + ' (' + L.wd + ')</span>' +
           (key === today ? '<span class="gf-cal__todaytag">오늘</span>' : '') +
-          '<span class="gf-wf__count">' + (key < today ? '출시된' : key === today ? '오늘 출시' : '출시 예정') + ' 게임 ' + list.length + '개</span></p>' +
+          '<span class="gf-wf__count">' + (key < today ? '출시된' : key === today ? '오늘 출시' : '출시 예정') + ' 게임 ' + list.length + '개</span>' +
+          (extra > 0 ? '<a class="gf-week__more gf-wf__more" href="' + esc(GF.routes.hrefOf('new') + '?month=' + key.slice(0, 7)) + '" aria-label="' + L.long + ' 게임 ' + extra + '개 더 보기 (출시 캘린더)">' + extra + '개 더 보기' + SVG('<path d="m9 6 6 6-6 6"/>') + '</a>' : '') +
+        '</p>' +
         '<a class="gf-wf__hero' + (fav ? ' is-fav' : '') + '" href="' + esc(GF.routes.gameHref(top.id)) + '">' +
           '<span class="gf-wf__heroimg"><img src="' + esc(u.header || u.thumb) + '" data-fallback="' + esc(u.thumb) + '" alt="" decoding="async" referrerpolicy="no-referrer">' + favMark(fav) + '</span>' +
           '<span class="gf-wf__herobody">' +
@@ -129,8 +131,7 @@
             '<span class="gf-week__name">' + esc(x.n) + srFav(f) + '</span>' +
             '<span class="gf-week__meta">' + (x.r ? '' : '<span class="gf-cal__soon">출시 예정</span>') + esc(x.k.slice(0, 2).join(' · ')) + '</span>' +
           '</a></li>';
-        }).join('') + '</ul>' : '') +
-        (extra > 0 ? '<a class="gf-week__more gf-wf__more" href="' + esc(GF.routes.hrefOf('new') + '?month=' + key.slice(0, 7)) + '" aria-label="' + L.long + ' 게임 ' + extra + '개 더 보기 (출시 캘린더)">' + L.long + ' 게임 ' + extra + '개 더 보기</a>' : '');
+        }).join('') + '</ul>' : '');
     }
 
     function renderFocus(start, end) {
@@ -159,7 +160,10 @@
       }
       body.innerHTML = '<div class="gf-wf">' +
           '<div class="gf-wf__spot" aria-live="polite">' + spotHtml(selKey, favs) + '</div>' +
-          '<ol class="gf-wf__days" aria-label="' + short(start) + '부터 ' + short(end) + '까지 출시 일정 (' + total + '개)">' + days + '</ol>' +
+          '<div class="gf-wf__side">' +
+            '<p class="gf-wf__sidehead" aria-hidden="true">요일별 출시</p>' +
+            '<ol class="gf-wf__days" aria-label="' + short(start) + '부터 ' + short(end) + '까지 출시 일정 (' + total + '개)">' + days + '</ol>' +
+          '</div>' +
         '</div>';
       // 좁은 화면(날짜 칩 가로 스크롤)에서는 고른 날이 보이게
       var strip = body.querySelector('.gf-wf__days'), sel = body.querySelector('.gf-wf__day.is-sel');
