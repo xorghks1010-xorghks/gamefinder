@@ -25,7 +25,7 @@
   function ymd(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
   function addDays(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
   function weekStart(d) { return addDays(d, -d.getDay()); }   // 일요일 시작
-  // 빈칸: 작은 카드와 같은 뼈대(썸네일·이름·설명 줄)라 높이가 같음, 썸네일 자리만 점선으로 보임
+  // 빈칸: 작은 카드와 같은 뼈대(썸네일·이름·설명 줄)라 높이가 같음, 화면에는 안 보임(visibility: hidden)
   var EMPTY_SLOT = '<li class="is-empty" aria-hidden="true"><span class="gf-wf__other"><span class="gf-week__thumb"></span>' +
     '<span class="gf-week__name">&nbsp;</span><span class="gf-week__meta">&nbsp;</span></span></li>';
   function short(d) { return (d.getMonth() + 1) + '월 ' + d.getDate() + '일'; }
@@ -61,7 +61,8 @@
         '</div>' +
         '<div class="gf-week__bar">' +
           '<p class="gf-week__range" aria-live="polite"></p>' +
-          '<button type="button" class="gf-week__thisweek" hidden>이번 주</button>' +
+          '<span class="gf-week__nowtag" aria-hidden="true">이번 주</span>' +
+          '<button type="button" class="gf-week__thisweek" hidden>이번 주로 이동</button>' +
         '</div>' +
         '<div class="gf-section__body gf-week__body' + (layout === 'focus' ? ' gf-week__body--focus' : '') + '"></div>' +
         (cfg.note ? '<p class="gf-section__note">' + esc(cfg.note) + '</p>' : '') +
@@ -70,6 +71,7 @@
     var body = root.querySelector('.gf-week__body');
     var rangeEl = root.querySelector('.gf-week__range');
     var thisWeekBtn = root.querySelector('.gf-week__thisweek');
+    var nowTag = root.querySelector('.gf-week__nowtag');
     var arrows = Array.prototype.slice.call(root.querySelectorAll('.gf-arrow'));
 
     function gameHtml(x, favs) {
@@ -87,8 +89,10 @@
 
     function render() {
       var start = addDays(thisWeek, offset * 7), end = addDays(start, 6);
-      rangeEl.textContent = short(start) + ' – ' + short(end) + (offset === 0 ? ' · 이번 주' : '');
+      // 글자·높이 통일(60차 후속 3): 날짜 범위 글자는 어느 주든 같고, 오른쪽 알약 자리만 '이번 주' 표시 ↔ '이번 주로 이동' 버튼으로 바뀜(같은 크기)
+      rangeEl.innerHTML = short(start) + ' – ' + short(end) + (offset === 0 ? '<span class="sr-only"> (이번 주)</span>' : '');
       thisWeekBtn.hidden = offset === 0;
+      nowTag.hidden = offset !== 0;
       arrows[0].disabled = offset <= minOff;
       arrows[1].disabled = offset >= maxOff;
       if (layout === 'focus') renderFocus(start, end); else renderGrid(start, end);

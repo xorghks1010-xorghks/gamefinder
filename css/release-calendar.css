@@ -137,14 +137,20 @@
    메인 '최신 게임' — 주간 출시 캘린더 (js/components/release-week.js)
    1024px 이상: 7칸 한 줄 / 좁은 화면: 가로 스크롤(칸 너비 고정)
    ====================================================================== */
-.gf-week__bar { display: flex; align-items: center; gap: 12px; margin: -8px 0 16px; }
+.gf-week__bar { display: flex; align-items: center; gap: 12px; height: 36px; margin: -8px 0 16px; }   /* 어느 주든 같은 높이 */
 .gf-week__range { margin: 0; color: #fff; font-size: 17px; font-weight: 700; }
 .gf-week__thisweek {
   min-height: 36px; padding: 0 14px; border: 1px solid var(--line-dark); border-radius: 999px;
   background: transparent; color: #fff; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer;
 }
 .gf-week__thisweek:hover { background: #fff; color: var(--dark); }
-.gf-week__thisweek[hidden] { display: none; }
+.gf-week__thisweek[hidden], .gf-week__nowtag[hidden] { display: none; }
+/* 이번 주일 때 버튼 자리에 같은 크기의 표시(누를 수 없음) */
+.gf-week__nowtag {
+  display: inline-flex; align-items: center; box-sizing: border-box; height: 36px; padding: 0 14px; border: 1px solid rgba(52, 104, 245, 0.55); border-radius: 999px;
+  background: rgba(52, 104, 245, 0.16); color: var(--blue-soft); font-size: 14px; font-weight: 700;
+}
+.gf-week__thisweek { box-sizing: border-box; height: 36px; }
 
 .gf-week__days {
   display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px;
@@ -249,9 +255,8 @@
 .gf-wf__daythumb { position: relative; }
 .gf-wf__other .gf-week__name { height: 19px; line-height: 19px; }
 .gf-wf__other .gf-week__meta { height: 22px; line-height: 22px; }   /* '출시 예정' 배지가 있어도 줄 높이 같게 */
-/* 같은 날 게임이 3개보다 적을 때: 같은 뼈대의 빈칸으로 자리 유지(썸네일 자리만 점선) */
-.gf-wf__others > li.is-empty .gf-week__thumb { box-sizing: border-box; border: 1px dashed var(--line-dark); background: transparent; }
-.gf-wf__others > li.is-empty .gf-week__name, .gf-wf__others > li.is-empty .gf-week__meta { visibility: hidden; }
+/* 같은 날 게임이 3개보다 적을 때: 같은 뼈대의 빈칸으로 자리만 유지 */
+.gf-wf__others > li.is-empty { visibility: hidden; }   /* 자리(높이)만 차지하고 아무것도 안 보임 */
 .gf-wf__more { display: inline-flex; align-items: center; gap: 2px; margin: 0 0 0 auto; }
 .gf-wf__more svg { width: 16px; height: 16px; }
 
