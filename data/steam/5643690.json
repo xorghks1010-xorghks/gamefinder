@@ -1,0 +1,80 @@
+{
+ "id": "5643690",
+ "name": "Quickdrive",
+ "description": "차량 사이를 누비는 고속 레이싱. 타임 어택으로 달리거나 최대 12명과 함께 겨뤄 보세요. 최적의 라인을 찾고, 주행을 끝내 버리는 충돌을 피하세요. 즉시 재시작하고 다시 달리세요.",
+ "descLang": "ko",
+ "genres": [
+  "캐주얼",
+  "인디",
+  "레이싱"
+ ],
+ "developers": [
+  "Rischer Kriebl"
+ ],
+ "publishers": [
+  "Rischer Kriebl"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/6eb1305e08c40f72047cbf5c7cadf745a4af0c28/ss_6eb1305e08c40f72047cbf5c7cadf745a4af0c28.600x338.jpg?t=1797030806",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/6eb1305e08c40f72047cbf5c7cadf745a4af0c28/ss_6eb1305e08c40f72047cbf5c7cadf745a4af0c28.1920x1080.jpg?t=1797030806"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/d0d7348393b611134b6e1d745bff8d5ef7da9901/ss_d0d7348393b611134b6e1d745bff8d5ef7da9901.600x338.jpg?t=1797030806",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/d0d7348393b611134b6e1d745bff8d5ef7da9901/ss_d0d7348393b611134b6e1d745bff8d5ef7da9901.1920x1080.jpg?t=1797030806"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/2e97eecf833e0397fb0bd5a24738099fbb5de29b/ss_2e97eecf833e0397fb0bd5a24738099fbb5de29b.600x338.jpg?t=1797030806",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/2e97eecf833e0397fb0bd5a24738099fbb5de29b/ss_2e97eecf833e0397fb0bd5a24738099fbb5de29b.1920x1080.jpg?t=1797030806"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/1d706a806ca3b7a50ec6162c3649a1c681191e7b/ss_1d706a806ca3b7a50ec6162c3649a1c681191e7b.600x338.jpg?t=1797030806",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/1d706a806ca3b7a50ec6162c3649a1c681191e7b/ss_1d706a806ca3b7a50ec6162c3649a1c681191e7b.1920x1080.jpg?t=1797030806"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/96c97b255ebd7a15b0414db11c7544f8c4ea3475/ss_96c97b255ebd7a15b0414db11c7544f8c4ea3475.600x338.jpg?t=1797030806",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/96c97b255ebd7a15b0414db11c7544f8c4ea3475/ss_96c97b255ebd7a15b0414db11c7544f8c4ea3475.1920x1080.jpg?t=1797030806"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/2e21fe2f5d69adbb45b3ebd6c1d93479bd2db6d4/ss_2e21fe2f5d69adbb45b3ebd6c1d93479bd2db6d4.600x338.jpg?t=1797030806",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/2e21fe2f5d69adbb45b3ebd6c1d93479bd2db6d4/ss_2e21fe2f5d69adbb45b3ebd6c1d93479bd2db6d4.1920x1080.jpg?t=1797030806"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/c486ff3a71d54879712d41bd090a92658f19a931/ss_c486ff3a71d54879712d41bd090a92658f19a931.600x338.jpg?t=1797030806",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/c486ff3a71d54879712d41bd090a92658f19a931/ss_c486ff3a71d54879712d41bd090a92658f19a931.1920x1080.jpg?t=1797030806"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/f68daad05a39189dd96eb905c11e1d0b20e62828/ss_f68daad05a39189dd96eb905c11e1d0b20e62828.600x338.jpg?t=1797030806",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/f68daad05a39189dd96eb905c11e1d0b20e62828/ss_f68daad05a39189dd96eb905c11e1d0b20e62828.1920x1080.jpg?t=1797030806"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64비트"
+  ],
+  [
+   "프로세서",
+   "듀얼 코어 64비트 CPU, 2.5GHz"
+  ],
+  [
+   "메모리",
+   "4096 MB RAM"
+  ],
+  [
+   "그래픽",
+   "Vulkan 1.0 또는 Direct3D 12 지원 GPU (예: GeForce GTX 950 / Radeon RX 460)"
+  ],
+  [
+   "저장 공간",
+   "500 MB 사용 가능 공간"
+  ],
+  [
+   "추가 사항",
+   "마우스, 컨트롤러, 레이싱 휠로 플레이할 수 있습니다. 온라인 멀티플레이에는 인터넷 연결이 필요합니다."
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-12T10:09:14.257Z"
+}

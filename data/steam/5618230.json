@@ -1,0 +1,84 @@
+{
+ "id": "5618230",
+ "name": "SNOWBALLZ",
+ "description": "친구들이랑 온라인 눈싸움 한판! 고함과 웃음이 뒤섞이고 별별 황당한 일이 다 벌어진다. 눈을 뭉치고 던지고 피하면서 옥상에 선 친구를 눈 덮인 거리로 날려 버려라. 데스매치, 팀 데스매치, Hold the Fort까지. 접속한 친구가 없다면? 봇을 상대로 몸부터 풀자.",
+ "descLang": "ko",
+ "genres": [
+  "액션",
+  "캐주얼",
+  "인디"
+ ],
+ "developers": [
+  "MOROZ GAMES"
+ ],
+ "publishers": [
+  "MOROZ GAMES"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/92774f2c58cdb51d01fcf90bf74fa6227a2fe9fb/ss_92774f2c58cdb51d01fcf90bf74fa6227a2fe9fb.600x338.jpg?t=1796914870",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/92774f2c58cdb51d01fcf90bf74fa6227a2fe9fb/ss_92774f2c58cdb51d01fcf90bf74fa6227a2fe9fb.1920x1080.jpg?t=1796914870"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/561a7517dccc4eb780b08b595cfc2d690eff7f0f/ss_561a7517dccc4eb780b08b595cfc2d690eff7f0f.600x338.jpg?t=1796914870",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/561a7517dccc4eb780b08b595cfc2d690eff7f0f/ss_561a7517dccc4eb780b08b595cfc2d690eff7f0f.1920x1080.jpg?t=1796914870"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/0d8effcbac3803f3ee2feb42dcc7109860331594/ss_0d8effcbac3803f3ee2feb42dcc7109860331594.600x338.jpg?t=1796914870",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/0d8effcbac3803f3ee2feb42dcc7109860331594/ss_0d8effcbac3803f3ee2feb42dcc7109860331594.1920x1080.jpg?t=1796914870"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/4dcf4c96bb2a8582a115835be8e194b82b7a2bc9/ss_4dcf4c96bb2a8582a115835be8e194b82b7a2bc9.600x338.jpg?t=1796914870",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/4dcf4c96bb2a8582a115835be8e194b82b7a2bc9/ss_4dcf4c96bb2a8582a115835be8e194b82b7a2bc9.1920x1080.jpg?t=1796914870"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/e3465c4fcc16c428bfd0a67d888190ecd7fc58ae/ss_e3465c4fcc16c428bfd0a67d888190ecd7fc58ae.600x338.jpg?t=1796914870",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/e3465c4fcc16c428bfd0a67d888190ecd7fc58ae/ss_e3465c4fcc16c428bfd0a67d888190ecd7fc58ae.1920x1080.jpg?t=1796914870"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/eb578bad86dd54ca5658d97737e724e74f5aa2d6/ss_eb578bad86dd54ca5658d97737e724e74f5aa2d6.600x338.jpg?t=1796914870",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/eb578bad86dd54ca5658d97737e724e74f5aa2d6/ss_eb578bad86dd54ca5658d97737e724e74f5aa2d6.1920x1080.jpg?t=1796914870"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/3cea56b2e6f5b42cc533e30314c0b8c73bbdc50f/ss_3cea56b2e6f5b42cc533e30314c0b8c73bbdc50f.600x338.jpg?t=1796914870",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/3cea56b2e6f5b42cc533e30314c0b8c73bbdc50f/ss_3cea56b2e6f5b42cc533e30314c0b8c73bbdc50f.1920x1080.jpg?t=1796914870"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/abda53ac2cb2ca297291dcd3ff48fbf3d6c683f4/ss_abda53ac2cb2ca297291dcd3ff48fbf3d6c683f4.600x338.jpg?t=1796914870",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/abda53ac2cb2ca297291dcd3ff48fbf3d6c683f4/ss_abda53ac2cb2ca297291dcd3ff48fbf3d6c683f4.1920x1080.jpg?t=1796914870"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 64-bit"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5-8400 / AMD Ryzen 5 2600"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GTX 1060 6GB / AMD RX 580 8GB"
+  ],
+  [
+   "DirectX",
+   "버전 12"
+  ],
+  [
+   "네트워크",
+   "초고속 인터넷 연결"
+  ],
+  [
+   "저장 공간",
+   "11 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-12T10:09:10.981Z"
+}

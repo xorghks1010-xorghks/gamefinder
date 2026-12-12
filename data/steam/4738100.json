@@ -1,0 +1,86 @@
+{
+ "id": "4738100",
+ "name": "10 Million Pixels",
+ "description": "수백만 개의 픽셀을 파고들어 단 하나의 황금 픽셀을 찾아내세요. 탐험과 침식을 테마로 한, 빠져들 수밖에 없는 증분형 게임.",
+ "descLang": "ko",
+ "genres": [
+  "어드벤처",
+  "캐주얼",
+  "인디",
+  "시뮬레이션",
+  "전략"
+ ],
+ "developers": [
+  "BATTLE LAB"
+ ],
+ "publishers": [
+  "BATTLE LAB"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/e1d1340cf8aa84ef3bc387c72b277ffebb3e574f/ss_e1d1340cf8aa84ef3bc387c72b277ffebb3e574f.600x338.jpg?t=1797039131",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/e1d1340cf8aa84ef3bc387c72b277ffebb3e574f/ss_e1d1340cf8aa84ef3bc387c72b277ffebb3e574f.1920x1080.jpg?t=1797039131"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b4679c58305011f134cfb37f09fd657963a7be65/ss_b4679c58305011f134cfb37f09fd657963a7be65.600x338.jpg?t=1797039131",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b4679c58305011f134cfb37f09fd657963a7be65/ss_b4679c58305011f134cfb37f09fd657963a7be65.1920x1080.jpg?t=1797039131"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/21af53430f9261f8b6823eaad3f638c258aee940/ss_21af53430f9261f8b6823eaad3f638c258aee940.600x338.jpg?t=1797039131",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/21af53430f9261f8b6823eaad3f638c258aee940/ss_21af53430f9261f8b6823eaad3f638c258aee940.1920x1080.jpg?t=1797039131"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/35c41ac25dddc288334f50733fb18394ce69c8e4/ss_35c41ac25dddc288334f50733fb18394ce69c8e4.600x338.jpg?t=1797039131",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/35c41ac25dddc288334f50733fb18394ce69c8e4/ss_35c41ac25dddc288334f50733fb18394ce69c8e4.1920x1080.jpg?t=1797039131"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/9d28ceb2a94eeda8424df7139160c4fd96fdea43/ss_9d28ceb2a94eeda8424df7139160c4fd96fdea43.600x338.jpg?t=1797039131",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/9d28ceb2a94eeda8424df7139160c4fd96fdea43/ss_9d28ceb2a94eeda8424df7139160c4fd96fdea43.1920x1080.jpg?t=1797039131"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/e8b18346b051a31d8f1c58dfa4b6aaf54f80f271/ss_e8b18346b051a31d8f1c58dfa4b6aaf54f80f271.600x338.jpg?t=1797039131",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/e8b18346b051a31d8f1c58dfa4b6aaf54f80f271/ss_e8b18346b051a31d8f1c58dfa4b6aaf54f80f271.1920x1080.jpg?t=1797039131"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/53ff4472c2a0942e3c15ba0e20bde5a85f740255/ss_53ff4472c2a0942e3c15ba0e20bde5a85f740255.600x338.jpg?t=1797039131",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/53ff4472c2a0942e3c15ba0e20bde5a85f740255/ss_53ff4472c2a0942e3c15ba0e20bde5a85f740255.1920x1080.jpg?t=1797039131"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/a5150ff9f192571373991638239aae5e434f27cd/ss_a5150ff9f192571373991638239aae5e434f27cd.600x338.jpg?t=1797039131",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/a5150ff9f192571373991638239aae5e434f27cd/ss_a5150ff9f192571373991638239aae5e434f27cd.1920x1080.jpg?t=1797039131"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10 (64-bit)"
+  ],
+  [
+   "프로세서",
+   "Intel Core i5 or AMD equivalent"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 630"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "저장 공간",
+   "4 GB 사용 가능 공간"
+  ],
+  [
+   "사운드카드",
+   "DirectX compatible"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-12T10:09:15.887Z"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "5478190",
+ "name": "DeCube",
+ "description": "행성을 핵까지 통째로 채굴하는 노스탤지어 감성의 인크리멘탈 게임입니다. 채굴하고, 업그레이드하고, 크루원을 고용하여 그 아래 숨겨진 비밀을 밝혀내 보세요...",
+ "descLang": "ko",
+ "genres": [
+  "인디",
+  "시뮬레이션"
+ ],
+ "developers": [
+  "BiteMe Games"
+ ],
+ "publishers": [
+  "BiteMe Games"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/950158bafa75d4d59c4790f6784517d33012ff56/ss_950158bafa75d4d59c4790f6784517d33012ff56.600x338.jpg?t=1796994578",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/950158bafa75d4d59c4790f6784517d33012ff56/ss_950158bafa75d4d59c4790f6784517d33012ff56.1920x1080.jpg?t=1796994578"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/c9f43d2b6b11db0b09a51fd99af62850b0dd47ae/ss_c9f43d2b6b11db0b09a51fd99af62850b0dd47ae.600x338.jpg?t=1796994578",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/c9f43d2b6b11db0b09a51fd99af62850b0dd47ae/ss_c9f43d2b6b11db0b09a51fd99af62850b0dd47ae.1920x1080.jpg?t=1796994578"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/77857cd1f22d6b2c46b12c77b6ea868d24c60088/ss_77857cd1f22d6b2c46b12c77b6ea868d24c60088.600x338.jpg?t=1796994578",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/77857cd1f22d6b2c46b12c77b6ea868d24c60088/ss_77857cd1f22d6b2c46b12c77b6ea868d24c60088.1920x1080.jpg?t=1796994578"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/eeab673bbe1055ec7b53ce9b8bdab15c7a4df5af/ss_eeab673bbe1055ec7b53ce9b8bdab15c7a4df5af.600x338.jpg?t=1796994578",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/eeab673bbe1055ec7b53ce9b8bdab15c7a4df5af/ss_eeab673bbe1055ec7b53ce9b8bdab15c7a4df5af.1920x1080.jpg?t=1796994578"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/a851943790851acb041f14c880b0cc338c0fc4b2/ss_a851943790851acb041f14c880b0cc338c0fc4b2.600x338.jpg?t=1796994578",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/a851943790851acb041f14c880b0cc338c0fc4b2/ss_a851943790851acb041f14c880b0cc338c0fc4b2.1920x1080.jpg?t=1796994578"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/86f8ea4712ceff55d845991adb9246c944905cd5/ss_86f8ea4712ceff55d845991adb9246c944905cd5.600x338.jpg?t=1796994578",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/86f8ea4712ceff55d845991adb9246c944905cd5/ss_86f8ea4712ceff55d845991adb9246c944905cd5.1920x1080.jpg?t=1796994578"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/efaeddfe2bb04a1678e1433269742b2f50bc1d54/ss_efaeddfe2bb04a1678e1433269742b2f50bc1d54.600x338.jpg?t=1796994578",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/efaeddfe2bb04a1678e1433269742b2f50bc1d54/ss_efaeddfe2bb04a1678e1433269742b2f50bc1d54.1920x1080.jpg?t=1796994578"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/a2c83141dfb82831a1932ee7ba0826521eaf397a/ss_a2c83141dfb82831a1932ee7ba0826521eaf397a.600x338.jpg?t=1796994578",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/a2c83141dfb82831a1932ee7ba0826521eaf397a/ss_a2c83141dfb82831a1932ee7ba0826521eaf397a.1920x1080.jpg?t=1796994578"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제",
+   "Windows 10"
+  ],
+  [
+   "프로세서",
+   "Intel i5-9600k"
+  ],
+  [
+   "메모리",
+   "8 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Nvidia GTX 1660"
+  ],
+  [
+   "저장 공간",
+   "400 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-12T10:09:06.107Z"
+}

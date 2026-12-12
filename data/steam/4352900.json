@@ -1,0 +1,77 @@
+{
+ "id": "4352900",
+ "name": "Tiny Fortress",
+ "description": "작은 몹 무리로부터 작은 요새를 지키는 짧은 인크리멘탈 게임입니다. 타워를 배치하고, 적을 물리쳐 자원을 획득하고, 스킬 트리에서 새로운 업그레이드를 잠금 해제하여 고블린 요새를 강화하세요.",
+ "descLang": "ko",
+ "genres": [
+  "캐주얼",
+  "전략"
+ ],
+ "developers": [
+  "RKO Software",
+  "David Elliot"
+ ],
+ "publishers": [
+  "RKO Software",
+  "David Elliot"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/3eacf0092a6a21ee3bef3eedf6b106dab8b88e42/ss_3eacf0092a6a21ee3bef3eedf6b106dab8b88e42.600x338.jpg?t=1797015629",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/3eacf0092a6a21ee3bef3eedf6b106dab8b88e42/ss_3eacf0092a6a21ee3bef3eedf6b106dab8b88e42.1920x1080.jpg?t=1797015629"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/9354c85ae7c39429a79382ff27056dcc01f634b9/ss_9354c85ae7c39429a79382ff27056dcc01f634b9.600x338.jpg?t=1797015629",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/9354c85ae7c39429a79382ff27056dcc01f634b9/ss_9354c85ae7c39429a79382ff27056dcc01f634b9.1920x1080.jpg?t=1797015629"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/dd4997bdc704f89aac426ee051f440c91c1ffdd8/ss_dd4997bdc704f89aac426ee051f440c91c1ffdd8.600x338.jpg?t=1797015629",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/dd4997bdc704f89aac426ee051f440c91c1ffdd8/ss_dd4997bdc704f89aac426ee051f440c91c1ffdd8.1920x1080.jpg?t=1797015629"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/effe8c1ec36b19c2b92212679842204557119db0/ss_effe8c1ec36b19c2b92212679842204557119db0.600x338.jpg?t=1797015629",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/effe8c1ec36b19c2b92212679842204557119db0/ss_effe8c1ec36b19c2b92212679842204557119db0.1920x1080.jpg?t=1797015629"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/e9807cbf1ee87a9ec3d98b36ebb7584e0f10bb1f/ss_e9807cbf1ee87a9ec3d98b36ebb7584e0f10bb1f.600x338.jpg?t=1797015629",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/e9807cbf1ee87a9ec3d98b36ebb7584e0f10bb1f/ss_e9807cbf1ee87a9ec3d98b36ebb7584e0f10bb1f.1920x1080.jpg?t=1797015629"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/6213d520494d387185860a4903ef4ea6593bf218/ss_6213d520494d387185860a4903ef4ea6593bf218.600x338.jpg?t=1797015629",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/6213d520494d387185860a4903ef4ea6593bf218/ss_6213d520494d387185860a4903ef4ea6593bf218.1920x1080.jpg?t=1797015629"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/9994a85ea988bee7fec8090b3f7c4baea5599a0f/ss_9994a85ea988bee7fec8090b3f7c4baea5599a0f.600x338.jpg?t=1797015629",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/9994a85ea988bee7fec8090b3f7c4baea5599a0f/ss_9994a85ea988bee7fec8090b3f7c4baea5599a0f.1920x1080.jpg?t=1797015629"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/3295c43a960a982ead3260ab66693b38a6bab11c/ss_3295c43a960a982ead3260ab66693b38a6bab11c.600x338.jpg?t=1797015629",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4352900/3295c43a960a982ead3260ab66693b38a6bab11c/ss_3295c43a960a982ead3260ab66693b38a6bab11c.1920x1080.jpg?t=1797015629"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7+ (64-bit)"
+  ],
+  [
+   "프로세서",
+   "Intel i5 (2.0+ GHz) or equivalent"
+  ],
+  [
+   "메모리",
+   "4 GB RAM"
+  ],
+  [
+   "그래픽",
+   "Integrated graphics with OpenGL 3.3 support"
+  ],
+  [
+   "저장 공간",
+   "512 MB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": true,
+ "isFree": false,
+ "fetchedAt": "2026-12-12T10:09:09.335Z"
+}

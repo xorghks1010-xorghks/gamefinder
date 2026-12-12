@@ -1,0 +1,84 @@
+{
+ "id": "503680",
+ "name": "The Seeker",
+ "description": "Welcome to the Seeker! Run, hide and hack in this indie top-down game that gives a whole new meaning to the word \"random!\" Explore a virtually infinite number of levels as you avoid dangerous turrets, enemies and alarms. Find the exit to destroy the AI and avenge all of humanity!",
+ "descLang": "en",
+ "genres": [
+  "액션",
+  "인디",
+  "앞서 해보기"
+ ],
+ "developers": [
+  "VisualTech48"
+ ],
+ "publishers": [
+  "Volens Nolens Games"
+ ],
+ "screenshots": [
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_617f0d2a4ce886fe79237975b5587145e87e5e49.600x338.jpg?t=1651356259",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_617f0d2a4ce886fe79237975b5587145e87e5e49.1920x1080.jpg?t=1651356259"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_d20ea149e00754e1cd01f3da35c5a653fde49582.600x338.jpg?t=1651356259",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_d20ea149e00754e1cd01f3da35c5a653fde49582.1920x1080.jpg?t=1651356259"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_2626e8139c41bb395f075bf3d2b05d7530eb1c3d.600x338.jpg?t=1651356259",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_2626e8139c41bb395f075bf3d2b05d7530eb1c3d.1920x1080.jpg?t=1651356259"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_e9d90c36700ca92ac35d1ef22e17006e963cc1d3.600x338.jpg?t=1651356259",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_e9d90c36700ca92ac35d1ef22e17006e963cc1d3.1920x1080.jpg?t=1651356259"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_89fa11e320f894c6a60ef691223a66fd9e6e36c6.600x338.jpg?t=1651356259",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_89fa11e320f894c6a60ef691223a66fd9e6e36c6.1920x1080.jpg?t=1651356259"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_51908c8dd528b369bfc01224bface32252add12b.600x338.jpg?t=1651356259",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_51908c8dd528b369bfc01224bface32252add12b.1920x1080.jpg?t=1651356259"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_93d50d6f9f27b98e615e0b83fae341e685c27a25.600x338.jpg?t=1651356259",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_93d50d6f9f27b98e615e0b83fae341e685c27a25.1920x1080.jpg?t=1651356259"
+  },
+  {
+   "thumb": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_5f2180998573e6bc0f70d4a7973e27c41432b340.600x338.jpg?t=1651356259",
+   "full": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/503680/ss_5f2180998573e6bc0f70d4a7973e27c41432b340.1920x1080.jpg?t=1651356259"
+  }
+ ],
+ "requirements": [
+  [
+   "운영 체제 *",
+   "Windows 7 or up"
+  ],
+  [
+   "프로세서",
+   "Inter Core II Duo + or Amd Athlon 64 x2"
+  ],
+  [
+   "메모리",
+   "1024 MB RAM"
+  ],
+  [
+   "그래픽",
+   "nVidia GT 440 or ATI 5670"
+  ],
+  [
+   "DirectX",
+   "버전 11"
+  ],
+  [
+   "네트워크",
+   "초고속 인터넷 연결"
+  ],
+  [
+   "저장 공간",
+   "1 GB 사용 가능 공간"
+  ]
+ ],
+ "koreanSupport": false,
+ "isFree": false,
+ "fetchedAt": "2026-12-12T10:09:07.729Z"
+}
